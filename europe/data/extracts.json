@@ -1,0 +1,18 @@
+{
+  "EE": {
+    "date": "2026-12-25T21:21:35Z",
+    "sha256": "066bf1505ce8d597928581937b4b55d5473120f2ded8a88b47cd5459d07ffb20"
+  },
+  "LT": {
+    "date": "2026-12-25T21:21:35Z",
+    "sha256": "f7f492f4b49ae7ba5855d06931be34de50fb8c65636bcdffcfd3dbb8723a64fa"
+  },
+  "LV": {
+    "date": "2026-12-23T21:21:27Z",
+    "sha256": "e667ead234ed1f97b456e750c59f48adfd4d8ae6d8b527069579fa7e93dbf7a4"
+  },
+  "PL": {
+    "date": "2026-12-26T21:21:21Z",
+    "sha256": "d2ccf7c6a4b7f2c71621ca8eeddc412659244ce8a96657f9e67500db6f287d4e"
+  }
+}

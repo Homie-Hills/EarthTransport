@@ -1,0 +1,277 @@
+{
+  "profile": "WestTerrainLocalAutoFitCriticalD",
+  "finalBuild": true,
+  "testedZipSHA256": "ae8aa91e82e50f4b4fd62952a10b28e83988b5e6f237af1d48167616f339d841",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "柯士甸 Austin > 紅磡 Hung Hom",
+    "AM · C41 > AM · C42",
+    "Payagala South > Maggona",
+    "Seenigama > Hikkaduwa",
+    "AU-TAS · C60 > AU-TAS · C61",
+    "EC · C94 > EC · C95",
+    "Jedeida > حي الرياض",
+    "BW · C21 > BW · C20",
+    "Նալբանդ > AM · C53",
+    "TN · C324 > محطة جندوبة"
+  ],
+  "scale": 10,
+  "status": "0 pending, 27 placed, 3 unsuccessful this session. 柯士甸 Austin – 紅磡 Hung Hom Failed / Payagala South Rejected / Payagala South – Maggona station unavailable",
+  "routes": [
+    "/etroute 柯士甸 Austin > 紅磡 Hung Hom | Both endpoints must be built first.",
+    "/etroute 紅磡 Hung Hom > 柯士甸 Austin | Both endpoints must be built first.",
+    "/etroute AM · C41 > AM · C42 | AM · C41 → AM · C42 · direct · 307 blocks",
+    "/etroute AM · C42 > AM · C41 | AM · C42 → AM · C41 · direct · 307 blocks",
+    "/etroute Payagala South > Maggona | Both endpoints must be built first.",
+    "/etroute Maggona > Payagala South | Both endpoints must be built first.",
+    "/etroute Seenigama > Hikkaduwa | Seenigama → Hikkaduwa · direct · 223 blocks",
+    "/etroute Hikkaduwa > Seenigama | Hikkaduwa → Seenigama · direct · 223 blocks",
+    "/etroute AU-TAS · C60 > AU-TAS · C61 | AU-TAS · C60 → AU-TAS · C61 · direct · 252 blocks",
+    "/etroute AU-TAS · C61 > AU-TAS · C60 | AU-TAS · C61 → AU-TAS · C60 · direct · 252 blocks",
+    "/etroute EC · C94 > EC · C95 | EC · C94 → EC · C95 · direct · 308 blocks",
+    "/etroute EC · C95 > EC · C94 | EC · C95 → EC · C94 · direct · 308 blocks",
+    "/etroute Jedeida > حي الرياض | Jedeida → حي الرياض · direct · 557 blocks",
+    "/etroute حي الرياض > Jedeida | حي الرياض → Jedeida · direct · 557 blocks",
+    "/etroute BW · C21 > BW · C20 | BW · C21 → BW · C20 · direct · 612 blocks",
+    "/etroute BW · C20 > BW · C21 | BW · C20 → BW · C21 · direct · 612 blocks",
+    "/etroute Նալբանդ > AM · C53 | Նալբանդ → AM · C53 · direct · 629 blocks",
+    "/etroute AM · C53 > Նալբանդ | AM · C53 → Նալբանդ · direct · 629 blocks",
+    "/etroute TN · C324 > محطة جندوبة | TN · C324 → محطة جندوبة · direct · 616 blocks",
+    "/etroute محطة جندوبة > TN · C324 | محطة جندوبة → TN · C324 · direct · 616 blocks"
+  ],
+  "fields": [],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 436,
+  "sections": {
+    "l8000227_8000227_8000228": {
+      "mappedTrials": [
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True"
+      ]
+    },
+    "l8000946_8000946_8000947": {
+      "mappedTrials": [
+        "bridge length=7.5 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=7.5 matched=8 native=8 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=5.7 max=17.4 blocks",
+      "length": 261,
+      "tunnel": 0,
+      "trestle": 51,
+      "hosts": 30,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002041_8002041_8002062": {
+      "route": "corridor 20 mean=10.7 max=26.2 blocks",
+      "length": 161,
+      "tunnel": 0,
+      "trestle": 29,
+      "hosts": 13,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000328_8000328_8000329": {
+      "mappedTrials": [
+        "bridge length=6.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.9 matched=7 native=7 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=11.6 max=32.0 blocks",
+      "length": 206,
+      "tunnel": 0,
+      "trestle": 7,
+      "hosts": 11,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001775_8001775_8001776": {
+      "route": "corridor 36 mean=18.8 max=35.7 blocks",
+      "length": 220,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001367_8001367_8001311": {
+      "mappedTrials": [
+        "bridge length=6.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.9 matched=7 native=7 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=12.6 max=61.4 blocks",
+      "length": 503,
+      "tunnel": 0,
+      "trestle": 7,
+      "hosts": 2,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000095_8000095_8000094": {
+      "mappedTrials": [
+        "bridge length=6.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.4 matched=7 native=3 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=12.9 max=31.4 blocks",
+      "length": 567,
+      "tunnel": 0,
+      "trestle": 8,
+      "hosts": 4,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000826_8000826_8000953": {
+      "mappedTrials": [
+        "bridge length=6.3 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=5.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=6.3 max=15.0 blocks",
+      "length": 575,
+      "tunnel": 0,
+      "trestle": 7,
+      "hosts": 9,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001551_8001551_8001313": {
+      "mappedTrials": [
+        "bridge length=7.1 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=7.1 matched=7 native=7 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=11.9 max=25.1 blocks",
+      "length": 486,
+      "tunnel": 0,
+      "trestle": 7,
+      "hosts": 2,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "BW · C21",
+      "to": "BW · C20",
+      "projectedGuideLength": 602.8,
+      "nodes": 46,
+      "median_p95_max_blocks": [
+        8.66,
+        29.63,
+        30.71
+      ]
+    },
+    {
+      "from": "AU-TAS · C60",
+      "to": "AU-TAS · C61",
+      "projectedGuideLength": 253.52,
+      "nodes": 16,
+      "median_p95_max_blocks": [
+        9.97,
+        25.8,
+        29.93
+      ]
+    },
+    {
+      "from": "AM · C41",
+      "to": "AM · C42",
+      "projectedGuideLength": 312.71,
+      "nodes": 21,
+      "median_p95_max_blocks": [
+        5.71,
+        13.59,
+        14.69
+      ]
+    },
+    {
+      "from": "Նալբանդ",
+      "to": "AM · C53",
+      "projectedGuideLength": 639.35,
+      "nodes": 47,
+      "median_p95_max_blocks": [
+        6.75,
+        10.89,
+        15.17
+      ]
+    },
+    {
+      "from": "TN · C324",
+      "to": "محطة جندوبة",
+      "projectedGuideLength": 600.16,
+      "nodes": 39,
+      "median_p95_max_blocks": [
+        10.89,
+        21.77,
+        22.07
+      ]
+    },
+    {
+      "from": "Jedeida",
+      "to": "حي الرياض",
+      "projectedGuideLength": 601.34,
+      "nodes": 41,
+      "median_p95_max_blocks": [
+        6.58,
+        46.64,
+        57.96
+      ]
+    },
+    {
+      "from": "EC · C94",
+      "to": "EC · C95",
+      "projectedGuideLength": 337.24,
+      "nodes": 17,
+      "median_p95_max_blocks": [
+        16.81,
+        30.35,
+        33.16
+      ]
+    },
+    {
+      "from": "Seenigama",
+      "to": "Hikkaduwa",
+      "projectedGuideLength": 198.92,
+      "nodes": 12,
+      "median_p95_max_blocks": [
+        8.49,
+        23.56,
+        25.49
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {},
+  "seed": 715191,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1",
+    "Mountain s8000228_8000228 surveyed 111, grading at 113, floor 111",
+    "Mountain s8000946_8000946 surveyed 177, grading at 181, floor 111",
+    "Mountain s8001775_8001775 surveyed 428, grading at 426, floor 111",
+    "Mountain s8001776_8001776 surveyed 433, grading at 432, floor 110"
+  ]
+}

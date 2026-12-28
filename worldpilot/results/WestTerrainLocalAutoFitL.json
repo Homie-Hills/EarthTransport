@@ -1,0 +1,344 @@
+{
+  "profile": "WestTerrainLocalAutoFitL",
+  "finalBuild": true,
+  "testedZipSHA256": "258a99b398bcc09383e65fcb12d6ac85474a1dbf853732fe997605da9faaa302",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "Phuzamoya > SZ · C15",
+    "EC · C84 > EC · C85",
+    "Ախթալա > AM · C31",
+    "Selja > TN · C472",
+    "PA · C19 > Estación de Pasajeros de Corozal",
+    "Weherahena > Kekanadura",
+    "Balana > Kadugannawa",
+    "US-RI · C6 > Providence",
+    "EC · C79 > Hoja Blanca",
+    "元朗 Yuen Long > HK · C9"
+  ],
+  "scale": 10,
+  "status": "0 pending, 30 placed, 0 unsuccessful this session.",
+  "routes": [
+    "/etroute Phuzamoya > SZ · C15 | Phuzamoya → SZ · C15 · direct · 401 blocks",
+    "/etroute SZ · C15 > Phuzamoya | SZ · C15 → Phuzamoya · direct · 401 blocks",
+    "/etroute EC · C84 > EC · C85 | EC · C84 → EC · C85 · direct · 378 blocks",
+    "/etroute EC · C85 > EC · C84 | EC · C85 → EC · C84 · direct · 378 blocks",
+    "/etroute Ախթալա > AM · C31 | Ախթալա → AM · C31 · direct · 416 blocks",
+    "/etroute AM · C31 > Ախթալա | AM · C31 → Ախթալա · direct · 416 blocks",
+    "/etroute Selja > TN · C472 | Selja → TN · C472 · direct · 357 blocks",
+    "/etroute TN · C472 > Selja | TN · C472 → Selja · direct · 357 blocks",
+    "/etroute PA · C19 > Estación de Pasajeros de Corozal | PA · C19 → Estación de Pasajeros de Corozal · direct · 490 blocks",
+    "/etroute Estación de Pasajeros de Corozal > PA · C19 | Estación de Pasajeros de Corozal → PA · C19 · direct · 490 blocks",
+    "/etroute Weherahena > Kekanadura | Weherahena → Kekanadura · direct · 234 blocks",
+    "/etroute Kekanadura > Weherahena | Kekanadura → Weherahena · direct · 234 blocks",
+    "/etroute Balana > Kadugannawa | Balana → Kadugannawa · direct · 401 blocks",
+    "/etroute Kadugannawa > Balana | Kadugannawa → Balana · direct · 401 blocks",
+    "/etroute US-RI · C6 > Providence | US-RI · C6 → Providence · direct · 330 blocks",
+    "/etroute Providence > US-RI · C6 | Providence → US-RI · C6 · direct · 330 blocks",
+    "/etroute EC · C79 > Hoja Blanca | EC · C79 → Hoja Blanca · direct · 207 blocks",
+    "/etroute Hoja Blanca > EC · C79 | Hoja Blanca → EC · C79 · direct · 207 blocks",
+    "/etroute 元朗 Yuen Long > HK · C9 | 元朗 Yuen Long → HK · C9 · direct · 285 blocks",
+    "/etroute HK · C9 > 元朗 Yuen Long | HK · C9 → 元朗 Yuen Long · direct · 285 blocks"
+  ],
+  "fields": [],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 456,
+  "sections": {
+    "n8001083_8001083_8001107": {
+      "mappedTrials": [
+        "bridge length=19.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=19.6 matched=21 native=19 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=32.3 max=69.3 blocks",
+      "length": 322,
+      "tunnel": 0,
+      "trestle": 21,
+      "hosts": 7,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001767_8001767_8001768": {
+      "mappedTrials": [
+        "tunnel length=8.3 matched=9 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=84.7 matched=94 native=0 deep=0 peak=4.0 roof=8 rejected=False",
+        "tunnel length=8.3 matched=10 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=84.7 matched=96 native=70 deep=70 peak=11.5 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=13.0 max=33.2 blocks",
+      "length": 331,
+      "tunnel": 70,
+      "trestle": 13,
+      "hosts": 17,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000841_8000841_8000941": {
+      "mappedTrials": [
+        "tunnel length=32.8 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=32.8 matched=34 native=0 deep=0 peak=3.2 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=3.4 max=15.2 blocks",
+      "length": 362,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 5,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001293_8001293_8001656": {
+      "mappedTrials": [
+        "bridge length=5.2 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=37.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=62.3 matched=22 native=0 deep=0 peak=7.9 roof=8 rejected=False",
+        "tunnel length=19.1 matched=20 native=13 deep=11 peak=9.1 roof=8 rejected=False",
+        "bridge length=5.4 matched=3 native=0 deep=0 peak=4.5 roof=8 rejected=False",
+        "bridge length=6.3 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=8.5 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=5.2 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=37.4 matched=29 native=0 deep=0 peak=7.1 roof=8 rejected=False",
+        "tunnel length=62.3 matched=63 native=63 deep=63 peak=10.5 roof=8 rejected=False",
+        "tunnel length=19.1 matched=19 native=19 deep=19 peak=10.0 roof=8 rejected=False",
+        "bridge length=5.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.3 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=8.5 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "fallback mean=12.1 max=33.2 blocks",
+      "length": 305,
+      "tunnel": 82,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 4,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001044_8001044_8001022": {
+      "mappedTrials": [
+        "tunnel length=21.6 matched=18 native=0 deep=0 peak=5.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=26.2 max=54.3 blocks",
+      "length": 394,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 2,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001891_8001891_8002028": {
+      "mappedTrials": [
+        "tunnel length=57.2 matched=43 native=0 deep=0 peak=1.1 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=6.0 max=11.0 blocks",
+      "length": 171,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001874_8001874_8001877": {
+      "mappedTrials": [
+        "tunnel length=30.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=20.4 max=40.0 blocks",
+      "length": 339,
+      "tunnel": 235,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 6,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001064_8001064_8001048": {
+      "mappedTrials": [
+        "tunnel length=19.1 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=36.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=25.5 max=51.1 blocks",
+      "length": 284,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 3,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001764_8001764_8001684": {
+      "mappedTrials": [
+        "tunnel length=12.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=19.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=12.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=31.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=9.8 matched=13 native=0 deep=0 peak=1.1 roof=8 rejected=False",
+        "tunnel length=23.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=12.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=19.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=12.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=31.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=9.8 matched=9 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=23.4 matched=24 native=0 deep=0 peak=6.3 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=5.5 max=18.5 blocks",
+      "length": 161,
+      "tunnel": 0,
+      "trestle": 43,
+      "hosts": 13,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000231_8000231_8000241": {
+      "mappedTrials": [
+        "bridge length=136.7 matched=105 native=88 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=158.0 matched=168 native=157 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=136.7 matched=107 native=98 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=158.0 matched=165 native=165 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=24.9 max=46.1 blocks",
+      "length": 230,
+      "tunnel": 0,
+      "trestle": 221,
+      "hosts": 51,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "元朗 Yuen Long",
+      "to": "HK · C9",
+      "projectedGuideLength": 305.28,
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        28.9,
+        43.99,
+        45.5
+      ]
+    },
+    {
+      "from": "Ախթալա",
+      "to": "AM · C31",
+      "projectedGuideLength": 363.02,
+      "nodes": 29,
+      "median_p95_max_blocks": [
+        3.26,
+        9.01,
+        12.88
+      ]
+    },
+    {
+      "from": "PA · C19",
+      "to": "Estación de Pasajeros de Corozal",
+      "projectedGuideLength": 503.9,
+      "nodes": 32,
+      "median_p95_max_blocks": [
+        25.97,
+        52.17,
+        54.15
+      ]
+    },
+    {
+      "from": "US-RI · C6",
+      "to": "Providence",
+      "projectedGuideLength": 337.47,
+      "nodes": 23,
+      "median_p95_max_blocks": [
+        22.73,
+        48.23,
+        50.19
+      ]
+    },
+    {
+      "from": "Phuzamoya",
+      "to": "SZ · C15",
+      "projectedGuideLength": 448.39,
+      "nodes": 26,
+      "median_p95_max_blocks": [
+        31.62,
+        63.66,
+        66.34
+      ]
+    },
+    {
+      "from": "Selja",
+      "to": "TN · C472",
+      "projectedGuideLength": 353.55,
+      "nodes": 24,
+      "median_p95_max_blocks": [
+        7.81,
+        31.78,
+        32.69
+      ]
+    },
+    {
+      "from": "EC · C79",
+      "to": "Hoja Blanca",
+      "projectedGuideLength": 309.6,
+      "nodes": 12,
+      "median_p95_max_blocks": [
+        3.85,
+        12.79,
+        16.65
+      ]
+    },
+    {
+      "from": "EC · C84",
+      "to": "EC · C85",
+      "projectedGuideLength": 393.23,
+      "nodes": 27,
+      "median_p95_max_blocks": [
+        8.93,
+        30.31,
+        31.82
+      ]
+    },
+    {
+      "from": "Balana",
+      "to": "Kadugannawa",
+      "projectedGuideLength": 446.0,
+      "nodes": 27,
+      "median_p95_max_blocks": [
+        16.45,
+        35.28,
+        38.04
+      ]
+    },
+    {
+      "from": "Weherahena",
+      "to": "Kekanadura",
+      "projectedGuideLength": 238.79,
+      "nodes": 13,
+      "median_p95_max_blocks": [
+        6.49,
+        10.26,
+        10.48
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {},
+  "seed": 715191,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1",
+    "Mountain s8001767_8001767 surveyed 271, grading at 270, floor 111",
+    "Mountain s8001656_8001656 surveyed 137, grading at 138, floor 110",
+    "Mountain s8001874_8001874 surveyed 158, grading at 150, floor 110",
+    "Mountain s8001877_8001877 surveyed 165, grading at 157, floor 110",
+    "Mountain s8001764_8001764 surveyed 316, grading at 311, floor 111",
+    "Mountain s8001684_8001684 surveyed 304, grading at 305, floor 111",
+    "Mountain s8000231_8000231 surveyed 111, grading at 114, floor 110",
+    "Mountain s8000241_8000241 surveyed 111, grading at 114, floor 110",
+    "Viaduct support plan: 764 fitted samples promoted to native trestle"
+  ]
+}

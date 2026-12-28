@@ -1,0 +1,133 @@
+{
+  "revision": "a6da2db19254e9fc1ed75f51db250035266b67c0a88fab65bdff365f0446ecdc",
+  "dll": "c3ff3d2119615b9a2dd6c9afd69e9b51ee9638fccbfdc783cfa0024f6d31fd6d",
+  "named": 519,
+  "sites": 1195,
+  "sections": 1205,
+  "airfields": 160,
+  "previousSections": 545,
+  "changedLines": [],
+  "lostEdges": 0,
+  "reversedBridges": [],
+  "lostRoutes": 0,
+  "confirmedItineraries": 1032,
+  "facilities": 4,
+  "native": {
+    "journey": {
+      "passed": 292,
+      "total": 1032
+    },
+    "section": {
+      "passed": 2410,
+      "total": 2410
+    },
+    "leg": {
+      "passed": 1134,
+      "total": 1134
+    },
+    "both_directions": 1205,
+    "reachable_with_changes": 519,
+    "most_changes": 13
+  },
+  "saved": {
+    "columns": 24092,
+    "checked": 64549,
+    "missing": 0,
+    "in_use": 64549,
+    "missing_in_use": 0,
+    "matching_coordinates": true
+  },
+  "runwaySamples": 39164,
+  "areas": {
+    "EE": {
+      "named": 140,
+      "airfields": 35,
+      "sections": 277,
+      "track": {
+        "median": 7.94,
+        "mean": 17.31,
+        "p95": 59.32,
+        "max": 203.87,
+        "within20_pct": 70.63
+      },
+      "stations": {
+        "median": 2.85,
+        "mean": 8.98,
+        "p95": 50.42,
+        "max": 75.2,
+        "within20_pct": 87.14
+      },
+      "airports": {
+        "median": 0.6,
+        "mean": 68.2,
+        "p95": 303.08,
+        "max": 325.2,
+        "within20_pct": 57.14
+      }
+    },
+    "LT": {
+      "named": 173,
+      "airfields": 66,
+      "sections": 451,
+      "track": {
+        "median": 11.51,
+        "mean": 21.52,
+        "p95": 70.86,
+        "max": 380.97,
+        "within20_pct": 64.85
+      },
+      "stations": {
+        "median": 2.9,
+        "mean": 11.71,
+        "p95": 48.16,
+        "max": 248.2,
+        "within20_pct": 89.6
+      },
+      "airports": {
+        "median": 0.5,
+        "mean": 41.95,
+        "p95": 212.15,
+        "max": 290.4,
+        "within20_pct": 71.21
+      }
+    },
+    "LV": {
+      "named": 206,
+      "airfields": 59,
+      "sections": 477,
+      "track": {
+        "median": 8.22,
+        "mean": 19.73,
+        "p95": 92.13,
+        "max": 271.98,
+        "within20_pct": 73.42
+      },
+      "stations": {
+        "median": 6.55,
+        "mean": 17.46,
+        "p95": 75.0,
+        "max": 175.6,
+        "within20_pct": 77.18
+      },
+      "airports": {
+        "median": 0.4,
+        "mean": 39.37,
+        "p95": 191.1,
+        "max": 379.8,
+        "within20_pct": 74.58
+      }
+    }
+  },
+  "ready": {
+    "Kalns": "mapped",
+    "Kybartai": "inferred",
+    "Liep\u0101ja": "inferred",
+    "Muuga": "mapped"
+  },
+  "skipped": {
+    "Musta": "skipped: occupied by peat-verysparse",
+    "Kaunas": "skipped: terrain difference -8 at 2166973, 114, 390958",
+    "Bugeniai": "skipped: occupied by peat-verysparse",
+    "Ventspils-1": "skipped: water at 2141002, 108, 363061"
+  }
+}

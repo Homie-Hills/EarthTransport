@@ -1,0 +1,202 @@
+{
+  "revision": "8eb80f87ba5f1dc322e7e89fd0e1e0282c34b242d446655f9f253006a0226944",
+  "scope": "selected",
+  "restart": true,
+  "placed": 43,
+  "railNodes": 756,
+  "componentSizes": [
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "selectedLinks": 13,
+  "directionalPasses": 26,
+  "directionalTests": 26,
+  "asymmetricEdges": 0,
+  "missingBlocks": 0,
+  "runways": {
+    "sites": 6,
+    "samples": 1674
+  },
+  "offsetSamples": 827,
+  "offsetBlocks": {
+    "median": 13.12,
+    "p95": 51.9,
+    "maximum": 77.51
+  },
+  "failures": [],
+  "brokenGeometry": [],
+  "links": [
+    {
+      "id": "L1583",
+      "a": "Zwardoń",
+      "b": "Laliki",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 14.33,
+        "p95": 53.86,
+        "maximum": 57.71
+      }
+    },
+    {
+      "id": "L1870",
+      "a": "Zgorzelec",
+      "b": "PL · C999",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 18.83,
+        "p95": 22.35,
+        "maximum": 23.02
+      }
+    },
+    {
+      "id": "L2194",
+      "a": "Chałupki",
+      "b": "PL · CZ · border",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 13.95,
+        "p95": 29.23,
+        "maximum": 29.73
+      }
+    },
+    {
+      "id": "L4068",
+      "a": "Zgorzelec Miasto",
+      "b": "Zgorzelec",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 28.47,
+        "p95": 54.01,
+        "maximum": 54.36
+      }
+    },
+    {
+      "id": "L4815",
+      "a": "Görlitz",
+      "b": "Zgorzelec",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 4.26,
+        "p95": 14.12,
+        "maximum": 15.58
+      }
+    },
+    {
+      "id": "L4816",
+      "a": "Görlitz-Rauschwalde",
+      "b": "Görlitz",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 9.67,
+        "p95": 14.41,
+        "maximum": 15.31
+      }
+    },
+    {
+      "id": "L4841",
+      "a": "Frankfurt (Oder) Oderbrücke",
+      "b": "PL · BB · border",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 20.36,
+        "p95": 48.78,
+        "maximum": 49.5
+      }
+    },
+    {
+      "id": "L4842",
+      "a": "PL · BB · border",
+      "b": "Słubice",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 6.54,
+        "p95": 19.54,
+        "maximum": 19.76
+      }
+    },
+    {
+      "id": "L4843",
+      "a": "Frankfurt (Oder)",
+      "b": "Frankfurt (Oder) Oderbrücke",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 29.45,
+        "p95": 43.78,
+        "maximum": 45.92
+      }
+    },
+    {
+      "id": "L4844",
+      "a": "PL · CZ · border",
+      "b": "Bohumín přednádraží",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 23.12,
+        "p95": 74.9,
+        "maximum": 77.51
+      }
+    },
+    {
+      "id": "L4845",
+      "a": "Bohumín-Vrbice",
+      "b": "Bohumín přednádraží",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 17.94,
+        "p95": 28.45,
+        "maximum": 28.93
+      }
+    },
+    {
+      "id": "L4848",
+      "a": "Skalité-Serafínov",
+      "b": "Zwardoń",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 7.49,
+        "p95": 11.84,
+        "maximum": 12.08
+      }
+    },
+    {
+      "id": "L4849",
+      "a": "Skalité-Kudlov",
+      "b": "Skalité-Serafínov",
+      "connected": true,
+      "forward": true,
+      "back": true,
+      "offset": {
+        "median": 31.95,
+        "p95": 42.37,
+        "maximum": 43.2
+      }
+    }
+  ]
+}

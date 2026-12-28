@@ -1,0 +1,71 @@
+{
+  "revision": "dc94f09afa1994137eeb13909130b0a8e0677cd7a717d68fb718a815f39f369f",
+  "countries": {
+    "CZ": {
+      "named": 2774,
+      "reachable": 2757,
+      "airfields": 278
+    },
+    "DE": {
+      "named": 7995,
+      "reachable": 7564,
+      "airfields": 880
+    },
+    "EE": {
+      "named": 140,
+      "reachable": 140,
+      "airfields": 35
+    },
+    "LT": {
+      "named": 173,
+      "reachable": 170,
+      "airfields": 66
+    },
+    "LV": {
+      "named": 206,
+      "reachable": 202,
+      "airfields": 59
+    },
+    "PL": {
+      "named": 3512,
+      "reachable": 3347,
+      "airfields": 335
+    },
+    "SK": {
+      "named": 978,
+      "reachable": 918,
+      "airfields": 118
+    }
+  },
+  "components": 139,
+  "crossings": {
+    "LT-LV": 4,
+    "EE-LV": 1,
+    "LT-PL": 1,
+    "PL-SK": 3,
+    "DE-PL": 11,
+    "CZ-PL": 10,
+    "CZ-DE": 13,
+    "CZ-SK": 7
+  },
+  "sectionCountsFromRiga": {
+    "Berlin Hauptbahnhof": 388,
+    "München Hauptbahnhof": 584,
+    "Hamburg Hauptbahnhof": 450,
+    "Köln Hauptbahnhof": 563,
+    "Frankfurt (Main) Hauptbahnhof": 551,
+    "Dresden Hbf": 404,
+    "Frankfurt (Oder)": 343,
+    "Garmisch-Partenkirchen": 615,
+    "Niebüll": 491,
+    "Bad Brambach": 482,
+    "Plesná": 484,
+    "Praha hlavní nádraží": 436,
+    "Brno hlavní nádraží": 403,
+    "Ostrava hlavní nádraží": 349,
+    "Bratislava hlavná stanica": 420,
+    "Žilina osobná stanica": 369,
+    "Košice": 416
+  },
+  "railSections": 24194
+}

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earth Transport · Tunnel and bridge survey</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#132e36;--green:#007564;--old:#885843;--blue:#375e94;--gold:#e3a139}
+body{margin:0 auto;background:#f6f5ef;color:var(--ink);max-width:1260px;padding:28px 4% 65px;font:16px/1.45 system-ui,sans-serif}
+header{border-top:5px solid var(--ink);padding:17px 0 12px}
+small,dt,th,.tag{font-size:12px;text-transform:uppercase;letter-spacing:.09em;font-weight:680;color:#43666b}
+h1,h2,h3{font:600 clamp(34px,4.4vw,62px)/1.1 Georgia,serif;letter-spacing:-.035em;margin:.2em 0}
+h2{font-size:clamp(26px,3vw,38px);overflow-wrap:anywhere}h3{font-size:23px;margin:.6em 0}
+p{margin:8px 0}a{color:#00645b}main{display:grid;grid-template-columns:minmax(275px,1fr) 2.16fr;gap:28px;padding:22px 0;border-top:1px solid #90aaa8}
+section,aside{min-width:0}select{width:100%;padding:10px;font:inherit;border:1px solid #94b2ad;background:white;color:var(--ink);border-radius:3px;margin:4px 0 14px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:14px 10px}dt{letter-spacing:.05em}dd{margin:0;font-size:23px;font-weight:550}
+nav{display:flex;gap:4px 16px;flex-wrap:wrap;margin-bottom:11px;font-weight:650;font-size:14px}input{accent-color:currentColor;vertical-align:middle}
+label{cursor:pointer}canvas{display:block;width:100%;border:1px solid #c2d4d1;background:white}
+.scroll{overflow:auto}table{width:100%;text-align:right;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:15px;margin:6px 0}
+th,td{padding:10px 12px;border-bottom:1px solid #cbd6d4;white-space:nowrap}th:first-child,td:first-child{text-align:left;padding-left:4px}
+button{font:inherit;border:0;color:#035855;cursor:pointer;text-decoration:underline;text-underline-offset:3px;background:none;text-align:left}
+tr.active{background:#dfebe4}p.note,footer{font-size:14px;color:#476168}footer{margin-top:24px;padding-top:14px;border-top:2px solid #18555b}
+#readout{margin-top:7px;display:block;font-variant-numeric:tabular-nums;min-height:1.5em;font-size:14px}
+#compare{font-variant-numeric:tabular-nums;border-left:3px solid var(--gold);padding-left:12px;margin-top:15px}
+#summary{font-weight:500;color:#34535c}
+@media(max-width:780px){main{grid-template-columns:1fr;gap:12px;padding:14px 0}body{padding:12px 4%}dl{gap:7px;margin:12px 0}dd{font-size:20px}}
+</style></head>
+<body><header><small>Earth Transport &nbsp; / &nbsp; 1:10 &nbsp; / &nbsp; Vintage Story 1.22.8</small>
+<h1>Through ridges, across water</h1><p id="summary"></p></header>
+<main><aside><label for="route" class="tag">Measured section</label><select id="route"></select>
+<div id="location" class="tag"></div><h2 id="name"></h2>
+<dl id="metrics"></dl><div id="compare"></div><p class="note" id="context"></p>
+</aside>
+<section><nav>
+<label style="color:#375e94"><input type="checkbox" id="guide" checked> Mapped track</label>
+<label style="color:#885843" id="oldLabel"><input type="checkbox" id="old" checked> Previous rail</label>
+<label style="color:#007564"><input type="checkbox" id="newRail" checked> New rail</label>
+<label style="color:#ab660d"><input type="checkbox" id="cross" checked> Mapped spans</label>
+</nav><canvas id="plan" width="1200" height="590" aria-label="North-up plan of mapped, previous and new tracks"></canvas>
+<p class="note">Rail elevation in game blocks, from the first station exit to the second</p>
+<canvas id="profile" width="1200" height="250" aria-label="Rail elevation with measured cover and clearance"></canvas>
+<output id="readout">Point at the elevation curve to inspect the same position on the map.</output>
+</section></main>
+<h3>Mapped crossings on this section</h3>
+<p class="note">Each pair reads from previous to new. Distance is the median horizontal distance from the mapped span to the nearest point on the saved rail, in blocks. The new result shows what the planner found. The last column counts nearby rail samples with overhead cover for a tunnel, or air or water below for a bridge.</p>
+<div class="scroll"><table id="spans"><thead><tr><th>Type</th><th>New result</th><th>Map length</th><th>Distance</th><th>Planner samples¹</th><th>Terrain samples²</th></tr></thead><tbody></tbody></table></div>
+<p class="note">¹ Samples classified as the expected structure. Short spans below the planning threshold are marked “skipped”. ² Sampled about once per block along the actual rail curve. Trees, overpasses and water can give similar readings. The measurements alone cannot establish exact portal or deck positions.</p>
+<h3>All test runs</h3><p class="note">Select a section to see the measured track. Repeated station pairs show different world seeds. Tunnel and trestle lengths cover the entire connection, including any structures away from the mapped spans.</p>
+<div class="scroll"><table id="all"><thead><tr><th>Section</th><th>Seed</th><th>Rail length</th><th>Tunnel</th><th>Trestle</th><th>Steam passes</th></tr></thead><tbody></tbody></table></div>
+<footer>Saved rail measurements from private test servers. All drives used single uncoupled steam locomotives on preloaded track. Railways © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via Geofabrik. <a href="Crossings.md">Test notes and limitations</a></footer>
+<script>
+const {rows,stats}=__DATA__,$=id=>document.getElementById(id),pick=$('route'),num=n=>n==null?'—':n.toLocaleString('en-US',{maximumFractionDigits:1})
+function add(p,t,v){const child=document.createElement(t);child.textContent=v;p.appendChild(child);return child}
+const names={tunnel:'Tunnel',bridge:'Bridge',viaduct:'Viaduct'}
+$('summary').textContent=stats.uniqueLines+' distinct sections · '+rows.length+' tests on '+stats.seeds.length+' seeds · '+stats.passes+' one-way steam runs · '+num(stats.samples)+' rail samples'
+rows.forEach((r,i)=>{
+ add(pick,'option',r.region+' · '+r.label+' · '+r.seed).value=i
+ const tr=add($('all').tBodies[0],'tr','')
+ add(add(tr,'td',''),'button',r.label).onclick=()=>{pick.selectedIndex=i;update();document.querySelector('main').scrollIntoView()}
+ for(const v of [r.seed,num(r.now.distance),num(r.totals.tunnel),num(r.totals.trestle),'2 / 2']) add(tr,'td',v)
+})
+function pair(a,b){return a==null?num(b):num(a)+' → '+num(b)}
+function update(){
+ const r=rows[pick.selectedIndex],b=r.before
+ $('name').textContent=r.label
+ $('location').textContent=r.region+'  /  seed '+r.seed
+ $('oldLabel').hidden=!b
+ const box=$('metrics');box.replaceChildren()
+ for(const [key,value] of [['Rail length',num(r.now.distance)],['Median offset',num(r.now.offsets[0])],['Tunnel blocks',pair(r.oldTotals?.tunnel,r.totals.tunnel)],['Trestle blocks',pair(r.oldTotals?.trestle,r.totals.trestle)]]){
+  const d=add(box,'div','');add(d,'dt',key);add(d,'dd',value)
+ }
+ $('compare').textContent=b?'The 95th percentile distance from the saved rail to the guide changed from '+num(b.offsets[1])+' to '+num(r.now.offsets[1])+' blocks.':'Only the new build has continuous rail measurements for this section.'
+ $('context').textContent=(r.grade?'Planner grade '+(r.priorGrade&&r.priorGrade!==r.grade?r.priorGrade+' → ':'')+r.grade+'. ':'')+'Both steam runs passed. Each locomotive traversed the full track and stopped within ten blocks of the opposite exit.'
+ const tb=$('spans').tBodies[0];tb.replaceChildren()
+ if(!r.spans.length)add(add(tb,'tr',''),'td','No mapped spans on this control section.').colSpan=6
+ r.spans.forEach((s,i)=>{
+   const tr=add(tb,'tr','')
+   const status={belowMinimum:'Too short',noNearbySamples:'Outside corridor',shortCover:s.peak!=null&&s.peak<s.roof?'Cover peaks at '+num(s.peak)+' / '+s.roof:'Cover too short',notClassified:'Unclassified',noFinalStructure:'No structure built',plannerAndSection:'Classified'}
+   for(const v of [names[s.kind],status[s.state],num(s.length),pair(b?.spans[i].median,r.now.spans[i].median),s.state==='belowMinimum'?'skipped':pair(s.before?.classified,s.classified),pair(s.priorRail?.proxy,s.finalRail.proxy)])add(tr,'td',v)
+ })
+ Array.from($('all').tBodies[0].rows).forEach((tr,i)=>tr.classList.toggle('active',i===pick.selectedIndex))
+ paint()
+}
+function base(ctx,h){ctx.fillStyle='#fff';ctx.fillRect(0,0,1200,h);ctx.lineCap=ctx.lineJoin='round';ctx.font=$('plan').clientWidth<480?'32px system-ui':'22px system-ui';ctx.fillStyle='#375860'}
+function line(ctx,points,color,width,dash=[]){
+ ctx.beginPath();points.forEach(([x,z],i)=>i?ctx.lineTo(x,z):ctx.moveTo(x,z));ctx.lineWidth=width;ctx.setLineDash(dash);ctx.strokeStyle=color;ctx.stroke();ctx.setLineDash([])
+}
+function dot(ctx,x,y){ctx.fillStyle='#b04426';ctx.beginPath();ctx.arc(x,y,11,0,7);ctx.fill();ctx.lineWidth=3;ctx.strokeStyle='white';ctx.stroke()}
+function paint(at){
+ const r=rows[pick.selectedIndex],ctx=$('plan').getContext('2d'),prof=$('profile').getContext('2d')
+ const paths=[r.now.path,...(r.before?[r.before.path]:[])],pts=[...r.trace,...paths.flatMap(ps=>ps.map(([x,y,z])=>[x,z])),...r.mapped.flatMap(([k,p])=>p)]
+ const xs=pts.map(p=>p[0]),zs=pts.map(p=>p[1]),l=Math.min(...xs),t=Math.min(...zs),w=Math.max(...xs)-l,h=Math.max(...zs)-t
+ const scale=Math.min(1060/(w||1),450/(h||1)),map=([x,z])=>[600+(x-l-w/2)*scale,276+(z-t-h/2)*scale]
+ const grid=[5,10,20,50,100,200,500].find(n=>n*scale>=78)||1000
+ base(ctx,590)
+ for(let i=-10;i<=10;i++)line(ctx,[[600+i*grid*scale,0],[600+i*grid*scale,590]],'#e5efee',2)
+ for(let i=-5;i<=5;i++)line(ctx,[[0,276+i*grid*scale],[1200,276+i*grid*scale]],'#e5efee',2)
+ if($('cross').checked)for(const [type,ps] of r.mapped)line(ctx,ps.map(map),'#edac42c9',22)
+ if($('guide').checked)line(ctx,r.trace.map(map),'#375e94',5,[13,10])
+ const palette=['#007564','#995637']
+ const ys=paths.flatMap(ps=>ps.map(p=>p[1])),min=Math.floor(Math.min(...ys))-1,range=Math.ceil(Math.max(...ys))-min+1
+ base(prof,250)
+ for(const f of [0,.5,1]){
+  const y=208-f*168;line(prof,[[90,y],[1160,y]],'#d9e5e3',2);prof.fillText(num(min+f*range),10,y+7,73)
+ }
+ const X=(i,n)=>90+1070*i/(n-1),Y=y=>208-168*(y-min)/range
+ for(let j=paths.length-1;j>=0;j--){
+  if(!$(j===1?'old':'newRail').checked)continue
+  const ps=paths[j], n=ps.length
+  line(ctx,ps.map(([x,y,z])=>map([x,z])),palette[j],j===0?7:6,j?[16,9]:[])
+  const graph=ps.map(([x,y,z],i)=>[X(i,n),Y(y)])
+  line(prof,graph,palette[j],j===0?6:5,j?[15,8]:[])
+  if(!j&&$('cross').checked)for(const s of r.now.spans)for(const i of s.indices){
+   const [x,y]=graph[i];line(prof,[[x,y+10],[x,y+16]],'#d38a1c',4)
+  }
+ }
+ line(ctx,[[40,530],[40,542],[40+scale*grid,542],[40+scale*grid,530]],'#18333b',4)
+ ctx.fillText(grid+' blocks',40,578);ctx.fillText('↑ N',1100,48)
+ if(at!=null&&$('newRail').checked){
+  const n=r.now.path.length,i=Math.round(at*(n-1)),[x,y,z]=r.now.path[i]
+  dot(ctx,...map([x,z]));dot(prof,X(i,n),Y(y))
+  $('readout').textContent='New rail · sample '+(i+1)+' of '+n+' · elevation '+num(y)+' blocks'
+ }else $('readout').textContent='Orange marks under the profile show cover or clearance near mapped spans. Point at the curve to inspect.'
+}
+$('profile').onpointermove=e=>{const b=e.currentTarget.getBoundingClientRect();paint(Math.min(1,Math.max(0,((e.clientX-b.left)*1200/b.width-90)/1070)))}
+$('profile').onpointerleave=()=>paint()
+document.querySelectorAll('input,select').forEach(el=>el.onchange=update)
+pick.selectedIndex=Math.max(0,rows.findIndex(r=>r.before&&r.region==='EC'&&r.totals.tunnel>0))
+update()
+</script></body></html>

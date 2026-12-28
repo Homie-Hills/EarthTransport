@@ -1,0 +1,45 @@
+{
+  "revision": "0306b39feca779ae5507d2d1a6f1aad929d8ce77ab2058854bdf988f86ff6b35",
+  "preservedRevision": "a6da2db19254e9fc1ed75f51db250035266b67c0a88fab65bdff365f0446ecdc",
+  "anchor": "LT/w346373335",
+  "sites": 1244,
+  "sections": 1254,
+  "airports": 162,
+  "namedByCountry": {
+    "LV": 206,
+    "EE": 140,
+    "LT": 173,
+    "PL": 27
+  },
+  "addedSites": {
+    "station": 13,
+    "yard": 2,
+    "halt": 12,
+    "loop": 22
+  },
+  "addedSections": 49,
+  "addedAirfields": [
+    "EPBK",
+    "EPSU"
+  ],
+  "minimumNewSiteSpacingBlocks": 175.75,
+  "sourceWaysByGaugeMm": {
+    "1435": 96,
+    "1520": 7
+  },
+  "facilityCandidatesByCountry": {
+    "EE": 2,
+    "LT": 3,
+    "LV": 3,
+    "PL": 1
+  },
+  "polishTurntableSource": {
+    "kind": "turntable",
+    "coord": [
+      23.1300717,
+      53.1269877
+    ],
+    "ref": "w220673720",
+    "metres": 819
+  }
+}

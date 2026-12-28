@@ -1,0 +1,13 @@
+{
+  "revision": "07bbbf90bcc943df2e2a4d0145fc6908a4facc0a23250f666205969c793b65c9",
+  "dll": "ca13db026b52082f2cdd69d43306568549131736fcb63d1b57de9fdf049fae20",
+  "originalRailRecords": 952,
+  "smokeJobs": 3,
+  "runwaySamples": 14382,
+  "fieldAttempts": 24,
+  "liveJourneys": 410,
+  "liveExamples": 6,
+  "verified": 207,
+  "sections": 478,
+  "status": "pass"
+}

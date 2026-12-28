@@ -1,0 +1,216 @@
+{
+  "profile": "WestTerrainAutoC",
+  "finalBuild": true,
+  "testedZipSHA256": "48c20e562498a538df0421b452887169e52a4cab474cad00fdd806880de9c5cc",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "Ախթալա > AM · C31",
+    "PA · C19 > Estación de Pasajeros de Corozal",
+    "US-RI · C6 > Providence",
+    "Phuzamoya > SZ · C15",
+    "Selja > TN · C472",
+    "EC · C79 > Hoja Blanca",
+    "Weherahena > Kekanadura",
+    "UDYZ",
+    "MPTO",
+    "KPVD",
+    "FDMS",
+    "DTNH",
+    "SEQM",
+    "VCBI"
+  ],
+  "scale": 10,
+  "status": "0 pending, 23 placed, 5 unsuccessful this session. Hoja Blanca Rejected / EC · C79 – Hoja Blanca Skipped / FDMS Rejected / VCBI Rejected",
+  "routes": [
+    "/etroute Ախթալա > AM · C31 | Ախթալա → AM · C31 · direct · 409 blocks",
+    "/etroute AM · C31 > Ախթալա | AM · C31 → Ախթալա · direct · 409 blocks",
+    "/etroute PA · C19 > Estación de Pasajeros de Corozal | PA · C19 → Estación de Pasajeros de Corozal · direct · 490 blocks",
+    "/etroute Estación de Pasajeros de Corozal > PA · C19 | Estación de Pasajeros de Corozal → PA · C19 · direct · 490 blocks",
+    "/etroute US-RI · C6 > Providence | US-RI · C6 → Providence · direct · 330 blocks",
+    "/etroute Providence > US-RI · C6 | Providence → US-RI · C6 · direct · 330 blocks",
+    "/etroute Phuzamoya > SZ · C15 | Phuzamoya → SZ · C15 · direct · 407 blocks",
+    "/etroute SZ · C15 > Phuzamoya | SZ · C15 → Phuzamoya · direct · 407 blocks",
+    "/etroute Selja > TN · C472 | Selja → TN · C472 · direct · 334 blocks",
+    "/etroute TN · C472 > Selja | TN · C472 → Selja · direct · 334 blocks",
+    "/etroute EC · C79 > Hoja Blanca | Both endpoints must be built first.",
+    "/etroute Hoja Blanca > EC · C79 | Both endpoints must be built first.",
+    "/etroute Weherahena > Kekanadura | Weherahena → Kekanadura · direct · 234 blocks",
+    "/etroute Kekanadura > Weherahena | Kekanadura → Weherahena · direct · 234 blocks"
+  ],
+  "fields": [
+    "/etfind UDYZ | Zvartnots International Airport UDYZ (AM, large_airport, Placed) /earth tp 40.148942 44.397873",
+    "/etfind MPTO | Tocumen International Airport MPTO (PA, large_airport, Placed) /earth tp 9.071358 -79.383475",
+    "/etfind KPVD | Rhode Island T. F. Green International Airport KPVD (US-RI, large_airport, Placed) /earth tp 41.725030 -71.425624",
+    "/etfind FDMS | Matsapha International Airport FDMS (SZ, medium_airport, Rejected) /earth tp -26.528919 31.307577",
+    "/etfind DTNH | Enfidha - Hammamet International Airport DTNH (TN, medium_airport, Placed) /earth tp 36.075867 10.438588",
+    "/etfind SEQM | Mariscal Sucre International Airport SEQM (EC, large_airport, Placed) /earth tp -0.127733 -78.354297",
+    "/etfind VCBI | Bandaranaike International Colombo Airport VCBI (LK, large_airport, Rejected) /earth tp 7.180760 79.884102"
+  ],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 281,
+  "sections": {
+    "l8000841_8000841_8000941": {
+      "mappedTrials": [
+        "tunnel length=32.8 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=7.6 max=15.2 blocks",
+      "length": 354,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001044_8001044_8001022": {
+      "mappedTrials": [
+        "tunnel length=21.6 matched=18 native=0 deep=0 peak=5.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=26.2 max=54.3 blocks",
+      "length": 394,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 2,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001064_8001064_8001048": {
+      "mappedTrials": [
+        "tunnel length=19.1 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=36.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=25.5 max=51.1 blocks",
+      "length": 284,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 3,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001083_8001083_8001107": {
+      "mappedTrials": [
+        "bridge length=19.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=37.5 max=70.4 blocks",
+      "length": 328,
+      "tunnel": 0,
+      "trestle": 12,
+      "hosts": 5,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001293_8001293_8001656": {
+      "mappedTrials": [
+        "bridge length=5.2 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=37.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=62.3 matched=22 native=0 deep=0 peak=7.9 roof=8 rejected=False",
+        "tunnel length=19.1 matched=20 native=13 deep=11 peak=9.1 roof=8 rejected=False",
+        "bridge length=5.4 matched=3 native=0 deep=0 peak=4.5 roof=8 rejected=False",
+        "bridge length=6.3 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=8.5 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "fallback mean=20.1 max=52.1 blocks",
+      "length": 279,
+      "tunnel": 13,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001891_8001891_8002028": {
+      "mappedTrials": [
+        "tunnel length=57.2 matched=43 native=0 deep=0 peak=1.1 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=6.0 max=11.0 blocks",
+      "length": 171,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "Ախթալա",
+      "to": "AM · C31",
+      "projectedGuideLength": 363.02,
+      "nodes": 28,
+      "median_p95_max_blocks": [
+        9.91,
+        13.52,
+        14.01
+      ]
+    },
+    {
+      "from": "PA · C19",
+      "to": "Estación de Pasajeros de Corozal",
+      "projectedGuideLength": 503.9,
+      "nodes": 32,
+      "median_p95_max_blocks": [
+        25.97,
+        52.17,
+        54.15
+      ]
+    },
+    {
+      "from": "US-RI · C6",
+      "to": "Providence",
+      "projectedGuideLength": 337.47,
+      "nodes": 23,
+      "median_p95_max_blocks": [
+        22.73,
+        48.23,
+        50.19
+      ]
+    },
+    {
+      "from": "Phuzamoya",
+      "to": "SZ · C15",
+      "projectedGuideLength": 448.39,
+      "nodes": 26,
+      "median_p95_max_blocks": [
+        38.14,
+        67.96,
+        68.16
+      ]
+    },
+    {
+      "from": "Selja",
+      "to": "TN · C472",
+      "projectedGuideLength": 353.55,
+      "nodes": 22,
+      "median_p95_max_blocks": [
+        18.39,
+        45.37,
+        50.12
+      ]
+    },
+    {
+      "from": "Weherahena",
+      "to": "Kekanadura",
+      "projectedGuideLength": 238.79,
+      "nodes": 13,
+      "median_p95_max_blocks": [
+        6.49,
+        10.26,
+        10.48
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {},
+  "seed": 715191,
+  "decisions": [
+    "Mountain s8001656_8001656 surveyed 137, grading at 138, floor 110"
+  ]
+}

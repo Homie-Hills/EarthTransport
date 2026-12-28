@@ -1,0 +1,10 @@
+OurAirports fixed-wing records matched 55
+Network components [471, 4]
+Estimated source trace km 1703.7
+Rail sites Counter({'loop': 261, 'station': 138, 'halt': 62, 'border': 8, 'stop': 6})
+Airfields Counter({'small_airport': 51, 'airstrip': 4, 'medium_airport': 2, 'large_airport': 2})
+Airport shifts 13 max 380
+Connected stations and halts 206 support sites 269
+Sections 477 unique directional exits 954
+Payload SHA256 b7de4d9826e9e6aa681b6f6c375391467830f72a09a56712237b6b4c9f46c4dd
+PASS

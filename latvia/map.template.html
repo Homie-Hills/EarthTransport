@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latvia · Earth Transport</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ed;color:#193732;font:15px "Segoe UI",sans-serif;display:grid;height:100dvh;grid-template-columns:315px 1fr}aside{padding:26px 22px;overflow:auto;border-right:1px solid #98b4aa}h1{font:46px Georgia;margin:12px 0 4px}h2{font-size:20px;margin:4px 0 10px;line-height:1.15}p{line-height:1.5;margin:8px 0 18px}small{font-size:11px;font-weight:bold;letter-spacing:1.7px;color:#52685d;text-transform:uppercase}input[type=search],button,code{font:inherit;padding:10px 12px;border:1px solid #aabfb6;border-radius:6px;background:#fffefa;color:inherit}input[type=search],code{width:100%}input{accent-color:#17614c}button,label{cursor:pointer}button:hover{background:#e4ebe1}label{display:flex;align-items:center;gap:8px;padding:5px 0}b{margin-left:auto;font-variant-numeric:tabular-nums}#results{max-height:172px;overflow:auto}#results button{width:100%;text-align:left;font-size:14px}#filters{margin:16px 0}#card{border-top:1px solid #b1c6ba;padding-top:18px}code{display:block;font:13px Consolas,monospace;user-select:all}#copy{margin:8px 0;background:#174e40;color:white;width:100%}main{position:relative;overflow:hidden;background:#d9e9e9}canvas{display:block;touch-action:none;width:100%;height:100%;cursor:grab}nav,footer,#tip{position:absolute}nav{right:16px;top:16px;display:flex;gap:4px}footer{bottom:0;left:0;width:100%;background:#f6f5eded;font-size:12px;padding:9px 16px}a{color:inherit}#tip{background:#123c36;color:white;padding:6px 10px;border-radius:4px;pointer-events:none;font-size:13px}i{display:inline-block;width:9px;height:9px;background:var(--color);border-radius:50%}#note{font-size:13px;color:#51685f}
+@media(max-width:750px){body{grid-template-columns:1fr;grid-template-rows:56dvh 44dvh}main{grid-row:1}aside{padding:12px 18px}h1{font-size:26px}#filters{margin:5px 0}label{padding:2px 0}#card{padding-top:8px}footer{font-size:10px}}
+</style>
+<aside><small>Earth Transport &nbsp; / &nbsp; 1:10</small><h1>Latvia</h1>
+<p>Explore the plan. Select a site for its in-game teleport command.</p>
+<input id="q" type="search" placeholder="Find a place or airport code…" aria-label="Find a place"><div id="results"></div>
+<div id="filters"></div><div id="card"><small id="kind"></small><h2 id="name"></h2><p id="detail"></p><code id="cmd"></code><button id="copy">Copy command</button></div>
+<p id="note">Lines show mapped routes. Dots show planned sites. The generators may shift, reroute or skip them. Drag to pan and scroll to zoom.</p></aside>
+<main><canvas></canvas><nav><button id="less" aria-label="Zoom out">−</button><button id="more" aria-label="Zoom in">+</button><button id="all">Fit Latvia</button></nav><div id="tip" hidden></div>
+<footer>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL · Geofabrik &nbsp; / &nbsp; <a href="https://ourairports.com/data/">OurAirports</a> &nbsp; / &nbsp; <a href="https://data.gov.lv/dati/dataset/dezlcela-stacijas-un-pieturas-punkti">Latvia Open Data</a></footer></main>
+<script>
+const data=__DATA__, outline=__BORDER__.coordinates[0], $=id=>document.getElementById(id);
+const sites=data.stations.concat(data.airports),can=document.querySelector('canvas'),ctx=can.getContext('2d');
+const groups=['Rail sections','Stations and stops','Airfields','Loops and border sites'],colors=['#9f3645','#72253a','#005e8d','#68886e'];
+const group=t=>t.code?2:/loop|border/.test(t.kind)?3:1;
+let chosen=sites.find(s=>s.code==='EVRA'),zoom=1,cx=24.60,cy=56.85,W,H,S,drag;
+let checks=groups.map((g,i)=>{
+ let row=document.createElement('label');row.innerHTML='<input type="checkbox" '+(i<3?'checked':'')+'><i style="--color:'+colors[i]+'"></i>'+g+'<b>'+(i?sites.filter(t=>group(t)===i).length:data.links.length)+'</b>';
+ $('filters').append(row);row.firstChild.onchange=draw;return row.firstChild;
+});
+function project([x,y]){return [W/2+(x-cx)*S*.55,H/2+(cy-y)*S]}
+function path(pts){ctx.beginPath();pts.forEach((p,i)=>ctx[i?'lineTo':'moveTo'](...project(p)))}
+function dot(x,y,r,color,stroke='#fff'){ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fillStyle=color;ctx.fill();ctx.strokeStyle=stroke;ctx.lineWidth=1.1;ctx.stroke()}
+function draw(){
+ W=can.clientWidth;H=can.clientHeight;let f=devicePixelRatio;can.width=W*f;can.height=H*f;ctx.scale(f,f);
+ S=Math.min(W/4.25,(H-50)/2.64)*zoom;
+ ctx.fillStyle='#f4f0dd';ctx.strokeStyle='#88a49c';ctx.lineWidth=1.3;path(outline);ctx.fill();ctx.stroke();
+ if(checks[0].checked){ctx.strokeStyle=colors[0];ctx.lineWidth=zoom>3?3:1.9;for(let l of data.links){path(l.trace);ctx.stroke()}}
+  ctx.font='italic 14px Georgia';ctx.textAlign='center';ctx.fillStyle='#59848c';
+ for(let [x,y,t] of [[23.42,57.68,'Gulf of Riga'],[21.37,57.75,'Baltic Sea']])ctx.fillText(t,...project([x,y]));
+ ctx.textAlign='start';
+ let labels=[];
+ for(let t of sites){
+ let g=group(t);if(!checks[g].checked)continue;
+ let [x,y]=project(t.build);if(x<-100||y<0||x>W||y>H)continue;
+ let r=(g===2?4:2.4)+(zoom>4?2:0);
+ if(t.code){ctx.save();ctx.translate(x,y);ctx.rotate(Math.PI/4);ctx.fillStyle=colors[g];ctx.fillRect(-r,-r,2*r,2*r);ctx.strokeStyle='white';ctx.strokeRect(-r,-r,2*r,2*r);ctx.restore()}
+ else dot(x,y,r,colors[g]);
+ if(['Liepāja','Daugavpils','Rīga Centrālā','Rēzekne-2','Ventspils-1','Jelgava','Tukums I','Valmiera','Gulbene','Saldus','Krustpils','Skulte'].includes(t.name)||zoom>6)labels.push([x,y,t.name]);
+ }
+ ctx.font='600 13px Segoe UI';ctx.fillStyle='#203737';ctx.strokeStyle='#fffff4';ctx.lineWidth=3;let seen=[];
+ for(let [x,y,n] of labels){
+ let width=ctx.measureText(n).width;x=x+width+14>W?x-width-7:x+7;y-=6;
+ if(seen.some(([u,v,w])=>Math.abs(v-y)<15&&u<x+width&&x<u+w))continue;
+ ctx.strokeText(n,x,y);ctx.fillText(n,x,y);seen.push([x,y,width]);
+ }
+ if(!checks[group(chosen)].checked)return;const [x,y]=project(chosen.build);dot(x,y,10,'#ffffff60','#13372e');dot(x,y,5,colors[group(chosen)]);
+}
+function choose(t,focus){
+ chosen=t;$('kind').textContent=groups[group(t)]+(t.code?' · '+t.code:'');$('name').textContent=t.name;
+ let dx=Math.round(Math.hypot(...t.coord.map((v,i)=>(v-t.build[i])*11133)));
+ $('detail').textContent=(t.code?t.length+'-block runway · '+(t.axis?'E–W':'N–S')+'. ':'')+(dx?'Planned '+dx+' blocks from the recorded location.':'At the recorded location.');
+ $('cmd').textContent='/earth tp '+t.build.slice().reverse().map(v=>v.toFixed(6)).join(' ');
+ $('copy').textContent='Copy command';$('results').replaceChildren();$('q').value='';
+ if(focus){[cx,cy]=t.build;zoom=Math.max(zoom,12);checks[group(t)].checked=true}
+ draw();
+}
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
+$('q').oninput=()=>{let q=fold($('q').value.trim());$('results').replaceChildren();if(!q)return;
+ for(let t of sites.filter(t=>fold([t.name,t.code,...(t.aliases||[]),t.code==='EVRA'?'rix':''].join(' ')).includes(q)).slice(0,25)){
+ const b=document.createElement('button');b.textContent=t.name+(t.code?' · '+t.code:'');b.onclick=()=>choose(t,true);$('results').append(b)}
+ if(!$('results').children.length)$('results').textContent='No matching site.'
+};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('cmd').textContent);$('copy').textContent='Copied'}catch{getSelection().selectAllChildren($('cmd'));$('copy').textContent='Press Ctrl+C'}};
+function hit(e){let best=11,near;for(let t of sites){if(!checks[group(t)].checked)continue;let [x,y]=project(t.build),d=Math.hypot(x-e.offsetX,y-e.offsetY);if(d<best){best=d;near=t}}return near}
+can.onpointerdown=e=>{can.setPointerCapture(e.pointerId);drag=[e.offsetX,e.offsetY,cx,cy];$('tip').hidden=true};
+can.onpointermove=e=>{
+ if(drag){cx=drag[2]-(e.offsetX-drag[0])/(S*.55);cy=drag[3]+(e.offsetY-drag[1])/S;draw();return}
+ let t=hit(e);$('tip').hidden=!t;if(t){$('tip').textContent=t.name;$('tip').style.left=Math.max(0,Math.min(W-$('tip').offsetWidth,e.offsetX+10))+'px';$('tip').style.top=Math.max(0,e.offsetY-32)+'px'}
+};
+can.onpointerup=e=>{if(drag&&Math.hypot(e.offsetX-drag[0],e.offsetY-drag[1])<5){let t=hit(e);if(t)choose(t,false)}drag=null};
+can.onpointercancel=()=>drag=null;can.onpointerleave=()=>$('tip').hidden=true;
+function scale(f,x=W/2,y=H/2){let was=zoom;zoom=Math.max(1,Math.min(90,zoom*f));cx+=(x-W/2)*(1-was/zoom)/(S*.55);cy-=(y-H/2)*(1-was/zoom)/S;draw()}
+can.onwheel=e=>{e.preventDefault();scale(e.deltaY<0?1.35:1/1.35,e.offsetX,e.offsetY)};
+$('more').onclick=()=>scale(1.6);$('less').onclick=()=>scale(1/1.6);$('all').onclick=()=>{cx=24.60;cy=56.85;zoom=1;draw()};
+window.onresize=draw;choose(chosen,false)
+</script></html>
+
+

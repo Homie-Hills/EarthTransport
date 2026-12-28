@@ -1,0 +1,82 @@
+{
+  "revision": "dc94f09afa1994137eeb13909130b0a8e0677cd7a717d68fb718a815f39f369f",
+  "components": 139,
+  "layouts": {
+    "5": {
+      "sites": 23433,
+      "links": 24194,
+      "representedTraces": 24194,
+      "sharedNamedStops": 0,
+      "namedStopDisplacementBlocksP50P95Max": [
+        0.0,
+        185.44,
+        688.86
+      ],
+      "spansAboveMinimumLength": {
+        "bridge": 13295,
+        "tunnel": 1253
+      }
+    },
+    "10": {
+      "sites": 23433,
+      "links": 24194,
+      "representedTraces": 24194,
+      "sharedNamedStops": 0,
+      "namedStopDisplacementBlocksP50P95Max": [
+        0.0,
+        92.73,
+        344.47
+      ],
+      "spansAboveMinimumLength": {
+        "bridge": 5362,
+        "tunnel": 1093
+      }
+    },
+    "25": {
+      "sites": 13700,
+      "links": 14313,
+      "representedTraces": 23939,
+      "sharedNamedStops": 5498,
+      "namedStopDisplacementBlocksP50P95Max": [
+        4.34,
+        137.79,
+        436.99
+      ],
+      "spansAboveMinimumLength": {
+        "bridge": 1307,
+        "tunnel": 767
+      }
+    },
+    "50": {
+      "sites": 6727,
+      "links": 7278,
+      "representedTraces": 23830,
+      "sharedNamedStops": 9617,
+      "namedStopDisplacementBlocksP50P95Max": [
+        61.89,
+        196.08,
+        495.47
+      ],
+      "spansAboveMinimumLength": {
+        "bridge": 437,
+        "tunnel": 488
+      }
+    },
+    "100": {
+      "sites": 3542,
+      "links": 4042,
+      "representedTraces": 23725,
+      "sharedNamedStops": 12284,
+      "namedStopDisplacementBlocksP50P95Max": [
+        98.88,
+        302.5,
+        632.64
+      ],
+      "spansAboveMinimumLength": {
+        "bridge": 155,
+        "tunnel": 273
+      }
+    }
+  },
+  "zipSHA256": "7f295bfc78674317836e03684a61fe5650bf4b517cf046e0dd70925cb024763b"
+}

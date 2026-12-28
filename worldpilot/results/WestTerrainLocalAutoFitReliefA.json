@@ -1,0 +1,194 @@
+{
+  "profile": "WestTerrainLocalAutoFitReliefA",
+  "finalBuild": true,
+  "testedZipSHA256": "ed74ac255217427ccd1752ad29321f6d7975a2dcd86d95c859d0409d71e63d8a",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "Gangoda > Ihalakotte",
+    "EC · C29 > EC · C30",
+    "Rajawatta > Randles Hill",
+    "LK · C205 > Hatton",
+    "Ախթալա > AM · C31",
+    "UY · C181 > UY · C180",
+    "柯士甸 Austin > 紅磡 Hung Hom"
+  ],
+  "scale": 10,
+  "status": "0 pending, 19 placed, 2 unsuccessful this session. Gangoda – Ihalakotte Failed / 柯士甸 Austin – 紅磡 Hung Hom Failed",
+  "routes": [
+    "/etroute Gangoda > Ihalakotte | No route on the currently built network.",
+    "/etroute Ihalakotte > Gangoda | No route on the currently built network.",
+    "/etroute EC · C29 > EC · C30 | EC · C29 → EC · C30 · direct · 850 blocks",
+    "/etroute EC · C30 > EC · C29 | EC · C30 → EC · C29 · direct · 850 blocks",
+    "/etroute Rajawatta > Randles Hill | Rajawatta → Randles Hill · direct · 172 blocks",
+    "/etroute Randles Hill > Rajawatta | Randles Hill → Rajawatta · direct · 172 blocks",
+    "/etroute LK · C205 > Hatton | LK · C205 → Hatton · direct · 205 blocks",
+    "/etroute Hatton > LK · C205 | Hatton → LK · C205 · direct · 205 blocks",
+    "/etroute Ախթալա > AM · C31 | Ախթալա → AM · C31 · direct · 410 blocks",
+    "/etroute AM · C31 > Ախթալա | AM · C31 → Ախթալա · direct · 410 blocks",
+    "/etroute UY · C181 > UY · C180 | UY · C181 → UY · C180 · direct · 358 blocks",
+    "/etroute UY · C180 > UY · C181 | UY · C180 → UY · C181 · direct · 358 blocks",
+    "/etroute 柯士甸 Austin > 紅磡 Hung Hom | No route on the currently built network.",
+    "/etroute 紅磡 Hung Hom > 柯士甸 Austin | No route on the currently built network."
+  ],
+  "fields": [],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 292,
+  "sections": {
+    "l8001724_8001724_8001725": {
+      "route": "retained native detour after shorter alternatives failed",
+      "length": 804,
+      "tunnel": 265,
+      "trestle": 85,
+      "hosts": 21,
+      "portals": 4,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8002146_8002146_8002141": {
+      "route": "corridor 20 mean=21.7 max=31.2 blocks",
+      "length": 119,
+      "tunnel": 0,
+      "trestle": 13,
+      "hosts": 5,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002223_8002223_8002055": {
+      "mappedTrials": [
+        "tunnel length=57.7 matched=58 native=33 deep=33 peak=13.9 roof=8 rejected=False"
+      ],
+      "route": "ridge recovery width=5 lead=16 mean=10.9 max=15.7 blocks",
+      "length": 118,
+      "tunnel": 33,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000841_8000841_8000941": {
+      "mappedTrials": [
+        "tunnel length=32.8 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=32.8 matched=28 native=19 deep=19 peak=9.6 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=6.0 max=15.2 blocks",
+      "length": 356,
+      "tunnel": 19,
+      "trestle": 0,
+      "hosts": 13,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000647_8000647_8000646": {
+      "mappedTrials": [
+        "bridge length=76.5 matched=76 native=64 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=13.8 max=21.2 blocks",
+      "length": 311,
+      "tunnel": 0,
+      "trestle": 64,
+      "hosts": 9,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000227_8000227_8000228": {
+      "mappedTrials": [
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True"
+      ]
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "UY · C181",
+      "to": "UY · C180",
+      "projectedGuideLength": 350.9,
+      "nodes": 25,
+      "median_p95_max_blocks": [
+        15.74,
+        20.2,
+        20.49
+      ]
+    },
+    {
+      "from": "Ախթալա",
+      "to": "AM · C31",
+      "projectedGuideLength": 363.02,
+      "nodes": 29,
+      "median_p95_max_blocks": [
+        6.73,
+        10.02,
+        14.01
+      ]
+    },
+    {
+      "from": "EC · C29",
+      "to": "EC · C30",
+      "projectedGuideLength": 292.43,
+      "nodes": 66,
+      "median_p95_max_blocks": [
+        56.68,
+        155.63,
+        163.81
+      ]
+    },
+    {
+      "from": "LK · C205",
+      "to": "Hatton",
+      "projectedGuideLength": 254.56,
+      "nodes": 14,
+      "median_p95_max_blocks": [
+        12.4,
+        15.02,
+        15.5
+      ]
+    },
+    {
+      "from": "Rajawatta",
+      "to": "Randles Hill",
+      "projectedGuideLength": 211.42,
+      "nodes": 9,
+      "median_p95_max_blocks": [
+        21.18,
+        25.2,
+        25.57
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {},
+  "seed": 715191,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1",
+    "Mountain s8001898_8001898 surveyed 127, grading at 131, floor 110",
+    "Mountain s8001872_8001872 surveyed 160, grading at 152, floor 110",
+    "Mountain s8001724_8001724 surveyed 367, grading at 375, floor 111",
+    "Mountain s8002146_8002146 surveyed 160, grading at 162, floor 111",
+    "Mountain s8002141_8002141 surveyed 161, grading at 163, floor 110",
+    "Mountain s8002055_8002055 surveyed 243, grading at 240, floor 111",
+    "Mountain s8000228_8000228 surveyed 111, grading at 113, floor 111"
+  ]
+}

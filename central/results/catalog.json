@@ -1,0 +1,646 @@
+{
+  "mode": "full",
+  "baseline": "0306b39feca779ae5507d2d1a6f1aad929d8ce77ab2058854bdf988f86ff6b35",
+  "network": "8eb80f87ba5f1dc322e7e89fd0e1e0282c34b242d446655f9f253006a0226944",
+  "graph": {
+    "stations": 6748,
+    "airports": 503,
+    "links": 6953,
+    "addedNamed": {
+      "PL": 3483,
+      "DE": 27,
+      "CZ": 4,
+      "SK": 20
+    },
+    "reachableAddedNamed": {
+      "PL": 3306,
+      "DE": 27,
+      "CZ": 4,
+      "SK": 20
+    },
+    "addedAirfields": {
+      "PL": 333,
+      "DE": 4,
+      "CZ": 3,
+      "SK": 1
+    },
+    "minimumNewSpacingBlocks": 161.91,
+    "addedLinks": 5699,
+    "newBorders": {
+      "DE-PL": [
+        {
+          "a": "DE/n1438696887",
+          "b": "PL/n2920851838"
+        },
+        {
+          "a": "DE/n3846440157",
+          "b": "PL/border-14.576335-52.3211788"
+        }
+      ],
+      "CZ-PL": [
+        {
+          "a": "PL/border-18.324324-49.9153925",
+          "b": "CZ/n3271358588"
+        }
+      ],
+      "PL-SK": [
+        {
+          "a": "SK/n293895539",
+          "b": "PL/n2123554082"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "hubs": {
+          "LV/n7799405223": 6529
+        },
+        "sites": 6529,
+        "named": {
+          "LV": 202,
+          "EE": 140,
+          "LT": 170,
+          "PL": 3333,
+          "DE": 27,
+          "CZ": 4,
+          "SK": 20
+        }
+      },
+      {
+        "hubs": {
+          "LV/n361488465": 4
+        },
+        "sites": 4,
+        "named": {
+          "LV": 4
+        }
+      },
+      {
+        "hubs": {
+          "LT/n9659279545": 3
+        },
+        "sites": 3,
+        "named": {
+          "LT": 3
+        }
+      },
+      {
+        "hubs": {
+          "PL/n10676996824": 17
+        },
+        "sites": 17,
+        "named": {
+          "PL": 10
+        }
+      },
+      {
+        "hubs": {
+          "PL/n8349694670": 7
+        },
+        "sites": 7,
+        "named": {
+          "PL": 6
+        }
+      },
+      {
+        "hubs": {
+          "PL/n10766752768": 19
+        },
+        "sites": 19,
+        "named": {
+          "PL": 13
+        }
+      },
+      {
+        "hubs": {
+          "PL/n11099899534": 4
+        },
+        "sites": 4,
+        "named": {
+          "PL": 3
+        }
+      },
+      {
+        "hubs": {
+          "PL/n13755264509": 6
+        },
+        "sites": 6,
+        "named": {
+          "PL": 5
+        }
+      },
+      {
+        "hubs": {
+          "PL/n1271332385": 4
+        },
+        "sites": 4,
+        "named": {
+          "PL": 2
+        }
+      },
+      {
+        "hubs": {
+          "PL/n13194313164": 4
+        },
+        "sites": 4,
+        "named": {
+          "PL": 4
+        }
+      },
+      {
+        "hubs": {
+          "PL/n13568188419": 2
+        },
+        "sites": 2,
+        "named": {
+          "PL": 2
+        }
+      },
+      {
+        "hubs": {
+          "PL/n1377238994": 16
+        },
+        "sites": 16,
+        "named": {
+          "PL": 15
+        }
+      },
+      {
+        "hubs": {
+          "PL/n1406352358": 5
+        },
+        "sites": 5,
+        "named": {
+          "PL": 2
+        }
+      },
+      {
+        "hubs": {
+          "PL/n1543591021": 7
+        },
+        "sites": 7,
+        "named": {
+          "PL": 6
+        }
+      },
+      {
+        "hubs": {
+          "PL/n1811191528": 18
+        },
+        "sites": 18,
+        "named": {
+          "PL": 16
+        }
+      },
+      {
+        "hubs": {
+          "PL/n1909714869": 5
+        },
+        "sites": 5,
+        "named": {
+          "PL": 5
+        }
+      },
+      {
+        "hubs": {
+          "PL/n1973406608": 6
+        },
+        "sites": 6,
+        "named": {
+          "PL": 6
+        }
+      },
+      {
+        "hubs": {
+          "PL/n2003330350": 9
+        },
+        "sites": 9,
+        "named": {
+          "PL": 8
+        }
+      },
+      {
+        "hubs": {
+          "PL/n2722337067": 10
+        },
+        "sites": 10,
+        "named": {
+          "PL": 6
+        }
+      },
+      {
+        "hubs": {
+          "PL/n3594268087": 4
+        },
+        "sites": 4,
+        "named": {
+          "PL": 4
+        }
+      },
+      {
+        "hubs": {
+          "PL/n3312803808": 4
+        },
+        "sites": 4,
+        "named": {
+          "PL": 3
+        }
+      },
+      {
+        "hubs": {
+          "PL/n3318712099": 6
+        },
+        "sites": 6,
+        "named": {
+          "PL": 2
+        }
+      },
+      {
+        "hubs": {
+          "PL/n4235273669": 2
+        },
+        "sites": 2,
+        "named": {
+          "PL": 2
+        }
+      },
+      {
+        "hubs": {
+          "PL/n465618871": 5
+        },
+        "sites": 5,
+        "named": {
+          "PL": 5
+        }
+      },
+      {
+        "hubs": {
+          "PL/n502872060": 10
+        },
+        "sites": 10,
+        "named": {
+          "PL": 10
+        }
+      },
+      {
+        "hubs": {
+          "PL/n57488814": 8
+        },
+        "sites": 8,
+        "named": {
+          "PL": 8
+        }
+      },
+      {
+        "hubs": {
+          "PL/n9725691536": 5
+        },
+        "sites": 5,
+        "named": {
+          "PL": 5
+        }
+      },
+      {
+        "hubs": {
+          "PL/n289639432": 21
+        },
+        "sites": 21,
+        "named": {
+          "PL": 21
+        }
+      },
+      {
+        "hubs": {
+          "PL/n2336942089": 2
+        },
+        "sites": 2,
+        "named": {
+          "PL": 2
+        }
+      },
+      {
+        "hubs": {
+          "PL/n2848736806": 2
+        },
+        "sites": 2,
+        "named": {
+          "PL": 2
+        }
+      },
+      {
+        "hubs": {
+          "PL/n2848736807": 2
+        },
+        "sites": 2,
+        "named": {
+          "PL": 2
+        }
+      },
+      {
+        "hubs": {
+          "PL/n353749144": 2
+        },
+        "sites": 2,
+        "named": {
+          "PL": 2
+        }
+      }
+    ]
+  },
+  "sources": {
+    "metadata": {
+      "PL": {
+        "date": "2026-12-26T21:21:21Z",
+        "sha256": "d2d8fc41682cae3bdff831bb291280e6c5e4e278c1cf9d038672c6351f443d9e"
+      },
+      "CZ": {
+        "date": "2026-12-26T21:21:21Z",
+        "sha256": "00db56533473fcd38f9dce1e424aa8e299133853189c1cdd185d6b54a12acde3"
+      },
+      "SK": {
+        "date": "2026-12-26T21:21:21Z",
+        "sha256": "d6df60dd753d7ea04ee762af857121e53a89b7c8e93a6c8f1c4365e9bc34b508"
+      },
+      "SN": {
+        "date": "2026-12-26T21:21:21Z",
+        "sha256": "86a82d21f81464f57648545629eb41e861d7695ea75df0598680d9830709ff06"
+      },
+      "BB": {
+        "date": "2026-12-26T21:21:21Z",
+        "sha256": "b3f0bad7d79922480cf1cdfbcbb0d827b06bd92de5d956fe80ee87d194bf6fd4"
+      }
+    },
+    "railWays": 197233,
+    "traceToRailBlocks": {
+      "byCountry": {
+        "PL": {
+          "links": 5633,
+          "samples": 490842,
+          "median": 0.14,
+          "p95": 0.73,
+          "max": 4.66
+        },
+        "DE-PL": {
+          "links": 2,
+          "samples": 130,
+          "median": 0.0,
+          "p95": 0.15,
+          "max": 0.31
+        },
+        "DE": {
+          "links": 36,
+          "samples": 3316,
+          "median": 0.15,
+          "p95": 0.73,
+          "max": 2.1
+        },
+        "CZ-PL": {
+          "links": 1,
+          "samples": 94,
+          "median": 0.27,
+          "p95": 0.54,
+          "max": 0.67
+        },
+        "CZ": {
+          "links": 3,
+          "samples": 250,
+          "median": 0.07,
+          "p95": 0.28,
+          "max": 0.43
+        },
+        "PL-SK": {
+          "links": 1,
+          "samples": 94,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.16
+        },
+        "SK": {
+          "links": 23,
+          "samples": 1368,
+          "median": 0.19,
+          "p95": 0.76,
+          "max": 1.18
+        }
+      },
+      "checkedLinks": 5699,
+      "uncheckedLinks": 0,
+      "gaugeByLink": {
+        "1435": 5405,
+        "1520": 77,
+        "750": 113,
+        "600": 22,
+        "1000": 31,
+        "1000/1435": 1,
+        "785": 12,
+        "1435/750;1435": 1,
+        "750;1435": 2,
+        "1435/1520": 29,
+        "unknown": 5,
+        "1435/785": 1
+      }
+    },
+    "mappedTrackCoverage": {
+      "PL/main": {
+        "mappedKm": 23232.79,
+        "within20BlocksPct": 97.45
+      },
+      "PL/branch": {
+        "mappedKm": 5045.41,
+        "within20BlocksPct": 90.27
+      },
+      "CZ/main": {
+        "mappedKm": 7123.02,
+        "within20BlocksPct": 0.38
+      },
+      "CZ/branch": {
+        "mappedKm": 4467.17,
+        "within20BlocksPct": 0.05
+      },
+      "SK/main": {
+        "mappedKm": 3158.15,
+        "within20BlocksPct": 2.9
+      },
+      "SK/branch": {
+        "mappedKm": 1438.92,
+        "within20BlocksPct": 0.09
+      },
+      "SN/main": {
+        "mappedKm": 2811.36,
+        "within20BlocksPct": 8.73
+      },
+      "SN/branch": {
+        "mappedKm": 846.56,
+        "within20BlocksPct": 0.24
+      },
+      "BB/main": {
+        "mappedKm": 3738.87,
+        "within20BlocksPct": 0.36
+      },
+      "BB/branch": {
+        "mappedKm": 701.2,
+        "within20BlocksPct": 0.12
+      }
+    },
+    "stations": {
+      "coverage": {
+        "CZ": {
+          "rawNamedObjects": 5843,
+          "unmatched": 5831,
+          "nearbyNameOrAlias": 8,
+          "sameRef": 4,
+          "unmatchedWithin20BlocksOfTrace": 1
+        },
+        "DE": {
+          "rawNamedObjects": 3212,
+          "unmatched": 3096,
+          "sameRef": 27,
+          "nearbyNameOrAlias": 89,
+          "unmatchedWithin20BlocksOfTrace": 3
+        },
+        "PL": {
+          "rawNamedObjects": 9174,
+          "sameRef": 3510,
+          "nearbyNameOrAlias": 5574,
+          "unmatched": 90,
+          "unmatchedWithin20BlocksOfTrace": 5
+        },
+        "SK": {
+          "rawNamedObjects": 2297,
+          "unmatched": 2235,
+          "nearbyNameOrAlias": 42,
+          "sameRef": 20,
+          "unmatchedWithin20BlocksOfTrace": 4
+        }
+      },
+      "sourceOffsetBlocks": {
+        "PL": {
+          "samples": 3483,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "DE": {
+          "samples": 27,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "CZ": {
+          "samples": 4,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "SK": {
+          "samples": 20,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        }
+      },
+      "buildOffsetBlocks": {
+        "PL": {
+          "samples": 3483,
+          "median": 0.0,
+          "p95": 67.67,
+          "max": 245.75
+        },
+        "DE": {
+          "samples": 27,
+          "median": 0.0,
+          "p95": 41.08,
+          "max": 43.07
+        },
+        "CZ": {
+          "samples": 4,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "SK": {
+          "samples": 20,
+          "median": 1.87,
+          "p95": 36.61,
+          "max": 36.61
+        }
+      }
+    },
+    "unmatchedReasons": {
+      "no nearby rail": 58,
+      "isolated track with no second station": 22,
+      "same platform": 10
+    }
+  },
+  "issues": [
+    {
+      "severity": "warning",
+      "issue": "planned station shift >25 blocks",
+      "count": 509,
+      "examples": [
+        "PL/n8807709120: 245.75",
+        "PL/n3390821831: 224.62",
+        "PL/n1973406608: 223.54",
+        "PL/n3390898176: 209.47",
+        "PL/n410701278: 203.45",
+        "PL/n11697965954: 197.74",
+        "PL/n12697605325: 180.83",
+        "PL/n1754825682: 179.04",
+        "PL/n11081761654: 177.59",
+        "PL/n1718180086: 173.51"
+      ]
+    },
+    {
+      "severity": "warning",
+      "issue": "endpoint offset >25 blocks",
+      "count": 58,
+      "examples": [
+        "PL/n760690340 to PL/n3610539743: 90.9",
+        "PL/n1964369654 to PL/n3610539771: 87.5",
+        "PL/n311307375 to PL/n1741884384: 65.0",
+        "PL/loop-18.3045633-54.3107444 to PL/n311307375: 65.0",
+        "PL/n3474997394 to PL/n3474976097: 60.2",
+        "PL/loop-23.6192207-52.8072166 to PL/n3474997394: 60.2",
+        "PL/n2180218991 to PL/loop-22.7654387-53.4354466: 54.3",
+        "PL/loop-22.6924758-53.4619492 to PL/n2180218991: 54.3",
+        "PL/n3517472782 to PL/n3517482501: 51.9",
+        "PL/loop-20.6014507-50.557937 to PL/n3517472782: 51.9"
+      ]
+    },
+    {
+      "severity": "warning",
+      "issue": "multiple gauges cited",
+      "count": 32,
+      "examples": [
+        "PL/n9057402085 to PL/n1020590906: ['1435', '1520']",
+        "PL/n9056263875 to PL/loop-23.4307055-52.0044621: ['1435', '1520']",
+        "PL/n9056263874 to PL/n2181877451: ['1435', '1520']",
+        "PL/n9056263866 to PL/n9056263874: ['1435', '1520']",
+        "PL/n3826755789 to PL/loop-19.7928844-54.2646427: ['1435', '1520']",
+        "PL/n372199932 to PL/loop-22.9985894-50.5727358: ['1435', '1520']",
+        "PL/n3631161539 to PL/loop-22.8705933-49.7846172: ['1435', '1520']",
+        "PL/n3514143823 to PL/loop-20.7783241-50.6028491: ['1435', '1520']",
+        "PL/n3497791323 to PL/loop-23.2136726-50.7446722: ['1435', '1520']",
+        "PL/n293360032 to PL/n985371615: ['1000', '1435']"
+      ]
+    },
+    {
+      "severity": "warning",
+      "issue": "new sites outside main component",
+      "count": 29,
+      "examples": [
+        "PL/n12098866329: 21 sites",
+        "PL/loop-22.2499793-49.8549469: 19 sites",
+        "PL/loop-19.8963314-51.8053675: 18 sites",
+        "PL/loop-22.2882301-49.5258226: 17 sites",
+        "PL/loop-15.0815083-53.9621567: 16 sites",
+        "PL/n13810649062: 10 sites",
+        "PL/loop-20.3331787-50.6253832: 10 sites",
+        "PL/loop-17.245095-52.2300337: 9 sites",
+        "PL/n1872229385: 8 sites",
+        "PL/loop-21.9831866-51.1661602: 7 sites"
+      ]
+    }
+  ],
+  "errors": 0
+}

@@ -1,0 +1,169 @@
+{
+  "profile": "WestWorldA",
+  "finalBuild": true,
+  "testedZipSHA256": "f52efdd87a18a49a143cf10baa997c2beada8104c9b8f9b7b5fa839f28fe8aa8",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "Claymont > Marcus Hook",
+    "BW · C31 > Pilane",
+    "元朗 Yuen Long > HK · C9",
+    "Hall's Creek > Rinadeena",
+    "Progreso > 18 de Mayo",
+    "FBSK",
+    "SUMU",
+    "KDOV",
+    "YMHB",
+    "VHHH"
+  ],
+  "scale": 10,
+  "status": "0 pending, 19 placed, 1 unsuccessful this session. VHHH Skipped",
+  "routes": [
+    "/etroute Claymont > Marcus Hook | Claymont → Marcus Hook · direct · 377 blocks",
+    "/etroute Marcus Hook > Claymont | Marcus Hook → Claymont · direct · 377 blocks",
+    "/etroute BW · C31 > Pilane | BW · C31 → Pilane · direct · 266 blocks",
+    "/etroute Pilane > BW · C31 | Pilane → BW · C31 · direct · 266 blocks",
+    "/etroute 元朗 Yuen Long > HK · C9 | 元朗 Yuen Long → HK · C9 · direct · 286 blocks",
+    "/etroute HK · C9 > 元朗 Yuen Long | HK · C9 → 元朗 Yuen Long · direct · 286 blocks",
+    "/etroute Hall's Creek > Rinadeena | Hall's Creek → Rinadeena · direct · 1,218 blocks",
+    "/etroute Rinadeena > Hall's Creek | Rinadeena → Hall's Creek · direct · 1,218 blocks",
+    "/etroute Progreso > 18 de Mayo | Progreso → 18 de Mayo · direct · 338 blocks",
+    "/etroute 18 de Mayo > Progreso | 18 de Mayo → Progreso · direct · 338 blocks"
+  ],
+  "fields": [
+    "/etfind FBSK | Sir Seretse Khama International Airport FBSK (BW, large_airport, Placed) /earth tp -24.555221 25.918206",
+    "/etfind SUMU | Carrasco General Cesáreo L. Berisso International Airport SUMU (UY, large_airport, Placed) /earth tp -34.835638 -56.026485",
+    "/etfind KDOV | Dover Civil Air Terminal/Dover Air Force Base KDOV (US-DE, medium_airport, Placed) /earth tp 39.129505 -75.465987",
+    "/etfind YMHB | Hobart International Airport YMHB (AU-TAS, large_airport, Placed) /earth tp -42.836988 147.513022",
+    "/etfind VHHH | Hong Kong International Airport VHHH (HK, large_airport, Skipped) /earth tp 22.311840 113.914862"
+  ],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 299,
+  "sections": {
+    "l8000001_8000001_8000013": {
+      "mappedTrials": [
+        "bridge length=6.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=26.6 max=45.3 blocks",
+      "length": 315,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000103_8000103_8000059": {
+      "route": "corridor 10 mean=15.8 max=49.3 blocks",
+      "length": 170,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000231_8000231_8000241": {
+      "mappedTrials": [
+        "bridge length=136.7 matched=105 native=0 deep=0 peak=1.0 roof=8 rejected=False",
+        "bridge length=158.0 matched=58 native=0 deep=0 peak=0.7 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=25.5 max=48.7 blocks",
+      "length": 232,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000261_8000261_8000270": {
+      "route": "retained native detour after shorter alternatives failed",
+      "length": 1121,
+      "tunnel": 91,
+      "trestle": 47,
+      "hosts": 11,
+      "portals": 4,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000442_8000442_8000469": {
+      "route": "corridor 10 mean=6.8 max=22.8 blocks",
+      "length": 276,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "Claymont",
+      "to": "Marcus Hook",
+      "projectedGuideLength": 351.82,
+      "nodes": 25,
+      "median_p95_max_blocks": [
+        25.99,
+        43.98,
+        44.51
+      ]
+    },
+    {
+      "from": "BW · C31",
+      "to": "Pilane",
+      "projectedGuideLength": 230.53,
+      "nodes": 13,
+      "median_p95_max_blocks": [
+        8.81,
+        47.14,
+        49.79
+      ]
+    },
+    {
+      "from": "元朗 Yuen Long",
+      "to": "HK · C9",
+      "projectedGuideLength": 305.28,
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        30.38,
+        47.75,
+        48.31
+      ]
+    },
+    {
+      "from": "Hall's Creek",
+      "to": "Rinadeena",
+      "projectedGuideLength": 278.07,
+      "nodes": 92,
+      "median_p95_max_blocks": [
+        81.89,
+        162.9,
+        167.82
+      ]
+    },
+    {
+      "from": "Progreso",
+      "to": "18 de Mayo",
+      "projectedGuideLength": 341.21,
+      "nodes": 22,
+      "median_p95_max_blocks": [
+        5.3,
+        22.01,
+        23.3
+      ]
+    }
+  ],
+  "VHHH": {
+    "Key": "1237,294",
+    "State": 1,
+    "Reason": "Gelände schon vorhanden (Region 6190,1470)",
+    "X": 3168902,
+    "Z": 753595,
+    "Length": 380
+  }
+}

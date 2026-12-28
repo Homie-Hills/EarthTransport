@@ -1,0 +1,187 @@
+{
+  "scope": "Czech national plan before border links and international layout",
+  "sourceSHA256": "105a210b85eab12257d06260c9bae1602dafc9e3148614c2e2a1d657ae007114",
+  "nationalGraph": {
+    "sites": 2786,
+    "links": 2906,
+    "largestComponent": 2756,
+    "separate": [
+      {
+        "gauge": [
+          "600"
+        ],
+        "names": [
+          "Hřebeč - Doly MPD",
+          "Hřebeč - Gerhard MPD",
+          "Josefka",
+          "Mladějov na Moravě MPD",
+          "Nová Ves u Kunčiny MPD",
+          "Nová Ves u Kunčiny zastávka MPD",
+          "Veksl MPD",
+          "Větrná MPD"
+        ]
+      },
+      {
+        "gauge": [
+          "600"
+        ],
+        "names": [
+          "Býchory",
+          "Kolín-Sendražice",
+          "Mlýnek",
+          "Výrovna",
+          "Černý most"
+        ]
+      },
+      {
+        "gauge": [
+          "600"
+        ],
+        "names": [
+          "Kateřina",
+          "Soos"
+        ]
+      },
+      {
+        "gauge": [
+          "600"
+        ],
+        "names": [
+          "Babice",
+          "Důl Ferdinand"
+        ]
+      }
+    ],
+    "isolated": [
+      "Františkova polní dráha",
+      "Haidmühle celnice",
+      "Hornický skanzen",
+      "Panství Velichov",
+      "Plesná",
+      "Plzenecká železnice",
+      "Solvayovy lomy",
+      "Tábořiště",
+      "U Břízy",
+      "Vracov hlavní nádraží",
+      "Záboří",
+      "Ševčínská štola",
+      "Ševčínský důl"
+    ],
+    "availableFrontiersChecked": {
+      "PLCZ": 10,
+      "CZSK": 7,
+      "CZDE": 13
+    },
+    "noNearbyRail": [
+      "Amfiteátr",
+      "Břasy hl.n.",
+      "Diana",
+      "Divadelní náměstí",
+      "Imperial",
+      "Jelení skok",
+      "Košťany",
+      "Krupka",
+      "Lom u Mostu (staré nádraží)",
+      "Nebozízek",
+      "Novosedlice",
+      "Petřín",
+      "Stará louka",
+      "Vláček Union Pacific",
+      "Újezd",
+      "Židlochovice"
+    ]
+  },
+  "placedSites": 3464,
+  "traceToRailBlocks": {
+    "byCountry": {
+      "CZ": {
+        "links": 3589,
+        "samples": 257966,
+        "median": 0.18,
+        "p95": 0.82,
+        "max": 4.42
+      }
+    },
+    "checkedLinks": 3589,
+    "uncheckedLinks": 0,
+    "gaugeByLink": {
+      "1435": 3530,
+      "1435/760/760;1435": 5,
+      "760/760;1435": 2,
+      "600": 13,
+      "1435/760": 1,
+      "760": 38
+    }
+  },
+  "mappedTrackCoverage": {
+    "CZ/main": {
+      "mappedKm": 7123.02,
+      "within20BlocksPct": 97.87
+    },
+    "CZ/branch": {
+      "mappedKm": 4467.17,
+      "within20BlocksPct": 99.4
+    }
+  },
+  "stations": {
+    "coverage": {
+      "CZ": {
+        "rawNamedObjects": 5843,
+        "sameRef": 2773,
+        "nearbyNameOrAlias": 3008,
+        "unmatched": 62,
+        "unmatchedWithin20BlocksOfTrace": 23
+      }
+    },
+    "sourceOffsetBlocks": {
+      "CZ": {
+        "samples": 2773,
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "buildOffsetBlocks": {
+      "CZ": {
+        "samples": 2773,
+        "median": 0.0,
+        "p95": 62.83,
+        "max": 241.11
+      }
+    }
+  },
+  "findings": [
+    {
+      "severity": "warning",
+      "issue": "planned station shift >25 blocks",
+      "count": 547,
+      "examples": [
+        "CZ/n3264127212: 241.11",
+        "CZ/n5664641436: 191.96",
+        "CZ/n1104493464: 166.24",
+        "CZ/n3261711046: 164.36",
+        "CZ/n3325029088: 151.84",
+        "CZ/n12857242115: 146.84",
+        "CZ/n3325029085: 144.39",
+        "CZ/n12857242118: 142.83",
+        "CZ/n13094340825: 141.73",
+        "CZ/n24686965: 133.53"
+      ]
+    },
+    {
+      "severity": "warning",
+      "issue": "multiple gauges cited",
+      "count": 8,
+      "examples": [
+        "CZ/split-1298 to CZ/n5654594747: ['1435', '760', '760;1435']",
+        "CZ/split-1298 to CZ/n311848097: ['1435', '760', '760;1435']",
+        "CZ/split-1282 to CZ/n776029989: ['1435', '760', '760;1435']",
+        "CZ/n309438955 to CZ/split-1282: ['1435', '760', '760;1435']",
+        "CZ/n2768352800 to CZ/n4387222159: ['1435', '760']",
+        "CZ/n2421861858 to CZ/fork-21: ['760', '760;1435']",
+        "CZ/n11101477617 to CZ/n2421861858: ['1435', '760', '760;1435']",
+        "CZ/fork-21 to CZ/n277292289: ['760', '760;1435']"
+      ]
+    }
+  ]
+}

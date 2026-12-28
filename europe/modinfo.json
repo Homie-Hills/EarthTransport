@@ -1,0 +1,16 @@
+{
+  "type": "code",
+  "modid": "earthtransport",
+  "name": "Earth Transport - Baltics and the Polish border",
+  "version": "0.8.0",
+  "side": "Server",
+  "requiredOnClient": false,
+  "description": "Opt-in 1:10 Baltic network with a northeast Poland pilot from OpenStreetMap contributors and OurAirports. Fresh test worlds only.",
+  "dependencies": {
+    "game": "1.22.0", "earth": "2.2.1", "rnrworldgen": "0.42.0", "rustandrailroads":"3.2.0", "vpairfields": "0.2.12"
+  }
+}
+
+
+
+

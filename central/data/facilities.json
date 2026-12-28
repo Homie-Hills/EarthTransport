@@ -1,0 +1,526 @@
+[
+  {
+    "name": "Muuga",
+    "uid": "EE/n13171155661",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "coord": [
+        24.9965343,
+        59.4900481
+      ],
+      "ref": "w1370837436",
+      "metres": 202
+    },
+    "branches": 71,
+    "sidingMetres": 36748
+  },
+  {
+    "name": "Musta",
+    "uid": "EE/n13175924389",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 62,
+    "sidingMetres": 20509
+  },
+  {
+    "name": "Kybartai",
+    "uid": "LT/n3161707936",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 46,
+    "sidingMetres": 18012
+  },
+  {
+    "name": "Kaunas",
+    "uid": "LT/n6629286841",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "coord": [
+        23.9308986,
+        54.883051
+      ],
+      "ref": "w303270158",
+      "metres": 358
+    },
+    "branches": 86,
+    "sidingMetres": 24329
+  },
+  {
+    "name": "Bugeniai",
+    "uid": "LT/n8577481965",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 50,
+    "sidingMetres": 28238
+  },
+  {
+    "name": "Kalns",
+    "uid": "LV/n927243562",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "coord": [
+        21.5486569,
+        57.3757782
+      ],
+      "ref": "n1693202944",
+      "metres": 35
+    },
+    "branches": 2,
+    "sidingMetres": 0
+  },
+  {
+    "name": "Liepāja",
+    "uid": "LV/n7799314251",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 84,
+    "sidingMetres": 23382
+  },
+  {
+    "name": "Ventspils-1",
+    "uid": "LV/n252636397",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 86,
+    "sidingMetres": 27973
+  },
+  {
+    "name": "Białystok",
+    "uid": "PL/n3298971170",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "coord": [
+        23.1300717,
+        53.1269877
+      ],
+      "ref": "w220673720",
+      "metres": 819
+    },
+    "branches": 96,
+    "sidingMetres": 17775
+  },
+  {
+    "name": "Gniezno Wąskotorowe",
+    "uid": "PL/n13568188419",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "ref": "w95865954",
+      "coord": [
+        17.598203,
+        52.5284256
+      ],
+      "metres": 132
+    },
+    "branches": 44,
+    "sidingMetres": 7084
+  },
+  {
+    "name": "Gryfice Wąskotorowe",
+    "uid": "PL/n1422469311",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "ref": "w1162482077",
+      "coord": [
+        15.1904968,
+        53.912024
+      ],
+      "metres": 191
+    },
+    "branches": 44,
+    "sidingMetres": 6348
+  },
+  {
+    "name": "Przeworsk Wąski",
+    "uid": "PL/n2399862208",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 74,
+    "sidingMetres": 16210
+  },
+  {
+    "name": "Sochaczew Muzeum",
+    "uid": "PL/n502872060",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 61,
+    "sidingMetres": 16784
+  },
+  {
+    "name": "Alwernia",
+    "uid": "PL/n1909714865",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "ref": "n10559341567",
+      "coord": [
+        19.5254313,
+        50.0588165
+      ],
+      "metres": 61
+    },
+    "branches": 1,
+    "sidingMetres": 715
+  },
+  {
+    "name": "Iłża",
+    "uid": "PL/n2336942089",
+    "table": false,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "triangle",
+      "coord": [
+        21.236204400000002,
+        51.15298239999999
+      ],
+      "ref": "n2336942113",
+      "nodes": [
+        2336942113,
+        2336942137,
+        2336942163
+      ],
+      "ways": [
+        224842337,
+        224842341,
+        224842342
+      ],
+      "metres": 46
+    },
+    "branches": 7,
+    "sidingMetres": 0
+  },
+  {
+    "name": "Sztutowo",
+    "uid": "PL/n2337192048",
+    "table": false,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "triangle",
+      "coord": [
+        19.173024066666667,
+        54.32751656666667
+      ],
+      "ref": "n1799281971",
+      "nodes": [
+        1799281971,
+        1799281983,
+        1799282017
+      ],
+      "ways": [
+        168704549,
+        168704551,
+        1442988551
+      ],
+      "metres": 134
+    },
+    "branches": 3,
+    "sidingMetres": 0
+  },
+  {
+    "name": "Nieporaz Puszcza Dulowska",
+    "uid": "PL/n9583408009",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "ref": "n3604472459",
+      "coord": [
+        19.5097487,
+        50.1068077
+      ],
+      "metres": 15
+    },
+    "branches": 0,
+    "sidingMetres": 0
+  },
+  {
+    "name": "Gdynia Container Terminal",
+    "uid": "PL/n10773961203",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 159,
+    "sidingMetres": 34969
+  },
+  {
+    "name": "Pniówek",
+    "uid": "PL/n10997033866",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 90,
+    "sidingMetres": 24077
+  },
+  {
+    "name": "OT Port Świnoujście",
+    "uid": "PL/n11381691322",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 51,
+    "sidingMetres": 19648
+  },
+  {
+    "name": "Łagisza Elektrownia",
+    "uid": "PL/n11398889086",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 41,
+    "sidingMetres": 15018
+  },
+  {
+    "name": "Szczecin Ostrów Grabowski",
+    "uid": "PL/n11866635439",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 97,
+    "sidingMetres": 32472
+  },
+  {
+    "name": "Police Chemia",
+    "uid": "PL/n11877501220",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 52,
+    "sidingMetres": 26134
+  },
+  {
+    "name": "Gdańsk Rafineria",
+    "uid": "PL/n12695170833",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 109,
+    "sidingMetres": 35700
+  },
+  {
+    "name": "Warszawa Praga (PL)",
+    "uid": "PL/n12974800869",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 128,
+    "sidingMetres": 48648
+  },
+  {
+    "name": "Trzuskawica",
+    "uid": "PL/n13301818356",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 45,
+    "sidingMetres": 17381
+  },
+  {
+    "name": "Kopalnia Marcel",
+    "uid": "PL/n13544130866",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 103,
+    "sidingMetres": 25740
+  },
+  {
+    "name": "Mościce Azoty",
+    "uid": "PL/n13884415495",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 70,
+    "sidingMetres": 24069
+  },
+  {
+    "name": "Hrubieszów Towarowy",
+    "uid": "PL/n1835238170",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 53,
+    "sidingMetres": 28891
+  },
+  {
+    "name": "Monowice",
+    "uid": "PL/n3563661593",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 69,
+    "sidingMetres": 24503
+  },
+  {
+    "name": "Baborów",
+    "uid": "PL/n3745113795",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "ref": "w1296354312",
+      "coord": [
+        17.9822494,
+        50.1518408
+      ],
+      "metres": 522
+    },
+    "branches": 15,
+    "sidingMetres": 4285
+  },
+  {
+    "name": "Gdańsk Port Północny",
+    "uid": "PL/n622509997",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 142,
+    "sidingMetres": 48933
+  },
+  {
+    "name": "Elektrownia Opole",
+    "uid": "PL/n9229865736",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 48,
+    "sidingMetres": 18564
+  },
+  {
+    "name": "Dąbrowa Górnicza Towarowa",
+    "uid": "PL/n9258510861",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 98,
+    "sidingMetres": 36013
+  },
+  {
+    "name": "Elektrownia Jaworzno III JE-C",
+    "uid": "PL/n9695395092",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 57,
+    "sidingMetres": 26216
+  },
+  {
+    "name": "KWK Mysłowice-Wesoła",
+    "uid": "PL/n9731051342",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 80,
+    "sidingMetres": 28894
+  },
+  {
+    "name": "KWK Staszic",
+    "uid": "PL/n9747061504",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 41,
+    "sidingMetres": 15502
+  },
+  {
+    "name": "Gdańsk Wiślany",
+    "uid": "PL/n9949192438",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 43,
+    "sidingMetres": 19588
+  },
+  {
+    "name": "Frankfurt (Oder)",
+    "uid": "DE/n321555238",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "ref": "w807600823",
+      "coord": [
+        14.5460646,
+        52.3357513
+      ],
+      "metres": 97
+    },
+    "branches": 96,
+    "sidingMetres": 17312
+  },
+  {
+    "name": "Ostrava hlavní nádraží",
+    "uid": "CZ/n3036772660",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "ref": "w189724591",
+      "coord": [
+        18.2645021,
+        49.851602
+      ],
+      "metres": 212
+    },
+    "branches": 270,
+    "sidingMetres": 67708
+  }
+]

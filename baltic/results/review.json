@@ -1,0 +1,30 @@
+{
+  "revision": "b53fe5d9440f08ac32ede4d4c15f7657b85a5e627d6f6f84b8f2fb80ff2fefa3",
+  "dll": "5cded3c921732e0ef7962b7008e3a5e10d87f834705a64c2cced9552b2721bc9",
+  "smoke": 9,
+  "pilotJobs": 123,
+  "unplaced": [],
+  "originalSections": 478,
+  "pilotSections": 56,
+  "checkedPilot": 56,
+  "offsets": {
+    "samples": 6719,
+    "median": 10.4,
+    "mean": 21.0,
+    "p95": 74.6,
+    "max": 189.9
+  },
+  "checkedTotal": 534,
+  "failedSections": [],
+  "saved": {
+    "columns": 10856,
+    "checked": 29176,
+    "missing": 0,
+    "in_use": 29176,
+    "missing_in_use": 0,
+    "matching_coordinates": true
+  },
+  "sampledAirports": 65,
+  "badRunways": [],
+  "runwaySamples": 16008
+}

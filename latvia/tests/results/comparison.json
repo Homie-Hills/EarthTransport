@@ -1,0 +1,19 @@
+{
+  "shared": 457,
+  "first": {
+    "mean": 17.95,
+    "median": 8.02,
+    "p95": 78.95,
+    "maximum": 180.63,
+    "within20": 74.78
+  },
+  "revised": {
+    "mean": 18.7,
+    "median": 8.03,
+    "p95": 84.22,
+    "maximum": 250.79,
+    "within20": 74.36
+  },
+  "closer_by_over_one_block": 23,
+  "farther_by_over_one_block": 25
+}

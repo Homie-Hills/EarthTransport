@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Critical rail crossings · Earth Transport</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#14323a;--muted:#45616a;--line:#c7d4cd;--paper:#f5f5ee;--teal:#006953;--blue:#233c9a;--rust:#ae4e25;--gold:#a46703;color-scheme:light}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1480px,93%);margin:auto}
+header{background:#11343b;color:#fffef4;border-top:4px solid #e8bc54}
+header .wrap{padding:22px 0 24px;display:grid;grid-template-columns:1.08fr 1fr;gap:26px;align-items:center}
+.brand,.cap,th{font-weight:720;text-transform:uppercase;letter-spacing:.09em;font-size:11px;color:var(--muted)}
+.brand{color:#eac877;display:flex;align-items:center;gap:10px}
+h1,h2,h3,p{margin:0}
+h1,h2{font:500 clamp(32px,3.3vw,48px)/1.12 Georgia,serif;letter-spacing:-.025em;margin:6px 0}
+h2{font-size:clamp(24px,2.3vw,36px);overflow-wrap:anywhere}
+h3{font-size:17px}
+header p{color:#d1dfda;font-size:14px;max-width:62ch}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);margin:0;gap:14px 0}
+#stats div{padding-left:14px;border-left:1px solid #507174}
+dt{font-size:13px;color:#dbebe6}
+dd{margin:0;font-size:30px;line-height:1.1;font-weight:620}
+#stats .live{color:#82e2cc}
+#coverage{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-size:13px;color:#ceede5;margin-top:11px}
+progress{accent-color:#7cdec7;flex:1;min-width:0;height:6px;border:none;background:#496568}
+progress::-webkit-progress-bar{background:#496568}progress::-webkit-progress-value{background:#7cdec7}
+main{display:grid;grid-template-columns:minmax(284px,26%) minmax(0,1fr);gap:clamp(20px,2.5vw,42px);padding:25px 0}
+aside,article,section,details{min-width:0}
+aside{position:sticky;align-self:start;top:15px}
+summary{cursor:pointer;font-weight:650}
+#catalog summary{display:none}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #aebfba;border-radius:5px;min-width:0}
+select,input[type=search]{width:100%;padding:9px;font-size:14px}
+button{padding:7px 12px;font-weight:600;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}
+button:hover:enabled{background:#e1eee8}
+input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible,canvas:focus-visible{outline:3px solid #df9742;outline-offset:1px}
+.split{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+#clear{border:none;background:none;text-decoration:underline;text-underline-offset:3px;color:var(--teal);padding:4px;font-size:14px}
+#search{margin:9px 0}
+.filters{display:grid;gap:8px;grid-template-columns:.74fr 1.3fr}
+.filters>label{min-width:0}
+.filters select{margin-top:4px}
+label{cursor:pointer}
+input[type=checkbox]{width:16px;height:16px;accent-color:currentColor;vertical-align:-3px;margin:0 5px 0 0}
+.check{font-size:14px;padding:10px 0;display:block}
+#count{margin:3px 0 7px;display:block}
+#results{overflow:auto;max-height:max(220px,calc(100dvh - 275px));border-block:1px solid #a6bdb6;scrollbar-width:thin;overscroll-behavior:contain}
+#results button{display:block;position:relative;width:100%;text-align:left;padding:10px 11px;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;overflow-wrap:anywhere;line-height:1.35}
+#results button:hover,#results button[aria-current=true]{background:#e0ece5}
+#results button[aria-current=true]{box-shadow:inset 4px 0 var(--teal)}
+#results button:focus-visible{outline-offset:-3px}
+#results small{display:block;color:var(--muted);font-size:12px;font-weight:500;margin-top:4px}
+#results .driven small{color:var(--blue);font-weight:650}
+.badge{font-size:12px;font-weight:650;display:inline-block;background:#dfe9e4;border-radius:4px;padding:3px 7px;margin-left:7px;letter-spacing:0;text-transform:none}
+.driven .badge{color:#243b89;background:#e0e7fd}
+.warn .badge{color:#8f3616;background:#f5e3d4}
+.arrows{display:flex;gap:6px;align-items:center}
+.arrows button{padding:6px 12px}
+#pos{font-size:13px;color:var(--muted)}
+#routeinfo,.muted,footer{font-size:14px;color:var(--muted)}
+#routeinfo{margin-bottom:13px}
+.chart{background:#fff;border:1px solid #bfd1ca;overflow:hidden;border-radius:6px}
+.layers{display:flex;align-items:center;gap:5px 18px;flex-wrap:wrap;padding:9px 14px}
+.layers label{font-weight:640;font-size:14px;display:inline-flex;align-items:center;gap:2px;padding:4px 0}
+.layers label.off{opacity:.48;cursor:default}
+canvas{display:block;width:100%;touch-action:pan-y}
+#plan{height:clamp(280px,38vh,455px);border-block:1px solid #d8e1dc}
+.chartfoot{padding:9px 13px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 14px;font-size:13px}
+#key{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#key i{display:inline-block;width:12px;height:9px;margin-right:4px}
+#profile{height:140px}
+#elevation{padding:10px 12px 0;border-top:1px solid var(--line)}
+#mode{border-left:3px solid #c9963d;padding:0 10px;margin:14px 0; font-size:14px}
+#mode.physical{border-color:var(--blue)}
+.review{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;padding:14px 0;border-top:1px solid #a6bdb6}
+#spans{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}
+#spans button{font-size:13px;padding:6px 8px}
+#spans button[aria-pressed=true]{border-color:#8e5c04;background:#ffe8b3}
+table{width:100%;border-collapse:collapse;margin:6px 0 10px;font-size:14px}
+th,td{text-align:right;padding:7px 3px;border-bottom:1px solid var(--line)}
+th{letter-spacing:0;font-size:11px}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+td:first-child{font-weight:630}
+footer{padding:16px 0 34px;border-top:2px solid var(--ink)}
+footer p{margin-top:7px;max-width:105ch}
+[hidden]{display:none!important}
+@media(max-width:1050px){header .wrap,.review{grid-template-columns:minmax(0,1fr);gap:15px}#stats div{padding-left:8px}#stats{gap:8px 0}dd{font-size:25px}}
+@media(max-width:790px){.wrap{width:92%}header .wrap{padding:15px 0}main{grid-template-columns:minmax(0,1fr);padding:14px 0;gap:13px}aside{position:static}#catalog summary{display:list-item;padding:10px;background:white;border:1px solid #aebfba;border-radius:5px}#catalog[open] summary{margin-bottom:8px}#results{max-height:35vh}.layers{gap:4px 12px;padding:6px 10px}#plan{height:295px}#stats dt{font-size:12px}.arrows{gap:4px}#pos{font-size:12px}.badge{margin-left:4px}#stats dd{font-size:23px}#coverage{font-size:12px}h1{font-size:31px}#mode{font-size:13px}table{font-size:13px}.layers label{font-size:13px}button{font-size:14px}#routeinfo{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div>
+<div class="brand"><svg width="40" height="16" viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 12h40M0 4h10c9 0 10 8 19 8M4 1v14m8-14v14m8-10v10m8-7v7m8-7v7"/></svg>Earth Transport &nbsp; / &nbsp; Earth 1:10</div>
+<h1>Critical rail crossings</h1>
+<p>Every section here is the only rail connection between two parts of its network. Explore the mapped crossings and check which routes trains have actually covered.</p>
+</div>
+<div><dl id="stats">
+<div><dt>Sections</dt><dd id="total"></dd></div>
+<div><dt>Model before</dt><dd id="before"></dd></div>
+<div><dt>Model after</dt><dd id="after"></dd></div>
+<div><dt>Driven</dt><dd class="live" id="driven"></dd></div>
+</dl><div id="coverage"><progress aria-label="Share of sections driven" id="meter"></progress><span id="share"></span></div></div>
+</div></header>
+<main class="wrap">
+<aside><details id="catalog" open><summary id="browse">Browse sections</summary>
+<div class="split"><h3>Find a section</h3><button id="clear">Reset filters</button></div>
+<input id="search" type="search" aria-label="Search by station or section number" placeholder="Station name or section number">
+<div class="filters">
+<label><span class="cap">Region</span><select id="region"><option value="">All regions</option></select></label>
+<label><span class="cap">Status</span><select id="status"><option value="">All results</option></select></label>
+</div>
+<label><span class="cap">Crossing check</span><select id="scope" style="width:100%;margin-bottom:10px">
+<option value="">All sections</option><option value="recovered">Route recovered in model</option>
+<option value="changed">Earlier route changed in model</option>
+<option value="tunnel">Mapped tunnel</option><option value="bridge">Mapped bridge or viaduct</option>
+<option value="small">Only short mapped spans</option>
+<option value="loss">Increased guide offset in model</option>
+<option value="physical">Saved track with evidence at a span</option>
+<option value="review">Driven with a span needing review</option>
+</select></label>
+<div class="split"><label class="check"><input type="checkbox" id="only">Driven in this build</label>
+<label class="check"><input type="checkbox" id="priority">Highest impact first</label></div>
+<output id="count" class="cap"></output>
+<div id="results" aria-label="Matching sections"></div>
+</details></aside>
+<article>
+<section id="empty" hidden><h2>No matching sections</h2><p>Try another station or reset the filters.</p></section>
+<section id="detail">
+<div class="split">
+<div id="identity"><span class="cap" id="routeid"></span><span class="badge" id="badge"></span></div>
+<div class="arrows"><span id="pos"></span><button id="prev" aria-label="Previous section">←</button><button id="next" aria-label="Next section">→</button></div>
+</div>
+<h2 id="name" aria-live="polite"></h2><p id="routeinfo"></p>
+<div class="chart">
+<div class="layers" role="group" aria-label="Map layers">
+<label style="color:#48616a"><input type="checkbox" id="guide" checked>Guide</label>
+<label style="color:var(--gold)"><input type="checkbox" id="mapped" checked>Mapped spans</label>
+<label style="color:var(--rust)"><input type="checkbox" id="prior" checked>Before</label>
+<label style="color:var(--teal)"><input type="checkbox" id="now" checked>After</label>
+<label style="color:var(--blue)"><input type="checkbox" id="live" checked>Driven</label>
+</div>
+<canvas id="plan" aria-label="North-up plan of the section and mapped structures"></canvas>
+<div class="chartfoot"><output id="readout" aria-live="off"></output>
+<div id="key"><span><i style="background:#e6b951"></i>Mapped span</span><span><i style="border:2px solid #60727a;border-radius:6px"></i>Modeled tunnel</span><span><i style="background:repeating-linear-gradient(90deg,#60727a 0 2px,transparent 2px 4px)"></i>Modeled deck</span></div></div>
+<div id="elevation" hidden><div class="split"><strong>Driven rail elevation</strong><span style="color:#076852">● Cover above</span><span style="color:#965a11">● Air or water below</span><span class="muted">Height Y · blocks from first rail sample</span></div>
+<canvas id="profile" aria-label="Saved rail elevation over horizontal distance in blocks"></canvas></div>
+</div>
+<p id="mode"></p>
+<div class="review">
+<section><h3>Alignment to the guide</h3>
+<table><thead><tr><th>Rail</th><th>Length</th><th>P95 offset</th><th>Tunnel</th><th>Deck</th></tr></thead><tbody id="metrics"></tbody></table>
+<p class="muted">Lengths and horizontal offsets are in blocks. P95 is the distance to the guide within which 95% of rail samples fall. Tunnel and deck columns show modeled samples for the first two rows and native construction totals in blocks for the driven row.</p></section>
+<section><h3>Mapped crossings</h3><div id="spans"></div>
+<p class="muted" id="spaninfo"></p><p class="muted" id="impact" style="margin-top:9px"></p></section>
+</div></section>
+</article></main>
+<footer class="wrap"><details><summary>About the evidence and map</summary>
+<p>Before and after show planned routes. Only the driven layer traces saved track from a train trial in this build. A modeled tunnel or deck can differ from the structure placed in the game. A dash indicates unavailable evidence.</p>
+<p>Gold bands mark mapped spans. Standard checks require 8 blocks for tunnels and 5 for decks. Short, straight bridges over confirmed water can guide a retry. A and B mark the guide endpoints. Station layouts and terrain surveys can move the rail ends. Coordinates use projected game blocks with north up. Distances ignore changes in height.</p>
+<p>The evidence filter requires a local planner match, a positive construction total of that type and a corresponding saved rail reading near the mapped span. Review shows driven links with at least one eligible span missing a check. These categories can overlap on multi-span routes. Guide offset changes compare the median, 95th percentile and maximum across modeled samples.</p>
+<p>On the driven profile, green marks overhead cover and amber marks open space or water below. These are readings from the saved world. They can also occur under trees or alongside embankments. Select a mapped span to see its distance to the saved track.</p>
+<p>Guide geometry © OpenStreetMap contributors under the Open Database License. <a href="https://www.openstreetmap.org/copyright">Map data credits</a></p>
+</details></footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), set=(id,value)=>$(id).textContent=value;
+const {rows,stats}=JSON.parse($('data').textContent);
+const fmt=n=>n.toLocaleString('en-US'), fixed=n=>n.toFixed(1);
+const distance=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+function cumulative(points){
+  const d=[0]; for(let i=1;i<points.length;i++)d.push(d[i-1]+distance(points[i],points[i-1]));return d;
+}
+const lengthOf=p=>cumulative(p).at(-1);
+const present=path=>path?.length>1;
+const modelChange=r=>!!r.now&&(!r.prior||JSON.stringify(r.now)!==JSON.stringify(r.prior));
+for(const [key,n] of Object.entries({total:stats.total,before:stats.modelBefore,after:stats.modelAfter,driven:stats.driven}))set(key,fmt(n));
+$('meter').max=stats.total;$('meter').value=stats.driven;
+set('share',fixed(100*stats.driven/stats.total)+'% driven · '+fmt(stats.passes)+' steam passes');
+for(const field of ['region','status'])for(const value of [...new Set(rows.map(r=>r[field]))].sort())$(field).add(new Option(value,value));
+const compact=matchMedia('(max-width:790px)');
+function adapt(){ $('catalog').open=!compact.matches; }
+compact.addEventListener('change',adapt);adapt();
+const normal=t=>t.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+const searchText=rows.map(r=>normal(r.index+' '+r.region+' '+r.request));
+const byImpact=(a,b)=>b.impact-a.impact||a.index-b.index;
+const ranked=rows.slice().sort(byImpact);
+const start=rows.find(r=>String(r.index)===location.hash.slice(1))||ranked.find(r=>present(r.live)&&r.prior&&modelChange(r))||
+  ranked.find(r=>present(r.live)&&modelChange(r))||ranked.find(r=>present(r.live))||
+  ranked.find(r=>r.prior&&modelChange(r))||rows[0];
+let row=start, filtered=[], active=-1, focus=-1, tracks={}, chain=[], view, profile, cursor=-1;
+const layers=['guide','mapped','prior','now','live'];
+function name(node,r){
+  node.replaceChildren();
+  r.request.split(' > ').forEach((s,i)=>{
+    if(i)node.append(' → ');
+    const b=document.createElement('bdi');b.textContent=s;node.append(b);
+  });
+}
+function includesSection(r){
+  switch($('scope').value){
+    case 'recovered':return !r.prior&&r.now;
+    case 'changed':return r.prior&&modelChange(r);
+    case 'tunnel':return r.spans.some(([k])=>k===1);
+    case 'bridge':return r.spans.some(([k])=>k!==1);
+    case 'small':return r.spans.every(([k,p])=>lengthOf(p)<(k===1?8:5));
+    case 'loss':return !!r.regressed;
+    case 'physical':return r.evidence?.some(e=>e.supported);
+    case 'review':return r.evidence?.some(e=>!e.supported&&!e.short);
+    default:return true;
+  }
+}
+function filter(event){
+  const words=normal($('search').value.trim()).split(/\s+/);
+  filtered=rows.filter((r,i)=>words.every(t=>searchText[i].includes(t))&&
+    (!$('region').value||r.region===$('region').value)&&(!$('status').value||r.status===$('status').value)&&
+    includesSection(r)&&(!$('only').checked||present(r.live)));
+  if($('priority').checked)filtered.sort(byImpact);
+  const items=document.createDocumentFragment();
+  filtered.forEach((r,i)=>{
+    const button=document.createElement('button');
+    name(button,r);button.dataset.index=r.index;
+    if(present(r.live))button.className='driven';
+    const meta=document.createElement('small');
+    meta.textContent=r.region+' · #'+r.index+' · '+r.status+($('priority').checked?' · '+fmt(r.impact)+' pairs':'');
+    button.append(meta);button.onclick=()=>{choose(i);if(compact.matches)$('catalog').open=false};
+    items.append(button);
+  });
+  $('results').replaceChildren(items);
+  set('count',filtered.length+' of '+rows.length+' sections');
+  set('browse','Browse sections · '+filtered.length+' results');
+  $('empty').hidden=!!filtered.length;$('detail').hidden=!filtered.length;
+  active=-1;
+  if(filtered.length)choose(event?.target===$('priority')?0:Math.max(0,filtered.indexOf(row)));
+}
+for(const id of ['search','region','status','scope','only','priority'])$(id).addEventListener('input',filter);
+$('clear').onclick=()=>{for(const key of ['search','region','status','scope'])$(key).value='';$('only').checked=$('priority').checked=false;filter()};
+$('prev').onclick=()=>choose(active-1);
+$('next').onclick=()=>choose(active+1);
+for(const key of layers)$(key).onchange=()=>{if(key==='mapped')spanFocus(-1);else draw()};
+function choose(i){
+  const list=$('results');
+  if(active>=0)list.children[active].removeAttribute('aria-current');
+  active=i;row=filtered[i];cursor=-1;focus=-1;
+  const btn=list.children[i];btn.setAttribute('aria-current','true');
+  if(!i)list.scrollTop=0;
+  const dy=btn.getBoundingClientRect().top-list.getBoundingClientRect().top;
+  if(dy<0||dy+btn.offsetHeight>list.clientHeight)list.scrollTop+=dy-list.clientHeight/3;
+  $('prev').disabled=i===0;$('next').disabled=i===filtered.length-1;
+  set('pos',(i+1)+' / '+filtered.length);set('routeid',row.region+' · #'+row.index);
+  name($('name'),row);set('badge',row.status);
+  const live=present(row.live);
+  $('identity').className=live?'driven':/failed|unresolved/i.test(row.status)?'warn':'';
+  set('routeinfo',fixed(lengthOf(row.guide))+' guide blocks · '+row.spans.length+' mapped span'+(row.spans.length===1?'':'s')+' · '+fmt(row.impact)+' site pairs at risk');
+  set('impact','Losing this section alone would disconnect '+fmt(row.impact)+' pairs of network sites, including intermediate stops.');
+  tracks={guide:row.guide,mapped:row.spans,prior:row.prior,now:row.now,live:live?row.live.map(p=>[p[0],p[2],p[1],p[3]||0]):null};
+  // Drive requests may be reversed relative to the catalogue.
+  if(live){
+    const p=tracks.live,g=row.guide;
+    if(distance(p[0],g[0])+distance(p.at(-1),g.at(-1))>distance(p.at(-1),g[0])+distance(p[0],g.at(-1)))p.reverse();
+  }
+  chain=live?cumulative(tracks.live):[];
+  for(const k of layers){
+    const missing=!tracks[k]?.length;
+    $(k).disabled=missing;$(k).parentElement.classList.toggle('off',missing);
+  }
+  $('elevation').hidden=!live;
+  const note=live?'Driven both ways'+(row.seed?' on seed '+row.seed:'')+'. Blue shows the saved rail.'+(row.repeated?' Also driven on seed 825293.':row.seed===825293?' The model uses seed 715191.':''):
+    row.status==='Construction failed'?'Construction failed. No driven track is recorded for this build.':
+    !row.now?'No route resolved in the current model. No driven track is recorded for this build.':
+    'Model only. This build has no driven track recorded for this section.';
+  const comparison=!live||!row.now?'':!row.prior?' The earlier model found no route.':
+    modelChange(row)?' The modeled route changed.':' The modeled route is unchanged.';
+  set('mode',note+comparison+(row.regressed?' At least one modeled guide offset increased.':'')+(row.previousDrive?' This pair was driven in an earlier build.':''));
+  $('mode').className=live?'physical':'';
+  const spans=$('spans');spans.replaceChildren();
+  row.spans.forEach(([k,path],j)=>{
+    const button=document.createElement('button');
+    button.textContent=['','Tunnel','Bridge','Viaduct'][k]+' · '+fixed(lengthOf(path));
+    button.setAttribute('aria-pressed','false');button.onclick=()=>spanFocus(focus===j?-1:j);
+    spans.append(button);
+  });
+  metrics();spanFocus(-1);
+}
+function spanFocus(j){
+  focus=j;cursor=-1;
+  if(j!==-1)$('mapped').checked=true;
+  Array.from($('spans').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===j)));
+  const tiny=row.spans.filter(([k,p])=>lengthOf(p)<(k===1?8:5)).length;
+  set('spaninfo',(j<0?'Choose a span to zoom. Lengths are in blocks.':'Select the same span again to reset the plan.')+
+    (tiny?' '+tiny+' below the planner minimum.':''));
+  const e=row.evidence?.[j];
+  if(e){
+    const type=row.spans[j][0]===1?'overhead cover':'air or water below';
+    $('spaninfo').textContent+=' Median distance to saved rail '+fixed(e.median)+' blocks. '+e.within5+' of '+e.tested+' mapped samples lie within 5 blocks of the rail. '+e.proxy+' of '+e.matched+' nearby rail samples show '+type+'. '+(e.short?'Below the standard length threshold.':e.supported?'The planner, construction totals and rail readings agree on the structure type.':'The three checks did not all agree on this span.');
+  }
+  draw();
+}
+function offset(p,g){
+  let best=Infinity;
+  for(let i=1;i<g.length;i++){
+    const a=g[i-1],b=g[i],u=b[0]-a[0],v=b[1]-a[1],x=p[0]-a[0],z=p[1]-a[1];
+    const t=Math.max(0,Math.min(1,(x*u+z*v)/(u*u+v*v||1)));
+    best=Math.min(best,(x-t*u)**2+(z-t*v)**2);
+  }
+  return Math.sqrt(best);
+}
+function metrics(){
+  const body=$('metrics');body.replaceChildren();
+  for(const [k,label] of [['prior','Before'],['now','After'],['live','Driven']]){
+    const tr=body.insertRow(),p=tracks[k];
+    const cells=[label,'—','—','—','—'];
+    if(present(p)){
+      const ds=p.map(pt=>offset(pt,tracks.guide)).sort((a,b)=>a-b);
+      cells[1]=fixed(lengthOf(p));cells[2]=fixed(ds[Math.ceil(.95*ds.length)-1]);
+      if(k==='live' && row.actual){cells[3]=fmt(row.actual[0]);cells[4]=fmt(row.actual[1]);}
+      if(k!=='live')for(const sub of [1,2])cells[sub+2]=fmt(p.filter(x=>x[2]===sub).length);
+    }
+    cells.forEach(v=>tr.insertCell().textContent=v);
+  }
+}
+function surface(id){
+  const el=$(id),w=el.clientWidth,h=el.clientHeight,d=Math.min(2,devicePixelRatio||1);
+  el.width=w*d;el.height=h*d;
+  const ctx=el.getContext('2d');ctx.scale(d,d);ctx.lineJoin='round';ctx.lineCap='round';
+  ctx.font='12px "Segoe UI", sans-serif';ctx.textBaseline='middle';ctx.fillStyle='#45616a';
+  return {ctx,w,h};
+}
+function stroke(ctx,p,color,width,dash=[]){
+  if(!p.length)return;
+  ctx.beginPath();ctx.setLineDash(dash);ctx.strokeStyle=color;ctx.lineWidth=width;
+  p.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke();ctx.setLineDash([]);
+}
+function dot(c,x,y,r,color){
+  c.fillStyle=color;c.beginPath();c.arc(x,y,r,0,2*Math.PI);c.fill();
+}
+function tick(n){
+  const base=10**Math.floor(Math.log10(n));
+  return ([1,2,5,10].find(t=>t*base>=n)||10)*base;
+}
+function draw(){
+  if(!row||!$('plan').clientWidth)return;
+  const {ctx:c,w,h}=surface('plan');
+  const bounds=focus>=0?row.spans[focus][1]:[...row.guide,...row.spans.flatMap(s=>s[1]),...row.prior||[],...row.now||[],...tracks.live||[]];
+  const xs=bounds.map(p=>p[0]),zs=bounds.map(p=>p[1]);
+  const x0=Math.min(...xs),x1=Math.max(...xs),z0=Math.min(...zs),z1=Math.max(...zs);
+  const scale=Math.min((w-72)/Math.max(22,x1-x0),(h-72)/Math.max(22,z1-z0));
+  const cx=(x0+x1)/2,cz=(z0+z1)/2;
+  const at=([x,z])=>[w/2+(x-cx)*scale,h/2+(z-cz)*scale];
+  view={at,scale,cx,cz,w,h};
+  c.fillStyle='#fbfcf8';c.fillRect(0,0,w,h);
+  const grid=tick(42/scale),step=grid*scale;
+  const origin=at([Math.floor(cx/grid)*grid,Math.floor(cz/grid)*grid]);
+  for(let x=origin[0]%step;x<w;x+=step)stroke(c,[[x,0],[x,h]],'#e3eae4',1);
+  for(let y=origin[1]%step;y<h;y+=step)stroke(c,[[0,y],[w,y]],'#e3eae4',1);
+  const guide=row.guide.map(at);
+  if($('mapped').checked)row.spans.forEach(([k,p],i)=>{
+    const q=p.map(at);stroke(c,q,i===focus?'#d3981d':'#e5ba56',17);
+    stroke(c,q,'#fce4a3',13);
+  });
+  if($('guide').checked)stroke(c,guide,'#506674',2.7,[3,5]);
+  for(const [key,color,width] of [['prior','#bc5425',6],['now','#00735c',4],['live','#253ea4',2.4]]){
+    const p=tracks[key];if(!present(p)||!$(key).checked)continue;
+    const q=p.map(at);
+    if(key!=='live'){
+      for(let i=1;i<p.length;i++){
+        if(p[i][2]===1){
+          stroke(c,[q[i-1],q[i]],'#546873',width+5);
+        }else if(p[i][2]===2&&i%Math.max(1,Math.round(6/scale))===0){
+          const [x,y]=q[i],[u,v]=q[i-1],len=distance(q[i],q[i-1])||1;
+          const a=6*(y-v)/len,b=6*(u-x)/len;
+          stroke(c,[[x-a,y-b],[x+a,y+b]],'#526671',2);
+        }
+      }
+    }else stroke(c,q,'white',4.2);
+    stroke(c,q,color,width,key==='prior'?[8,5]:[]);
+  }
+  if($('guide').checked&&focus<0){
+    for(const [letter,[x,y]] of [['A',guide[0]],['B',guide.at(-1)]]){
+      dot(c,x,y,12,'white');dot(c,x,y,10,'#14323a');c.fillStyle='white';c.textAlign='center';c.fillText(letter,x,y);
+    }
+  }
+  const scaleBlocks=tick(35/scale),end=13+scaleBlocks*scale;
+  c.fillStyle='#ffffffe8';c.fillRect(6,h-38,end+7,37);
+  stroke(c,[[13,h-15],[13,h-10],[end,h-10],[end,h-15]],'#345862',1.7);
+  c.fillStyle='#345862';c.textAlign='left';c.fillText(scaleBlocks+' blocks',13,h-25);
+  c.textAlign='center';c.fillText('N',w-19,14);stroke(c,[[w-19,23],[w-19,44]],'#193a42',2);stroke(c,[[w-24,30],[w-19,22],[w-14,30]],'#193a42',2);
+  set('readout','North up · '+(tracks.live?'Move over the rail or elevation':'Move over the plan for X and Z'));
+  if(tracks.live){
+    profile=drawProfile();
+    if(cursor>=0){
+      const pt=tracks.live[cursor],[x,y]=at(pt);dot(c,x,y,6,'white');dot(c,x,y,4,'#233c9a');
+      set('readout',fixed(chain[cursor])+' blocks · X '+fixed(pt[0])+' · Z '+fixed(pt[1])+' · elevation '+fixed(pt[2]));
+    }
+  }
+}
+function drawProfile(){
+  const {ctx:c,w,h}=surface('profile'),ys=tracks.live.map(p=>p[2]);
+  const lo=Math.floor(Math.min(...ys))-1,hi=Math.ceil(Math.max(...ys))+1,total=chain.at(-1)||1;
+  const x=s=>38+(w-62)*s/total,y=t=>h-27-(h-40)*(t-lo)/(hi-lo);
+  const q=chain.map((s,i)=>[x(s),y(ys[i])]);
+  c.textAlign='right';
+  for(const t of [lo,(hi+lo)/2,hi]){
+    stroke(c,[[x(0),y(t)],[x(total),y(t)]],'#d4e2df',1);c.fillText(String(t),32,y(t));
+  }
+  c.textAlign='center';
+  for(let d=0;d<=total;d+=tick(total*60/(w-62)))c.fillText(String(d),x(d),h-11);
+  stroke(c,q,'#263f9b',2.2);c.lineTo(x(total),y(lo));c.lineTo(x(0),y(lo));c.fillStyle='#3552c717';c.fill();
+  q.forEach(([u,v],i)=>{
+    const bits=tracks.live[i][3];
+    if(bits&1)dot(c,u,v-5,1.6,'#076852');
+    if(bits&6)dot(c,u,v+5,1.6,'#b46a14');
+  });
+  if(cursor>=0){
+    const [u,v]=q[cursor];stroke(c,[[u,y(lo)],[u,y(hi)]],'#263f9b',1,[2,3]);dot(c,u,v,4,'#233c9a');
+  }
+  return q;
+}
+for(const k of ['plan','profile']){
+  $(k).onpointermove=e=>{
+    const box=$(k).getBoundingClientRect(),x=e.clientX-box.left,z=e.clientY-box.top;
+    if(!tracks.live){
+      set('readout','X '+fixed(view.cx+(x-view.w/2)/view.scale)+' · Z '+fixed(view.cz+(z-view.h/2)/view.scale));
+      return;
+    }
+    let best=Infinity;
+    tracks.live.forEach((p,i)=>{
+      const d=k==='profile'?Math.abs(profile[i][0]-x):distance(view.at(p),[x,z]);
+      if(d<best){cursor=i;best=d}
+    });draw();
+  };
+  $(k).onpointerleave=()=>{cursor=-1;draw()};
+}
+filter();
+new ResizeObserver(draw).observe($('plan'));
+</script></body></html>
+

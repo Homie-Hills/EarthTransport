@@ -1,0 +1,124 @@
+[
+  {
+    "name": "Muuga",
+    "uid": "EE/n13171155661",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "coord": [
+        24.9965343,
+        59.4900481
+      ],
+      "ref": "w1370837436",
+      "metres": 202
+    },
+    "branches": 71,
+    "sidingMetres": 36748
+  },
+  {
+    "name": "Musta",
+    "uid": "EE/n13175924389",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 62,
+    "sidingMetres": 20509
+  },
+  {
+    "name": "Kybartai",
+    "uid": "LT/n3161707936",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 46,
+    "sidingMetres": 18012
+  },
+  {
+    "name": "Kaunas",
+    "uid": "LT/n6629286841",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "coord": [
+        23.9308986,
+        54.883051
+      ],
+      "ref": "w303270158",
+      "metres": 358
+    },
+    "branches": 86,
+    "sidingMetres": 24329
+  },
+  {
+    "name": "Bugeniai",
+    "uid": "LT/n8577481965",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 50,
+    "sidingMetres": 28238
+  },
+  {
+    "name": "Kalns",
+    "uid": "LV/n927243562",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "coord": [
+        21.5486569,
+        57.3757782
+      ],
+      "ref": "n1693202944",
+      "metres": 35
+    },
+    "branches": 2,
+    "sidingMetres": 0
+  },
+  {
+    "name": "Liepāja",
+    "uid": "LV/n7799314251",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 84,
+    "sidingMetres": 23382
+  },
+  {
+    "name": "Ventspils-1",
+    "uid": "LV/n252636397",
+    "table": false,
+    "side": 1,
+    "basis": "inferred",
+    "reference": null,
+    "branches": 86,
+    "sidingMetres": 27973
+  },
+  {
+    "name": "Białystok",
+    "uid": "PL/n3298971170",
+    "table": true,
+    "side": 1,
+    "basis": "mapped",
+    "reference": {
+      "kind": "turntable",
+      "coord": [
+        23.1300717,
+        53.1269877
+      ],
+      "ref": "w220673720",
+      "metres": 819
+    },
+    "branches": 96,
+    "sidingMetres": 17775
+  }
+]

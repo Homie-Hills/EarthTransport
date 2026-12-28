@@ -1,0 +1,17 @@
+{
+  "type": "code",
+  "modid": "earthtransport",
+  "name": "Earth Transport - Central Europe · scale preview",
+  "version": "0.11.0",
+  "side": "Server",
+  "requiredOnClient": false,
+  "description": "Scale-aware Earth rail and airfield patch for the Baltics, Poland, Germany, Czechia and Slovakia. OpenStreetMap contributors, OurAirports.",
+  "dependencies": {
+    "game": "1.22.0",
+    "earth": "2.2.1",
+    "rnrworldgen": "0.42.0",
+    "rustandrailroads": "3.2.0",
+    "vpairfields": "0.2.12"
+  }
+}
+

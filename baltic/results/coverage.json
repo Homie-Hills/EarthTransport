@@ -1,0 +1,22 @@
+{
+  "EE": {
+    "main": {
+      "mapped_track_km": 922.3,
+      "percent_within_150m": 99.88
+    },
+    "branch": {
+      "mapped_track_km": 110.5,
+      "percent_within_150m": 80.4
+    }
+  },
+  "LT": {
+    "main": {
+      "mapped_track_km": 1948.4,
+      "percent_within_150m": 96.86
+    },
+    "branch": {
+      "mapped_track_km": 317.8,
+      "percent_within_150m": 95.01
+    }
+  }
+}

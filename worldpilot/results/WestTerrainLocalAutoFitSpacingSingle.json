@@ -1,0 +1,31 @@
+{
+  "profile": "WestTerrainLocalAutoFitSpacingSingle",
+  "finalBuild": true,
+  "testedZipSHA256": "02e36aeff8257904fd8205610a2c9b728e3066e16b381dcd2213ea5f78a446d2",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "Payagala South > Maggona"
+  ],
+  "scale": 10,
+  "status": "0 pending, 1 placed, 2 unsuccessful this session. Payagala South Rejected / Payagala South – Maggona Skipped",
+  "routes": [
+    "/etroute Payagala South > Maggona | Both endpoints must be built first.",
+    "/etroute Maggona > Payagala South | Both endpoints must be built first."
+  ],
+  "fields": [],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 13,
+  "sections": {},
+  "nodeOffsets": [],
+  "VHHH": null,
+  "controlLines": {},
+  "seed": 715191,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1"
+  ]
+}

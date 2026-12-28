@@ -1,0 +1,64 @@
+{
+  "revision": "dc94f09afa1994137eeb13909130b0a8e0677cd7a717d68fb718a815f39f369f",
+  "seconds": 16,
+  "replies": [
+    "/earthtransport | CZ + DE + EE + LT + LV + PL + SK · 15778 stations and stops, 7655 intermediate and border sites, 24194 links, 1771 airfields. Built 7 rail sites, 4 links, 1 airfields. Try /etfind NAME or /etroute FROM > TO.",
+    "/etbuild status | 0 pending, 0 placed, 0 unsuccessful this session. ",
+    "/etbuild Invalid missing station xyz | Unknown or ambiguous station. Use /etbuild STATION, /etbuild FROM > TO or /etbuild AIRPORT_CODE. Use /etfind to check names.",
+    "/etbuild Falkensee > Seegefeld | Already placed or queued. Check /etbuild status.",
+    "/etbuild Zeleneč > Mstětice | Already placed or queued. Check /etbuild status.",
+    "/etbuild Rovinka > Miloslavov | Already placed or queued. Check /etbuild status.",
+    "/etbuild LZPP | LZPP is Placed.",
+    "/etbuild Falkensee > Seegefeld | Already placed or queued. Check /etbuild status.",
+    "/etbuild status | 0 pending, 0 placed, 0 unsuccessful this session. ",
+    "/earthtransport | CZ + DE + EE + LT + LV + PL + SK · 15778 stations and stops, 7655 intermediate and border sites, 24194 links, 1771 airfields. Built 7 rail sites, 4 links, 1 airfields. Try /etfind NAME or /etroute FROM > TO.",
+    "/etbuild status | 0 pending, 0 placed, 0 unsuccessful this session. ",
+    "/etfind Falkensee | Falkensee  (DE, station, Placed) /earth tp 52.559764 13.089498\nFalkenseer Chaussee  (DE, stop, Planned) /earth tp 52.550260 13.169681",
+    "/etroute Falkensee > Seegefeld | Falkensee → Seegefeld · direct · 301 blocks",
+    "/etroute Seegefeld > Falkensee | Seegefeld → Falkensee · direct · 301 blocks",
+    "/etfind Zeleneč | Zeleneč  (CZ, halt, Placed) /earth tp 50.130328 14.665512",
+    "/etroute Zeleneč > Mstětice | Zeleneč → Mstětice · direct · 273 blocks",
+    "/etroute Mstětice > Zeleneč | Mstětice → Zeleneč · direct · 273 blocks",
+    "/etfind Rovinka | Rovinka  (SK, halt, Placed) /earth tp 48.107803 17.255882",
+    "/etroute Rovinka > Miloslavov | Rovinka → Miloslavov · direct · 610 blocks",
+    "/etroute Miloslavov > Rovinka | Miloslavov → Rovinka · direct · 610 blocks",
+    "/etfind LZPP | Piešťany Airport LZPP (SK, medium_airport, Placed) /earth tp 48.616578 17.852030"
+  ],
+  "nodeCount": 171,
+  "checkedNodes": 171,
+  "missing": 0,
+  "sample": [
+    {
+      "from": "Zeleneč",
+      "to": "Mstětice",
+      "samples": 54,
+      "median": 16.22,
+      "p95": 20.75,
+      "max": 21.08
+    },
+    {
+      "from": "Nové Košariská",
+      "to": "Miloslavov",
+      "samples": 79,
+      "median": 21.36,
+      "p95": 42.82,
+      "max": 43.27
+    },
+    {
+      "from": "Rovinka",
+      "to": "Nové Košariská",
+      "samples": 49,
+      "median": 12.69,
+      "p95": 19.01,
+      "max": 19.87
+    },
+    {
+      "from": "Falkensee",
+      "to": "Seegefeld",
+      "samples": 65,
+      "median": 7.77,
+      "p95": 14.15,
+      "max": 15.02
+    }
+  ]
+}

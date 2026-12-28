@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Central Europe · Earth Transport atlas</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;display:grid;grid-template-columns:350px minmax(0,1fr);height:100dvh;background:#fbf9f1;color:#173c40;font:15px/1.42 "Segoe UI",sans-serif}
+aside{padding:22px;overflow:auto;overflow-anchor:none;box-shadow:1px 0 8px #19353d26;z-index:1}
+header{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+svg{background:#184c51;border-radius:50%;padding:4px}
+h1{font:37px/1.1 Georgia,serif;margin:10px 0 6px;letter-spacing:-1.2px}
+h2,.kicker{font:bold 12px/1.4 "Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:.1em}
+h2{margin:0 0 10px}
+p{margin:4px 0 12px}
+small,#counts,#info,#itinerary{color:#526868;font-size:13px}
+section{border-top:1px solid #bdd0ca;padding-top:15px;margin-top:15px}
+input,select,button{font:inherit;color:inherit;border:1px solid #abc1bd;border-radius:6px;background:white;min-width:0;padding:9px}
+input,select{display:block;width:100%}
+input:focus,button:focus-visible,select:focus{outline:2px solid #b96d2c;outline-offset:1px}
+button,label,select{cursor:pointer}
+button:hover{background:#e6efeb}
+button.primary{background:#184c51;color:white;font-weight:600;flex:1}
+button.primary:hover{background:#24676e}
+label{display:flex;gap:7px;align-items:center;padding:4px 0;font-size:14px}
+label input{width:auto;accent-color:#184c51}
+b{margin-left:auto;font-variant-numeric:tabular-nums}
+i{width:15px;text-align:center;font-style:normal;font-weight:bold;line-height:14px}
+.line{background:currentColor;border-radius:4px;height:4px}
+.row{display:flex;align-items:center;gap:6px;margin-top:7px}
+#search{margin-bottom:8px}
+.matches:not(:empty){max-height:174px;overflow:auto;padding:3px}
+.matches button,#stops button{display:block;width:100%;text-align:left;font-size:14px;padding:7px;border:none;border-radius:0;border-bottom:1px solid #d9e2dc}
+#card{background:#e9f0e9;border-radius:8px;padding:12px;margin-top:10px;overflow-wrap:anywhere}
+#title{font:22px Georgia,serif;margin:4px 0}
+#state{font-size:12px;color:#8e4519;font-weight:600}
+#info{white-space:pre-line}
+#card button{padding:6px 10px;font-size:13px}
+#close{float:right}
+#trip{font-size:14px;margin-top:10px}
+details{margin-top:10px}
+summary{cursor:pointer}
+#stops{max-height:210px;overflow:auto}
+main{position:relative;min-height:0;overflow:hidden;background:#d4e5e6}
+canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+nav,footer,#tip{position:absolute}
+nav{display:flex;gap:5px;right:14px;top:14px;left:14px;justify-content:flex-end}
+nav button,nav select{font-size:14px;padding:7px 11px;background:#fffef8f2;box-shadow:0 2px 5px #153d4520}
+nav select{width:150px;margin-right:auto}
+footer{bottom:0;left:0;width:100%;background:#fbf9f1f0;font-size:11px;padding:7px 14px}
+a{color:inherit}
+#tip{padding:6px 9px;border-radius:5px;background:#153c40;color:white;pointer-events:none;font-size:13px}
+@media(max-width:810px){
+body{grid-template-columns:100%;grid-template-rows:51dvh 49dvh}
+main{grid-row:1}
+aside{padding:15px}
+header{font-size:10px}
+svg{height:22px;width:22px}
+h1{font-size:29px;margin:6px 0}
+nav{left:8px;right:8px;top:8px}
+nav button,nav select{font-size:13px;padding:7px 9px}
+footer{font-size:10px;padding:5px 8px}
+}
+@media(min-width:600px) and (max-height:520px){
+body{grid-template-columns:266px minmax(0,1fr);grid-template-rows:100dvh}
+main{grid-column:2}
+}
+</style>
+<aside>
+<header><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#fff" stroke-width="2" d="M7 3h10q2 0 2 2v10H5V5q0-2 2-2M5 10h14M9 15l-5 6m11-6 5 6M6 19h12"/></svg>Earth Transport &nbsp; / &nbsp; 1:10</header>
+<h1>Central Europe</h1>
+<p id="counts"></p>
+<input type="search" id="search" aria-label="Find a station or airfield" placeholder="Find a station or airfield…">
+<div id="matches" class="matches"></div>
+<select id="depots" aria-label="Explore depots"><option value="">Explore depots…</option></select>
+<div id="card" hidden>
+  <button id="close" aria-label="Close details">×</button>
+  <div id="kind" class="kicker"></div><div id="title"></div><div id="state"></div>
+  <div id="info"></div>
+  <div class="row" id="use"><button id="start">Start here</button><button id="end">End here</button></div>
+</div>
+<section id="planner">
+  <h2>Rail journey</h2>
+  <input id="from" aria-label="Starting station" placeholder="From" autocomplete="off">
+  <div class="matches" id="fromList"></div>
+  <div class="row"><input id="to" aria-label="Destination station" placeholder="To" autocomplete="off">
+    <button id="swap" title="Reverse journey" aria-label="Reverse journey">⇅</button></div>
+  <div class="matches" id="toList"></div>
+  <div class="row"><button class="primary" id="go">Show route</button><button id="clear">Clear</button></div>
+  <div id="trip" role="status"></div>
+  <details hidden id="itinerary"><summary id="summary"></summary><div id="stops"></div></details>
+</section>
+<section>
+  <h2>Map layers</h2><div id="layers"></div>
+  <p><small>Lines follow mapped alignments. Blue sections passed both directions in the 0.8 lab. Orange sections are planned and untested. Journeys show graph connections and may require train changes.</small></p>
+  <small>Drag to pan. Scroll or pinch to zoom. Select a site to view its coordinates.</small>
+</section>
+</aside>
+<main>
+  <canvas aria-label="Interactive map of rail routes, stations and airfields"></canvas>
+  <nav><select id="country" aria-label="Filter map and search by country"><option value="">All countries</option></select>
+    <button id="fit">Fit</button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button></nav>
+  <div id="tip" hidden></div>
+  <footer>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL · Geofabrik · <a href="https://ourairports.com/data/">OurAirports</a> · <a href="https://data.gov.lv/dati/dataset/dezlcela-stacijas-un-pieturas-punkti">Latvia Open Data</a></footer>
+</main>
+<script>
+"use strict";
+const data=__ATLAS_DATA__, places=data.places, links=data.links;
+const $=id=>document.getElementById(id), canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d');
+const names={LV:'Latvia',LT:'Lithuania',EE:'Estonia',PL:'Poland',DE:'Germany',CZ:'Czechia',SK:'Slovakia'};
+const fmt=x=>x.toLocaleString('en-US'), norm=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l').replace(/ß/g,'ss').trim();
+const colors=['#b75221','#196594','#234c50','#46734f','#91591b','#838576'];
+const labels=['Planned sections','Tested in 0.8','Stations and yards','Airfields','Depot sites','Loops and borders'];
+const layer=t=>t.code?3:['loop','border'].includes(t.kind)?5:2;
+const named=places.filter(t=>layer(t)===2), airports=places.filter(t=>t.code), yards=places.filter(t=>t.depot);
+const adj=places.map(()=>[]), stationByName=new Map();
+const cities=['Warszawa Centralna','Rīga Centrālā','Tallinn','Vilnius','Dresden Hbf','Frankfurt (Oder)','Ostrava hlavní nádraží','Žilina','Białystok','Kraków Główny','Gdańsk Główny','Wrocław Główny','Poznań Główny','Kaunas','Tartu','Liepāja','Pärnu','Daugavpils','Šiauliai','Klaipėda','Narva','Szczecin Główny','Łódź Fabryczna','Lublin Główny','Suwałki','Augustów','Katowice'];
+const point=([x,y])=>[x*.61,-y];
+places.forEach((t,i)=>{
+  t.i=i;t.pos=point(t.build);t.rank=cities.indexOf(t.name);
+  t.key=norm([t.name,t.code,...(t.aliases||[])].join(' '));
+  if(layer(t)===2)stationByName.set(t.name,i);
+});
+links.forEach(([a,b,tested,length],i)=>{adj[a].push([b,i,length]);adj[b].push([a,i,length])});
+const totals=[links.filter(l=>!l[2]).length,links.filter(l=>l[2]).length,named.length,airports.length,yards.length,places.filter(t=>layer(t)===5).length];
+const checks=labels.map((label,i)=>{
+  const row=document.createElement('label'),input=document.createElement('input'),icon=document.createElement('i'),count=document.createElement('b');
+  input.type='checkbox';input.checked=i!==5;input.onchange=schedule;
+  icon.style.color=colors[i];if(i<2)icon.className='line';else icon.textContent=['●','◆','◎','·'][i-2];
+  count.textContent=fmt(totals[i]);row.append(input,icon,label,count);$('layers').append(row);return input;
+});
+const countries=[...new Set(places.map(t=>t.country))].sort((a,b)=>names[a].localeCompare(names[b]));
+for(const k of countries)$('country').add(new Option(names[k],k));
+const selectedCountry=()=>$('country').value;
+const accepts=t=>!selectedCountry()||selectedCountry()===t.country;
+const land=Object.entries(data.land).map(([country,rings])=>{
+  const path=new Path2D();for(const ring of rings){ring.forEach((pt,i)=>path[i?'lineTo':'moveTo'](...point(pt)));path.closePath()}
+  return [country,path];
+});
+function addPath(path,[a,b,,,trace]){
+  path.moveTo(...places[a].pos);for(const pt of trace)path.lineTo(...point(pt));path.lineTo(...places[b].pos);
+}
+let paths,active,chosen,route=[],routePath=new Path2D(),visible=[],W,H,cx,cy,scale,minimum,queued=false;
+function filter(){
+  active=places.filter(accepts);paths=[new Path2D(),new Path2D()];
+  const tally=[0,0,0,0,0,0];
+  for(const l of links)if(accepts(places[l[0]])||accepts(places[l[1]])){addPath(paths[l[2]],l);tally[l[2]]++}
+  for(const t of active){tally[layer(t)]++;if(t.depot)tally[4]++}
+  $('counts').textContent=fmt(tally[2])+' named rail sites · '+fmt(tally[3])+' airfields';
+  checks.forEach((c,i)=>c.parentNode.lastChild.textContent=fmt(tally[i]));
+  $('depots').length=1;for(const t of yards.filter(accepts).sort((a,b)=>a.name.localeCompare(b.name)))$('depots').add(new Option(t.name+' · '+t.country,t.i));
+  $('search').value='';$('matches').replaceChildren();
+}
+function bounds(list){
+  let x=Infinity,y=Infinity,X=-Infinity,Y=-Infinity;
+  for(const {pos:[a,b]} of list){x=Math.min(x,a);y=Math.min(y,b);X=Math.max(X,a);Y=Math.max(Y,b)}
+  cx=(x+X)/2;cy=(y+Y)/2;scale=Math.min(12000,(W-56)/Math.max(.02,X-x),(H-120)/Math.max(.02,Y-y));
+  scale=Math.max(.1,scale);schedule();
+}
+function resize(){
+  W=canvas.clientWidth;H=canvas.clientHeight;const ratio=Math.min(2,devicePixelRatio);
+  canvas.width=Math.round(W*ratio);canvas.height=Math.round(H*ratio);ctx.setTransform(ratio,0,0,ratio,0,0);
+  bounds(places);minimum=scale*.75;bounds(route.length?route.map(i=>places[i]):chosen?[chosen]:active);
+}
+function screen(t){return [W/2+(t.pos[0]-cx)*scale,H/2+10+(t.pos[1]-cy)*scale]}
+function schedule(){if(!queued){queued=true;requestAnimationFrame(draw)}}
+function draw(){
+  queued=false;ctx.clearRect(0,0,W,H);ctx.lineJoin='round';ctx.lineCap='round';
+  ctx.save();ctx.translate(W/2,H/2+10);ctx.scale(scale,scale);ctx.translate(-cx,-cy);
+  for(const [country,path] of land){
+    ctx.fillStyle=selectedCountry()&&selectedCountry()!==country?'#e4e9e2':'#f5f0de';
+    ctx.fill(path,'evenodd');ctx.lineWidth=1/scale;ctx.strokeStyle='#9db3ac';ctx.stroke(path);
+  }
+  function line(path,color,size){ctx.lineWidth=size/scale;ctx.strokeStyle=color;ctx.stroke(path)}
+  for(let i=0;i<2;i++)if(checks[i].checked)line(paths[i],colors[i],scale>260?2.4:1.5);
+  if(route.length){line(routePath,'#fff9db',7);line(routePath,'#ab1957',4)}
+  ctx.restore();visible=[];const text=[],dots=[new Path2D(),new Path2D(),new Path2D(),new Path2D()];
+  const endpoints=new Set([chosen?.i,route[0],route.at(-1)]);
+  for(const t of active){
+    const [x,y]=screen(t);if(x<0||y<0||x>W||y>H)continue;
+    const special=endpoints.has(t.i),k=t.depot&&checks[4].checked?4:layer(t);
+    if(!checks[k].checked&&!special)continue;
+    visible.push([x,y,t]);const p=dots[k-2],r=k===4?5:k===5?1.8:k===3?3:scale>250?3:2;
+    if(k===3){p.moveTo(x-r,y);p.lineTo(x,y-r);p.lineTo(x+r,y);p.lineTo(x,y+r);p.closePath()}
+    else if(k!==2||scale>160||t.rank>=0){p.moveTo(x+r,y);p.arc(x,y,r,0,Math.PI*2)}
+    if(special||t.rank>=0||scale>(k===5?3000:k===3?650:260))text.push([special?-1:t.rank<0?100:t.rank,x,y,t]);
+  }
+  for(const k of [5,2,3,4]){ctx.fillStyle=colors[k];ctx.strokeStyle='#fff9eb';ctx.lineWidth=1.3;ctx.stroke(dots[k-2]);ctx.fill(dots[k-2])}
+  const used=[];
+  for(const [rank,x,y,t] of text.sort((a,b)=>a[0]-b[0])){
+    if(rank===-1){ctx.beginPath();ctx.arc(x,y,6,0,7);ctx.fillStyle='#ab1957';ctx.fill();ctx.strokeStyle='white';ctx.lineWidth=2;ctx.stroke()}
+    const label=rank===-1?t.name:t.name.replace(/ (Centrālā|Centralna|Główny|Hbf|hlavní nádraží)$/,'');
+    ctx.font=(rank<100?'bold ':'')+(rank<100?13:12)+'px Segoe UI, sans-serif';
+    const w=ctx.measureText(label).width,options=[x+8,x-w-8];
+    if(t.name==='Ostrava hlavní nádraží'||t.name==='Frankfurt (Oder)')options.reverse();
+    const left=options.find(l=>l>=3&&l+w<=W-3&&!used.some(([X,Y,R])=>l<R+4&&l+w>X-4&&Math.abs(y-Y)<18));
+    if(left===undefined||y<25||y>H-32)continue;
+    used.push([left,y,left+w]);ctx.lineWidth=3;ctx.strokeStyle='#fffdf1';ctx.fillStyle='#193b40';
+    ctx.strokeText(label,left,y+4);ctx.fillText(label,left,y+4);
+  }
+}
+function zoom(factor,x=W/2,y=H/2+10){
+  const next=Math.max(minimum,Math.min(30000,scale*factor));
+  cx+=(x-W/2)*(1/scale-1/next);cy+=(y-H/2-10)*(1/scale-1/next);scale=next;schedule();
+}
+function nearest(x,y,r=13){
+  let best;for(const [a,b,t] of visible){const d=Math.hypot(a-x,b-y);if(d<r){r=d;best=t}}return best;
+}
+const fingers=new Map();let dragged=false,origin;
+function span(){const [a,b]=fingers.values();return Math.hypot(a[0]-b[0],a[1]-b[1])}
+canvas.onpointerdown=e=>{
+  canvas.setPointerCapture(e.pointerId);origin=[e.offsetX,e.offsetY];fingers.set(e.pointerId,origin);
+  dragged=fingers.size>1;$('tip').hidden=true;
+};
+canvas.onpointermove=e=>{
+  const x=e.offsetX,y=e.offsetY,old=fingers.get(e.pointerId);
+  if(!old){
+    const t=nearest(x,y);$('tip').hidden=!t;
+    if(t){$('tip').textContent=t.name;$('tip').style.left=Math.max(5,Math.min(W-$('tip').offsetWidth-5,x+12))+'px';$('tip').style.top=Math.max(0,y-36)+'px'}
+    return;
+  }
+  const prev=fingers.size===2?span():0;fingers.set(e.pointerId,[x,y]);
+  if(prev){const [a,b]=fingers.values();zoom(span()/prev,(a[0]+b[0])/2,(a[1]+b[1])/2)}
+  else if(dragged||Math.hypot(x-origin[0],y-origin[1])>4){dragged=true;cx-=(x-old[0])/scale;cy-=(y-old[1])/scale;schedule()}
+};
+canvas.onpointerup=e=>{fingers.delete(e.pointerId);if(!dragged){const t=nearest(e.offsetX,e.offsetY,20);if(t)select(t,false)}};
+canvas.onpointercancel=e=>fingers.delete(e.pointerId);
+canvas.onpointerleave=()=>$('tip').hidden=true;
+canvas.onwheel=e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.002),e.offsetX,e.offsetY)};
+$('plus').onclick=()=>zoom(1.6);$('minus').onclick=()=>zoom(1/1.6);
+$('fit').onclick=()=>bounds(active);
+function button(label,action){const b=document.createElement('button');b.textContent=label;b.onclick=action;return b}
+function select(t,focus=true){
+  chosen=t;$('card').hidden=false;$('title').textContent=t.name;
+  $('kind').textContent=names[t.country]+' · '+(t.code||t.kind);
+  $('state').textContent=t.tested?'Placed in the 0.8 lab':'Planned · untested';
+  $('info').textContent=t.build.slice().reverse().map(n=>n.toFixed(6)).join(', ')+(t.depot?'\n'+t.depot.join(' · '):'');
+  $('use').hidden=layer(t)!==2;$('depots').value=t.depot?String(t.i):'';
+  $('card').scrollIntoView({block:'nearest'});if(focus){cx=t.pos[0];cy=t.pos[1];scale=2100}schedule();
+}
+$('depots').onchange=()=>{if($('depots').value)select(places[+$('depots').value])};
+$('close').onclick=()=>{chosen=null;$('card').hidden=true;$('depots').value='';schedule()};
+function search(input,box,rail){
+  input.oninput=()=>{
+    if(rail)reset();box.replaceChildren();const query=norm(input.value);if(!query)return;
+    const pool=rail?named:active;
+    const matches=pool.filter(t=>t.key.includes(query)).sort((a,b)=>a.key.indexOf(query)-b.key.indexOf(query)||a.name.length-b.name.length);
+    for(const t of matches.slice(0,10))box.append(button(t.name+' · '+(t.code||t.country),()=>{
+      box.replaceChildren();input.value=t.name;if(!rail)select(t);
+    }));
+  };
+  input.onkeydown=e=>{if(e.key==='Enter'&&box.firstChild)box.firstChild.click();if(e.key==='Escape')box.replaceChildren()};
+}
+search($('search'),$('matches'),false);search($('from'),$('fromList'),true);search($('to'),$('toList'),true);
+function reset(){
+  route=[];routePath=new Path2D();$('trip').textContent='';$('itinerary').hidden=true;$('stops').replaceChildren();schedule();
+}
+for(const [action,field] of [['start','from'],['end','to']])$(action).onclick=()=>{
+  reset();$(field).value=chosen.name;$(field+'List').replaceChildren();$('planner').scrollIntoView({block:'nearest'});
+};
+function shortest(a,b){
+  // Positive trace lengths. A binary heap keeps searches fast on the full network.
+  const best=new Float64Array(places.length).fill(Infinity),prev=[],heap=[];
+  function push(v,d){
+    let i=heap.length;while(i>0&&heap[(i-1)>>1][1]>d){heap[i]=heap[(i-1)>>1];i=(i-1)>>1}heap[i]=[v,d];
+  }
+  function pop(){
+    const first=heap[0],last=heap.pop();let i=0;
+    if(heap.length){while(2*i+1<heap.length){let j=2*i+1;if(j+1<heap.length&&heap[j+1][1]<heap[j][1])j++;
+      if(last[1]<=heap[j][1])break;heap[i]=heap[j];i=j}heap[i]=last}
+    return first;
+  }
+  best[a]=0;push(a,0);
+  while(heap.length){
+    const [v,d]=pop();if(d!==best[v])continue;if(v===b)break;
+    for(const [u,i,w] of adj[v])if(d+w<best[u]){best[u]=d+w;prev[u]=[v,i];push(u,d+w)}
+  }
+  if(!isFinite(best[b]))return null;
+  const nodes=[b],edges=[];while(b!==a){const [v,i]=prev[b];edges.push(i);nodes.push(v);b=v}
+  return [nodes.reverse(),edges.reverse()];
+}
+function go(){
+  reset();const [a,b]=['from','to'].map(k=>stationByName.get($(k).value.trim()));
+  if(a===undefined||b===undefined){$('trip').textContent='Choose both stations from the suggestions.';return}
+  if(a===b){$('trip').textContent='Choose two different stations.';return}
+  const path=shortest(a,b);if(!path){$('trip').textContent='These stations are on separate rail networks.';return}
+  $('country').value='';filter();$('close').click();$('fromList').replaceChildren();$('toList').replaceChildren();
+  route=path[0];let tested=0,d=0;
+  for(const i of path[1]){const l=links[i];addPath(routePath,l);tested+=l[2];d+=l[3]}
+  bounds(route.map(i=>places[i]));const stops=route.map(i=>places[i]).filter(t=>layer(t)===2);
+  $('trip').textContent=fmt(Math.round(d))+' mapped blocks · '+tested+' sections tested in 0.8 · '+(path[1].length-tested)+' planned';
+  $('itinerary').hidden=false;$('summary').textContent=stops.length+' named stops along this path';
+  for(const t of stops)$('stops').append(button(t.name+' · '+t.country,()=>select(t)));
+  $('trip').scrollIntoView({block:'nearest'});
+}
+$('go').onclick=go;
+$('swap').onclick=()=>{[$('from').value,$('to').value]=[$('to').value,$('from').value];go()};
+$('clear').onclick=()=>{reset();for(const k of ['from','to']){$(k).value='';$(k+'List').replaceChildren()}bounds(active)};
+$('country').onchange=()=>{reset();$('close').click();filter();bounds(active)};
+$('from').value=stationByName.has('Rīga Centrālā')?'Rīga Centrālā':named[0].name;
+$('to').value=['Warszawa Centralna','Białystok'].find(n=>stationByName.has(n))||named.at(-1).name;
+filter();resize();new ResizeObserver(resize).observe(canvas);
+</script>
+</html>

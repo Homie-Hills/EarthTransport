@@ -1,0 +1,183 @@
+{
+  "profile": "WestTerrainAutoHighD",
+  "finalBuild": true,
+  "testedZipSHA256": "30efeb62e42b29ff8ae33de8da72ecb5950beaa2ef62923bf395dbd77ebd4525",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "Rinadeena > Hall's Creek",
+    "落馬洲 Lok Ma Chau > HK · C23",
+    "HK · C10 > HK · C9",
+    "Balana > Kadugannawa",
+    "EC · C84 > EC · C85",
+    "VHHH"
+  ],
+  "scale": 10,
+  "status": "0 pending, 16 placed, 0 unsuccessful this session.",
+  "routes": [
+    "/etroute Rinadeena > Hall's Creek | Rinadeena → Hall's Creek · direct · 234 blocks",
+    "/etroute Hall's Creek > Rinadeena | Hall's Creek → Rinadeena · direct · 234 blocks",
+    "/etroute 落馬洲 Lok Ma Chau > HK · C23 | 落馬洲 Lok Ma Chau → HK · C23 · direct · 281 blocks",
+    "/etroute HK · C23 > 落馬洲 Lok Ma Chau | HK · C23 → 落馬洲 Lok Ma Chau · direct · 281 blocks",
+    "/etroute HK · C10 > HK · C9 | HK · C10 → HK · C9 · direct · 317 blocks",
+    "/etroute HK · C9 > HK · C10 | HK · C9 → HK · C10 · direct · 317 blocks",
+    "/etroute Balana > Kadugannawa | Balana → Kadugannawa · direct · 401 blocks",
+    "/etroute Kadugannawa > Balana | Kadugannawa → Balana · direct · 401 blocks",
+    "/etroute EC · C84 > EC · C85 | EC · C84 → EC · C85 · direct · 380 blocks",
+    "/etroute EC · C85 > EC · C84 | EC · C85 → EC · C84 · direct · 380 blocks"
+  ],
+  "fields": [
+    "/etfind VHHH | Hong Kong International Airport VHHH (HK, large_airport, Placed) /earth tp 22.311814 113.910060"
+  ],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 205,
+  "sections": {
+    "n8000261_8000261_8000270": {
+      "route": "fallback mean=31.4 max=56.6 blocks",
+      "length": 138,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000235_8000235_8000252": {
+      "mappedTrials": [
+        "bridge length=207.6 matched=173 native=173 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=96.7 matched=72 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=8.6 max=16.6 blocks",
+      "length": 229,
+      "tunnel": 0,
+      "trestle": 173,
+      "hosts": 42,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000241_8000241_8000242": {
+      "mappedTrials": [
+        "bridge length=55.0 matched=5 native=5 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=28.7 matched=10 native=10 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=5.7 max=19.6 blocks",
+      "length": 229,
+      "tunnel": 0,
+      "trestle": 15,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001874_8001874_8001877": {
+      "mappedTrials": [
+        "tunnel length=30.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=20.4 max=40.0 blocks",
+      "length": 339,
+      "tunnel": 235,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 6,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001767_8001767_8001768": {
+      "mappedTrials": [
+        "tunnel length=8.3 matched=8 native=0 deep=0 peak=0.2 roof=8 rejected=False",
+        "tunnel length=84.7 matched=91 native=0 deep=0 peak=6.5 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=5.0 max=15.7 blocks",
+      "length": 333,
+      "tunnel": 0,
+      "trestle": 20,
+      "hosts": 28,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "HK · C9",
+      "to": "HK · C10",
+      "projectedGuideLength": 305.28,
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        5.52,
+        9.62,
+        12.71
+      ]
+    },
+    {
+      "from": "落馬洲 Lok Ma Chau",
+      "to": "HK · C23",
+      "projectedGuideLength": 328.26,
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        10.27,
+        16.39,
+        16.69
+      ]
+    },
+    {
+      "from": "Hall's Creek",
+      "to": "Rinadeena",
+      "projectedGuideLength": 278.07,
+      "nodes": 10,
+      "median_p95_max_blocks": [
+        34.29,
+        52.17,
+        55.97
+      ]
+    },
+    {
+      "from": "EC · C84",
+      "to": "EC · C85",
+      "projectedGuideLength": 393.23,
+      "nodes": 27,
+      "median_p95_max_blocks": [
+        4.37,
+        12.47,
+        16.08
+      ]
+    },
+    {
+      "from": "Balana",
+      "to": "Kadugannawa",
+      "projectedGuideLength": 446.0,
+      "nodes": 27,
+      "median_p95_max_blocks": [
+        16.45,
+        35.28,
+        38.04
+      ]
+    }
+  ],
+  "VHHH": {
+    "Key": "1237,294",
+    "State": 3,
+    "Reason": "Höhe 118, Bahn 126 m, abtragen ≤ 11, aufschütten ≤ 9 (Höhen 109…129, 10–90 %: 112…125)",
+    "X": 3168849,
+    "Z": 753595,
+    "Length": 126
+  },
+  "controlLines": {},
+  "seed": 825293,
+  "decisions": [
+    "Mountain s8000270_8000270 surveyed 136, grading at 131, floor 110",
+    "Mountain s8000261_8000261 surveyed 121, grading at 129, floor 110",
+    "Mountain s8000235_8000235 surveyed 111, grading at 114, floor 111",
+    "Viaduct support plan: 622 fitted samples promoted to native trestle",
+    "Mountain s8000241_8000241 surveyed 111, grading at 114, floor 110",
+    "Viaduct support plan: 0 fitted samples promoted to native trestle",
+    "Mountain s8001874_8001874 surveyed 158, grading at 150, floor 110",
+    "Mountain s8001877_8001877 surveyed 165, grading at 157, floor 110",
+    "Mountain s8001767_8001767 surveyed 271, grading at 270, floor 111",
+    "VHHH coastal survey: native approval for 126 blocks [-116, 10) at Y=118."
+  ]
+}

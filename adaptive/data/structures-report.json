@@ -1,0 +1,661 @@
+{
+  "networkRevision": "dc94f09afa1994137eeb13909130b0a8e0677cd7a717d68fb718a815f39f369f",
+  "source": "© OpenStreetMap contributors, https://www.openstreetmap.org/copyright",
+  "scope": "Plan traces at 1:10, before station offsets or terrain fitting. Multiple spans may share a link.",
+  "matching": {
+    "policy": "Require a cited active rail or narrow gauge way, tunnel=yes or an explicit bridge type.",
+    "maxLateralBlocks": 2.5,
+    "minimumAbsoluteCosine": 0.9,
+    "maxJoinGapBlocks": 0.15
+  },
+  "sourceSHA256": {
+    "west-cache/DE.json": "62df5759aac56cd4dada896d51e42b90c45a4e07fb616a02392b0cde24ab8a3d",
+    "west-cache/PL.json": "f6d937d16221ce09b88deba96f53cf6683da30bfb1a286390a37e5577be054f1",
+    "west-cache/CZ.json": "105a210b85eab12257d06260c9bae1602dafc9e3148614c2e2a1d657ae007114",
+    "west-cache/SK.json": "2eaf93723e0f07cd99b6c5c54a574892359d1192aa8b26941262bf7490341bea",
+    "baltic/EE.json": "e0185f9e74b6927fc371ba1e4a91cc32ffcf49d30ca36453c36378fadb60b0b6",
+    "baltic/LT.json": "7ea39723e52fa6e1a6201b3231f463a99fbd329204d55376029d323f293b7974",
+    "osm.json": "212c57f82bc504c2d4998ed7cc37a521c974233ceacaefbc2d057030776d3ee5"
+  },
+  "networkLinks": 24194,
+  "allCitedWaysPresent": 114096,
+  "linksWithStructures": 14339,
+  "citedStructureWays": {
+    "bridge": 30669,
+    "tunnel": 1390
+  },
+  "matchedStructureWays": {
+    "bridge": 30662,
+    "tunnel": 1389
+  },
+  "unmatched": [
+    "w1107239590",
+    "w163421891",
+    "w373590010",
+    "w373824710",
+    "w5210638",
+    "w836512846",
+    "w895721455",
+    "w90436502"
+  ],
+  "spans": {
+    "bridge": 30380,
+    "tunnel": 1338
+  },
+  "byLinkCountry": {
+    "LV": {
+      "bridge": 308,
+      "bridgeBlocks": 1403.81
+    },
+    "EE": {
+      "bridge": 100,
+      "bridgeBlocks": 432.66
+    },
+    "LT": {
+      "bridge": 183,
+      "bridgeBlocks": 1237.08,
+      "tunnel": 1,
+      "tunnelBlocks": 218.26
+    },
+    "LT-PL": {
+      "bridge": 1,
+      "bridgeBlocks": 1.12
+    },
+    "LT-LV": {
+      "bridge": 1,
+      "bridgeBlocks": 1.41
+    },
+    "PL": {
+      "bridge": 3858,
+      "bridgeBlocks": 16120.05,
+      "tunnel": 78,
+      "tunnelBlocks": 2352.67
+    },
+    "CZ-PL": {
+      "bridge": 14,
+      "bridgeBlocks": 56.46
+    },
+    "DE-PL": {
+      "bridge": 18,
+      "bridgeBlocks": 244.27
+    },
+    "DE": {
+      "tunnel": 995,
+      "tunnelBlocks": 62893.64,
+      "bridge": 16063,
+      "bridgeBlocks": 74849.39
+    },
+    "CZ": {
+      "bridge": 7854,
+      "bridgeBlocks": 20388.28,
+      "tunnel": 179,
+      "tunnelBlocks": 5932.11
+    },
+    "SK": {
+      "bridge": 1932,
+      "bridgeBlocks": 6354.46,
+      "tunnel": 83,
+      "tunnelBlocks": 6041.37
+    },
+    "CZ-DE": {
+      "bridge": 28,
+      "bridgeBlocks": 92.71
+    },
+    "CZ-SK": {
+      "bridge": 20,
+      "bridgeBlocks": 74.09,
+      "tunnel": 1,
+      "tunnelBlocks": 12.58
+    },
+    "PL-SK": {
+      "tunnel": 1,
+      "tunnelBlocks": 34.88
+    }
+  },
+  "validation": {
+    "samplesAtMostOneBlockApart": 247238,
+    "maxDistanceToTraceBlocks": 7.8e-05,
+    "maxDistanceToCitedStructureBlocks": 2.4179,
+    "p95DistanceToCitedStructureBlocks": 0.8586
+  },
+  "testSites": {
+    "bridge": [
+      {
+        "index": 16620,
+        "country": "DE",
+        "stations": [
+          "Hämerten",
+          "Schönhausen (Elbe)"
+        ],
+        "names": [
+          "Elbebrücke Hämerten"
+        ],
+        "refs": [
+          "w24239197"
+        ],
+        "blocks": 134.62,
+        "ends": [
+          [
+            11.99526099,
+            52.59848409
+          ],
+          [
+            12.00713116,
+            52.59617956
+          ]
+        ],
+        "clearances": [
+          265.23,
+          379.0
+        ],
+        "straight": 1.0,
+        "axis": 0.98167
+      },
+      {
+        "index": 15855,
+        "country": "DE",
+        "stations": [
+          "Neuss Rheinparkcenter",
+          "Düsseldorf-Hamm"
+        ],
+        "names": [
+          "Hammer Eisenbahnbrücke"
+        ],
+        "refs": [
+          "w52505308"
+        ],
+        "blocks": 128.15,
+        "ends": [
+          [
+            6.72166332,
+            51.20675633
+          ],
+          [
+            6.73293682,
+            51.20908176
+          ]
+        ],
+        "clearances": [
+          51.24,
+          85.38
+        ],
+        "straight": 1.0,
+        "axis": 0.97938
+      },
+      {
+        "index": 2007,
+        "country": "PL",
+        "stations": [
+          "Warszawa Gdańska",
+          "Warszawa ZOO"
+        ],
+        "names": [
+          "Linia obwodowa"
+        ],
+        "refs": [
+          "w5080391"
+        ],
+        "blocks": 77.18,
+        "ends": [
+          [
+            21.00658318,
+            52.26030574
+          ],
+          [
+            21.01323888,
+            52.26224603
+          ]
+        ],
+        "clearances": [
+          159.92,
+          52.52
+        ],
+        "straight": 1.0,
+        "axis": 0.96004
+      },
+      {
+        "index": 171,
+        "country": "LV",
+        "stations": [
+          "Torņakalns",
+          "Rīga Centrālā"
+        ],
+        "names": [
+          "Torņakalns - Tukums II"
+        ],
+        "refs": [
+          "w39089016"
+        ],
+        "blocks": 134.65,
+        "ends": [
+          [
+            24.09946839,
+            56.93920755
+          ],
+          [
+            24.110612,
+            56.94390756
+          ]
+        ],
+        "clearances": [
+          138.62,
+          136.81
+        ],
+        "straight": 1.0,
+        "axis": 0.92141
+      },
+      {
+        "index": 17422,
+        "country": "DE",
+        "stations": [
+          "Magdeburg-Eichenweiler",
+          "Magdeburg Herrenkrug"
+        ],
+        "names": [
+          "Herrenkrugbrücke"
+        ],
+        "refs": [
+          "w22679011"
+        ],
+        "blocks": 100.58,
+        "ends": [
+          [
+            11.66394851,
+            52.15060445
+          ],
+          [
+            11.67225364,
+            52.1470478
+          ]
+        ],
+        "clearances": [
+          205.3,
+          53.06
+        ],
+        "straight": 1.0,
+        "axis": 0.91926
+      },
+      {
+        "index": 4141,
+        "country": "PL",
+        "stations": [
+          "Warszawa Powiśle",
+          "Warszawa Stadion"
+        ],
+        "names": [
+          "Linia średnicowa"
+        ],
+        "refs": [
+          "w134471833"
+        ],
+        "blocks": 77.39,
+        "ends": [
+          [
+            21.0349552,
+            52.23751715
+          ],
+          [
+            21.0411363,
+            52.24069723
+          ]
+        ],
+        "clearances": [
+          87.35,
+          60.47
+        ],
+        "straight": 1.0,
+        "axis": 0.88922
+      }
+    ],
+    "tunnel": [
+      {
+        "index": 14001,
+        "country": "DE",
+        "stations": [
+          "Mettlach",
+          "Besseringen (Saar)"
+        ],
+        "names": [
+          "Mettlacher Tunnel"
+        ],
+        "refs": [
+          "w117176617"
+        ],
+        "blocks": 119.81,
+        "ends": [
+          [
+            6.59881091,
+            49.4900063
+          ],
+          [
+            6.59974439,
+            49.47928498
+          ]
+        ],
+        "clearances": [
+          60.23,
+          47.43
+        ],
+        "straight": 1.0,
+        "axis": 0.99623
+      },
+      {
+        "index": 17697,
+        "country": "DE",
+        "stations": [
+          "Trier-Quint",
+          "Schweich DB"
+        ],
+        "names": [
+          "Meulenwald-Tunnel"
+        ],
+        "refs": [
+          "w22824244"
+        ],
+        "blocks": 121.34,
+        "ends": [
+          [
+            6.70996999,
+            49.82721369
+          ],
+          [
+            6.7208152,
+            49.8261338
+          ]
+        ],
+        "clearances": [
+          63.29,
+          227.1
+        ],
+        "straight": 1.0,
+        "axis": 0.99508
+      },
+      {
+        "index": 8642,
+        "country": "CZ",
+        "stations": [
+          "Hojsova Stráž-Brčálník",
+          "Špičák"
+        ],
+        "names": [
+          "Špičácký tunel"
+        ],
+        "refs": [
+          "w263084954"
+        ],
+        "blocks": 175.58,
+        "ends": [
+          [
+            13.21967536,
+            49.18005682
+          ],
+          [
+            13.22106379,
+            49.16442219
+          ]
+        ],
+        "clearances": [
+          216.4,
+          36.52
+        ],
+        "straight": 0.9952,
+        "axis": 0.9913
+      },
+      {
+        "index": 14745,
+        "country": "DE",
+        "stations": [
+          "Althengstett",
+          "Ostelsheim"
+        ],
+        "names": [
+          "Forsttunnel",
+          "Hermann-Hesse-Bahn"
+        ],
+        "refs": [
+          "w1568367808",
+          "w1568367812",
+          "w27815121"
+        ],
+        "blocks": 127.59,
+        "ends": [
+          [
+            8.80719165,
+            48.72627187
+          ],
+          [
+            8.81848598,
+            48.72819387
+          ]
+        ],
+        "clearances": [
+          109.68,
+          410.69
+        ],
+        "straight": 0.9997,
+        "axis": 0.98553
+      },
+      {
+        "index": 10073,
+        "country": "SK",
+        "stations": [
+          "Banská Štiavnica",
+          "Banský Studenec"
+        ],
+        "names": [
+          "Kolpašský tunel"
+        ],
+        "refs": [
+          "w44208458"
+        ],
+        "blocks": 171.53,
+        "ends": [
+          [
+            18.91704437,
+            48.4483774
+          ],
+          [
+            18.93185429,
+            48.4526025
+          ]
+        ],
+        "clearances": [
+          55.78,
+          60.73
+        ],
+        "straight": 0.99961,
+        "axis": 0.96126
+      },
+      {
+        "index": 9642,
+        "country": "CZ",
+        "stations": [
+          "Střezimíř",
+          "Mezno"
+        ],
+        "names": [
+          "tunel Mezno"
+        ],
+        "refs": [
+          "w682239655"
+        ],
+        "blocks": 120.08,
+        "ends": [
+          [
+            14.62396587,
+            49.54180599
+          ],
+          [
+            14.6341924,
+            49.5386553
+          ]
+        ],
+        "clearances": [
+          35.48,
+          226.62
+        ],
+        "straight": 0.99213,
+        "axis": 0.94816
+      },
+      {
+        "index": 3103,
+        "country": "PL",
+        "stations": [
+          "Bartnica",
+          "Świerki Dolne"
+        ],
+        "names": [
+          "Tunel Świerczański"
+        ],
+        "refs": [
+          "w34720029"
+        ],
+        "blocks": 173.56,
+        "ends": [
+          [
+            16.41409144,
+            50.63872354
+          ],
+          [
+            16.42883144,
+            50.63364828
+          ]
+        ],
+        "clearances": [
+          77.3,
+          43.19
+        ],
+        "straight": 1.0,
+        "axis": 0.94553
+      },
+      {
+        "index": 2283,
+        "country": "PL",
+        "stations": [
+          "Wałbrzych Główny",
+          "Jedlina-Zdrój Borowa"
+        ],
+        "names": [
+          "Tunel kolejowy pod Małym Wołowcem"
+        ],
+        "refs": [
+          "w56719124"
+        ],
+        "blocks": 226.46,
+        "ends": [
+          [
+            16.30053186,
+            50.74065644
+          ],
+          [
+            16.319149,
+            50.7324613
+          ]
+        ],
+        "clearances": [
+          226.41,
+          44.68
+        ],
+        "straight": 1.0,
+        "axis": 0.91526
+      },
+      {
+        "index": 7477,
+        "country": "CZ",
+        "stations": [
+          "Praha hlavní nádraží",
+          "Praha-Vršovice"
+        ],
+        "names": [
+          "Tunel II",
+          "Tunel II (102)"
+        ],
+        "refs": [
+          "w1563854884",
+          "w8102900",
+          "w907325902"
+        ],
+        "blocks": 118.87,
+        "ends": [
+          [
+            14.43337928,
+            50.07919099
+          ],
+          [
+            14.4367077,
+            50.06945962
+          ]
+        ],
+        "clearances": [
+          52.82,
+          130.66
+        ],
+        "straight": 0.96322,
+        "axis": 0.91138
+      },
+      {
+        "index": 10061,
+        "country": "SK",
+        "stations": [
+          "Trenčianske Bohuslavice",
+          "Nové Mesto nad Váhom"
+        ],
+        "names": [
+          "Turecký vrch"
+        ],
+        "refs": [
+          "w171437653"
+        ],
+        "blocks": 191.45,
+        "ends": [
+          [
+            17.86421552,
+            48.79293385
+          ],
+          [
+            17.85564746,
+            48.77815239
+          ]
+        ],
+        "clearances": [
+          146.3,
+          387.16
+        ],
+        "straight": 0.99351,
+        "axis": 0.85953
+      },
+      {
+        "index": 10510,
+        "country": "SK",
+        "stations": [
+          "Harmanec",
+          "Uľanka"
+        ],
+        "names": [
+          "Polkanovský I"
+        ],
+        "refs": [
+          "w38488791"
+        ],
+        "blocks": 108.38,
+        "ends": [
+          [
+            19.09129657,
+            48.80596769
+          ],
+          [
+            19.0956293,
+            48.8104572
+          ]
+        ],
+        "clearances": [
+          455.39,
+          114.43
+        ],
+        "straight": 0.64088,
+        "axis": 0.46114
+      }
+    ]
+  },
+  "structuresSHA256": "28e69cea324f4539d82b875947857da75ce04dea62dd178305038c6741e4e5d1"
+}

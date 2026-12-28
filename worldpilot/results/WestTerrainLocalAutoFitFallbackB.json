@@ -1,0 +1,506 @@
+{
+  "profile": "WestTerrainLocalAutoFitFallbackB",
+  "finalBuild": true,
+  "testedZipSHA256": "ed0aea35f572d311ffd2829534171600d6e0bd286beb5fc6f1876bad31126ef1",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "EC · C8 > EC · C7",
+    "EC · C69 > Olimpo",
+    "EC · C72 > EC · C71",
+    "EC · C111 > EC · C112",
+    "LK · C193 > Ohiya",
+    "Demodera > LK · C203",
+    "Ella Railway Station > LK · C203",
+    "Bandarawela > LK · C408",
+    "AM · C53 > Սպիտակ",
+    "Mettlach > Besseringen (Saar)",
+    "Hojsova Stráž-Brčálník > Špičák",
+    "Hämerten > Schönhausen (Elbe)",
+    "Bartnica > Świerki Dolne",
+    "Balana > Kadugannawa",
+    "Claymont > Marcus Hook",
+    "BW · C31 > Pilane",
+    "Progreso > 18 de Mayo"
+  ],
+  "scale": 10,
+  "status": "0 pending, 50 placed, 0 unsuccessful this session.",
+  "routes": [
+    "/etroute EC · C8 > EC · C7 | EC · C8 → EC · C7 · direct · 281 blocks",
+    "/etroute EC · C7 > EC · C8 | EC · C7 → EC · C8 · direct · 281 blocks",
+    "/etroute EC · C69 > Olimpo | EC · C69 → Olimpo · direct · 286 blocks",
+    "/etroute Olimpo > EC · C69 | Olimpo → EC · C69 · direct · 286 blocks",
+    "/etroute EC · C72 > EC · C71 | EC · C72 → EC · C71 · direct · 328 blocks",
+    "/etroute EC · C71 > EC · C72 | EC · C71 → EC · C72 · direct · 328 blocks",
+    "/etroute EC · C111 > EC · C112 | EC · C111 → EC · C112 · direct · 182 blocks",
+    "/etroute EC · C112 > EC · C111 | EC · C112 → EC · C111 · direct · 182 blocks",
+    "/etroute LK · C193 > Ohiya | LK · C193 → Ohiya · direct · 215 blocks",
+    "/etroute Ohiya > LK · C193 | Ohiya → LK · C193 · direct · 215 blocks",
+    "/etroute Demodera > LK · C203 | Demodera → LK · C203 · direct · 305 blocks",
+    "/etroute LK · C203 > Demodera | LK · C203 → Demodera · direct · 305 blocks",
+    "/etroute Ella Railway Station > LK · C203 | Ella Railway Station → LK · C203 · direct · 147 blocks",
+    "/etroute LK · C203 > Ella Railway Station | LK · C203 → Ella Railway Station · direct · 147 blocks",
+    "/etroute Bandarawela > LK · C408 | Bandarawela → LK · C408 · direct · 268 blocks",
+    "/etroute LK · C408 > Bandarawela | LK · C408 → Bandarawela · direct · 268 blocks",
+    "/etroute AM · C53 > Սպիտակ | AM · C53 → Սպիտակ · direct · 647 blocks",
+    "/etroute Սպիտակ > AM · C53 | Սպիտակ → AM · C53 · direct · 647 blocks",
+    "/etroute Mettlach > Besseringen (Saar) | Mettlach → Besseringen (Saar) · direct · 241 blocks",
+    "/etroute Besseringen (Saar) > Mettlach | Besseringen (Saar) → Mettlach · direct · 241 blocks",
+    "/etroute Hojsova Stráž-Brčálník > Špičák | Hojsova Stráž-Brčálník → Špičák · direct · 381 blocks",
+    "/etroute Špičák > Hojsova Stráž-Brčálník | Špičák → Hojsova Stráž-Brčálník · direct · 381 blocks",
+    "/etroute Hämerten > Schönhausen (Elbe) | Hämerten → Schönhausen (Elbe) · direct · 768 blocks",
+    "/etroute Schönhausen (Elbe) > Hämerten | Schönhausen (Elbe) → Hämerten · direct · 768 blocks",
+    "/etroute Bartnica > Świerki Dolne | Bartnica → Świerki Dolne · direct · 292 blocks",
+    "/etroute Świerki Dolne > Bartnica | Świerki Dolne → Bartnica · direct · 292 blocks",
+    "/etroute Balana > Kadugannawa | Balana → Kadugannawa · direct · 401 blocks",
+    "/etroute Kadugannawa > Balana | Kadugannawa → Balana · direct · 401 blocks",
+    "/etroute Claymont > Marcus Hook | Claymont → Marcus Hook · direct · 377 blocks",
+    "/etroute Marcus Hook > Claymont | Marcus Hook → Claymont · direct · 377 blocks",
+    "/etroute BW · C31 > Pilane | BW · C31 → Pilane · direct · 266 blocks",
+    "/etroute Pilane > BW · C31 | Pilane → BW · C31 · direct · 266 blocks",
+    "/etroute Progreso > 18 de Mayo | Progreso → 18 de Mayo · direct · 338 blocks",
+    "/etroute 18 de Mayo > Progreso | 18 de Mayo → Progreso · direct · 338 blocks"
+  ],
+  "fields": [],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 745,
+  "sections": {
+    "n8001708_8001708_8001707": {
+      "route": "corridor 20 mean=23.8 max=64.4 blocks",
+      "length": 152,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 3,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001756_8001756_8001682": {
+      "route": "corridor 10 mean=14.3 max=29.4 blocks",
+      "length": 233,
+      "tunnel": 23,
+      "trestle": 48,
+      "hosts": 22,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001759_8001759_8001758": {
+      "route": "corridor 10 mean=11.9 max=32.3 blocks",
+      "length": 198,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 15,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001788_8001788_8001789": {
+      "route": "corridor 36 mean=19.5 max=35.0 blocks",
+      "length": 136,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002218_8002218_8001885": {
+      "mappedTrials": [
+        "bridge length=8.2 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=16.9 max=40.8 blocks",
+      "length": 126,
+      "tunnel": 0,
+      "trestle": 16,
+      "hosts": 3,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001888_8001888_8002222": {
+      "mappedTrials": [
+        "tunnel length=9.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=43.8 max=79.5 blocks",
+      "length": 209,
+      "tunnel": 40,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 1,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8002048_8002048_8002222": {
+      "mappedTrials": [
+        "tunnel length=8.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=12.0 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "fine grid lead=16 mean=41.9 max=67.0 blocks",
+      "length": 93,
+      "tunnel": 0,
+      "trestle": 38,
+      "hosts": 10,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002067_8002067_8002268": {
+      "route": "corridor 36 mean=18.5 max=43.6 blocks",
+      "length": 139,
+      "tunnel": 0,
+      "trestle": 78,
+      "hosts": 18,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000953_8000953_8000888": {
+      "mappedTrials": [
+        "bridge length=6.2 matched=6 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=14.8 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.2 matched=6 native=6 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=14.8 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=18.9 max=33.0 blocks",
+      "length": 591,
+      "tunnel": 0,
+      "trestle": 17,
+      "hosts": 31,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n4012695_4012695_4013999": {
+      "mappedTrials": [
+        "tunnel length=119.8 matched=121 native=72 deep=50 peak=9.2 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=3.5 max=8.9 blocks",
+      "length": 145,
+      "tunnel": 72,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 6,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n4007494_4007494_4006319": {
+      "mappedTrials": [
+        "tunnel length=175.6 matched=188 native=150 deep=150 peak=19.6 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=19.0 max=34.5 blocks",
+      "length": 285,
+      "tunnel": 150,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l4015301_4015301_4010606": {
+      "mappedTrials": [
+        "bridge length=134.6 matched=135 native=45 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=3.5 max=10.3 blocks",
+      "length": 705,
+      "tunnel": 0,
+      "trestle": 45,
+      "hosts": 7,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l4001772_4001772_4001771": {
+      "mappedTrials": [
+        "tunnel length=173.6 matched=176 native=0 deep=0 peak=7.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=8.3 max=15.9 blocks",
+      "length": 237,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001874_8001874_8001877": {
+      "mappedTrials": [
+        "tunnel length=30.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=20.4 max=40.0 blocks",
+      "length": 339,
+      "tunnel": 235,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 6,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000001_8000001_8000013": {
+      "mappedTrials": [
+        "bridge length=6.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=26.6 max=45.3 blocks",
+      "length": 315,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000103_8000103_8000059": {
+      "route": "corridor 10 mean=15.8 max=49.3 blocks",
+      "length": 170,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000442_8000442_8000469": {
+      "route": "corridor 10 mean=6.8 max=22.8 blocks",
+      "length": 276,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "Bartnica",
+      "to": "Świerki Dolne",
+      "projectedGuideLength": 294.05,
+      "nodes": 19,
+      "median_p95_max_blocks": [
+        7.85,
+        15.64,
+        16.09
+      ]
+    },
+    {
+      "from": "Hojsova Stráž-Brčálník",
+      "to": "Špičák",
+      "projectedGuideLength": 428.5,
+      "nodes": 23,
+      "median_p95_max_blocks": [
+        20.09,
+        29.59,
+        32.7
+      ]
+    },
+    {
+      "from": "Mettlach",
+      "to": "Besseringen (Saar)",
+      "projectedGuideLength": 227.47,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        2.56,
+        7.98,
+        8.41
+      ]
+    },
+    {
+      "from": "Hämerten",
+      "to": "Schönhausen (Elbe)",
+      "projectedGuideLength": 778.84,
+      "nodes": 58,
+      "median_p95_max_blocks": [
+        2.94,
+        9.71,
+        9.84
+      ]
+    },
+    {
+      "from": "Claymont",
+      "to": "Marcus Hook",
+      "projectedGuideLength": 351.82,
+      "nodes": 25,
+      "median_p95_max_blocks": [
+        25.99,
+        43.98,
+        44.51
+      ]
+    },
+    {
+      "from": "BW · C31",
+      "to": "Pilane",
+      "projectedGuideLength": 230.53,
+      "nodes": 13,
+      "median_p95_max_blocks": [
+        8.81,
+        47.14,
+        49.79
+      ]
+    },
+    {
+      "from": "Progreso",
+      "to": "18 de Mayo",
+      "projectedGuideLength": 341.21,
+      "nodes": 22,
+      "median_p95_max_blocks": [
+        5.3,
+        22.01,
+        23.3
+      ]
+    },
+    {
+      "from": "AM · C53",
+      "to": "Սպիտակ",
+      "projectedGuideLength": 639.35,
+      "nodes": 48,
+      "median_p95_max_blocks": [
+        20.68,
+        32.05,
+        32.79
+      ]
+    },
+    {
+      "from": "EC · C8",
+      "to": "EC · C7",
+      "projectedGuideLength": 252.73,
+      "nodes": 12,
+      "median_p95_max_blocks": [
+        16.19,
+        55.0,
+        57.89
+      ]
+    },
+    {
+      "from": "EC · C69",
+      "to": "Olimpo",
+      "projectedGuideLength": 253.62,
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        15.6,
+        26.18,
+        28.7
+      ]
+    },
+    {
+      "from": "EC · C72",
+      "to": "EC · C71",
+      "projectedGuideLength": 253.62,
+      "nodes": 15,
+      "median_p95_max_blocks": [
+        7.51,
+        22.41,
+        24.81
+      ]
+    },
+    {
+      "from": "EC · C111",
+      "to": "EC · C112",
+      "projectedGuideLength": 259.49,
+      "nodes": 10,
+      "median_p95_max_blocks": [
+        23.16,
+        30.87,
+        33.61
+      ]
+    },
+    {
+      "from": "Balana",
+      "to": "Kadugannawa",
+      "projectedGuideLength": 446.0,
+      "nodes": 27,
+      "median_p95_max_blocks": [
+        16.45,
+        35.28,
+        38.04
+      ]
+    },
+    {
+      "from": "LK · C193",
+      "to": "Ohiya",
+      "projectedGuideLength": 335.62,
+      "nodes": 9,
+      "median_p95_max_blocks": [
+        13.55,
+        35.69,
+        36.29
+      ]
+    },
+    {
+      "from": "Demodera",
+      "to": "LK · C203",
+      "projectedGuideLength": 307.08,
+      "nodes": 16,
+      "median_p95_max_blocks": [
+        44.22,
+        77.43,
+        78.16
+      ]
+    },
+    {
+      "from": "Ella Railway Station",
+      "to": "LK · C203",
+      "projectedGuideLength": 307.08,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        38.05,
+        66.61,
+        67.49
+      ]
+    },
+    {
+      "from": "Bandarawela",
+      "to": "LK · C408",
+      "projectedGuideLength": 300.91,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        17.49,
+        37.16,
+        39.4
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {
+    "Bartnica": {
+      "sameNodes": true,
+      "sameTrace": true
+    },
+    "Hojsova Stráž-Brčálník": {
+      "sameNodes": true,
+      "sameTrace": true
+    },
+    "Mettlach": {
+      "sameNodes": true,
+      "sameTrace": true
+    },
+    "Hämerten": {
+      "sameNodes": true,
+      "sameTrace": true
+    }
+  },
+  "seed": 715191,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1",
+    "Mountain s8001708_8001708 surveyed 320, grading at 324, floor 111",
+    "Mountain s8001707_8001707 surveyed 331, grading at 326, floor 111",
+    "Mountain s8001682_8001682 surveyed 212, grading at 208, floor 111",
+    "Mountain s8001759_8001759 surveyed 164, grading at 167, floor 111",
+    "Mountain s8001788_8001788 surveyed 455, grading at 459, floor 110",
+    "Mountain s8001789_8001789 surveyed 464, grading at 463, floor 110",
+    "Mountain s8002218_8002218 surveyed 303, grading at 300, floor 110",
+    "Mountain s8001885_8001885 surveyed 295, grading at 298, floor 111",
+    "Mountain s8001888_8001888 surveyed 201, grading at 206, floor 110",
+    "Mountain s8002222_8002222 surveyed 216, grading at 209, floor 110",
+    "Mountain s8002048_8002048 surveyed 207, grading at 209, floor 110",
+    "Mountain s8002067_8002067 surveyed 236, grading at 238, floor 110",
+    "Mountain s8002268_8002268 surveyed 233, grading at 240, floor 110",
+    "Mountain s8001874_8001874 surveyed 158, grading at 150, floor 110",
+    "Mountain s8001877_8001877 surveyed 165, grading at 157, floor 110",
+    "Mountain s8000103_8000103 surveyed 210, grading at 211, floor 110"
+  ]
+}

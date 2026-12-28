@@ -1,0 +1,1533 @@
+﻿kind,a,b,ok,error,length,nodes
+section,Pludmale,Muzejs,True,,289.99806356430054,25
+section,Muzejs,Pludmale,True,,289.99806356430054,25
+section,Muzejs,Priedes,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Priedes,Muzejs,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Priedes,Kalns,True,,322.60841369628906,28
+section,Kalns,Priedes,True,,322.608416557312,28
+section,Ventspils-1,Ventspils II,True,,789.2589635848999,68
+section,Ventspils II,Ventspils-1,True,,789.2589616775513,68
+section,Ventspils II,LV · 215,True,,670.5215578079224,59
+section,LV · 215,Ventspils II,True,,670.521556854248,59
+section,LV · 215,Elkšķene,True,,681.1103916168213,59
+section,Elkšķene,LV · 215,True,,681.1103925704956,59
+section,Elkšķene,LV · 216,True,,676.0888757705688,60
+section,LV · 216,Elkšķene,True,,676.0888757705688,60
+section,LV · 216,LV · 217,True,,672.0038690567017,59
+section,LV · 217,LV · 216,True,,672.0038690567017,59
+section,LV · 217,LV · 218,True,,682.190770149231,60
+section,LV · 218,LV · 217,True,,682.1907711029053,60
+section,LV · 218,Ugāle,True,,683.9195518493652,59
+section,Ugāle,LV · 218,True,,683.9195508956909,59
+section,Ugāle,LV · 219,True,,902.7597770690918,79
+section,LV · 219,Ugāle,True,,902.7597751617432,79
+section,LV · 219,Usma,True,,900.6169452667236,77
+section,Usma,LV · 219,True,,900.616946220398,77
+section,LV · 220,Skrunda,True,,644.3902387619019,56
+section,Skrunda,LV · 220,True,,644.3902397155762,56
+section,LV · 221,LV · 220,True,,325.43077659606934,30
+section,LV · 220,LV · 221,True,,325.43077659606934,30
+section,LV · 222,LV · 221,True,,324.1035385131836,30
+section,LV · 221,LV · 222,True,,324.1035404205322,30
+section,LV · 223,LV · 222,True,,761.0207767486572,66
+section,LV · 222,LV · 223,True,,761.0207786560059,66
+section,LV · 224,LV · 223,True,,801.7683353424072,70
+section,LV · 223,LV · 224,True,,801.7683362960815,70
+section,LV · 225,LV · 224,True,,715.8115243911743,63
+section,LV · 224,LV · 225,True,,715.8115243911743,63
+section,LV · 226,LV · 225,True,,723.5379962921143,63
+section,LV · 225,LV · 226,True,,723.5379962921143,63
+section,LV · 227,LV · 226,True,,722.9311923980713,63
+section,LV · 226,LV · 227,True,,722.9311904907227,63
+section,LV · 228,LV · 227,True,,720.0482797622681,63
+section,LV · 227,LV · 228,True,,720.0482788085938,63
+section,LV · 229,LV · 228,True,,843.6544380187988,73
+section,LV · 228,LV · 229,True,,843.6544389724731,73
+section,LV · 230,LV · 229,True,,450.0163383483887,41
+section,LV · 229,LV · 230,True,,450.016339302063,41
+section,LV · 231,LV · 230,True,,792.6714897155762,69
+section,LV · 230,LV · 231,True,,792.6714906692505,69
+section,LV · 232,LV · 231,True,,792.4623823165894,69
+section,LV · 231,LV · 232,True,,792.4623823165894,69
+section,LV · 233,LV · 232,True,,863.0718383789062,75
+section,LV · 232,LV · 233,True,,863.0718383789062,75
+section,LV · 234,LV · 233,True,,579.2015981674194,51
+section,LV · 233,LV · 234,True,,579.2015981674194,51
+section,LV · 235,LV · 234,True,,718.8385429382324,63
+section,LV · 234,LV · 235,True,,718.8385438919067,63
+section,Liepāja,LV · 235,True,,716.9597005844116,63
+section,LV · 235,Liepāja,True,,716.9597005844116,63
+section,Usma,LV · 236,True,,579.6552352905273,52
+section,LV · 236,Usma,True,,579.655234336853,52
+section,LV · 236,Spāre,True,,575.3690948486328,50
+section,Spāre,LV · 236,True,,575.3690958023071,50
+section,Spāre,LV · 237,True,,489.1025848388672,44
+section,LV · 237,Spāre,True,,489.1025857925415,44
+section,LV · 237,LV · 238,True,,435.57447624206543,39
+section,LV · 238,LV · 237,True,,435.57447624206543,39
+section,LV · 238,Līči,True,,904.3028612136841,78
+section,Līči,LV · 238,True,,904.3028602600098,78
+section,Līči,LV · 239,True,,774.0037832260132,68
+section,LV · 239,Līči,True,,774.0037851333618,68
+section,LV · 239,Stende,True,,626.4928979873657,55
+section,Stende,LV · 239,True,,626.4928951263428,55
+section,LV · 240,Saldus,True,,648.2976055145264,56
+section,Saldus,LV · 240,True,,648.2976064682007,56
+section,LV · 241,LV · 240,True,,639.6003770828247,56
+section,LV · 240,LV · 241,True,,639.600378036499,56
+section,LV · 242,LV · 241,True,,577.1592216491699,51
+section,LV · 241,LV · 242,True,,577.1592216491699,51
+section,LV · 243,LV · 242,True,,708.2804737091064,62
+section,LV · 242,LV · 243,True,,708.2804746627808,62
+section,LV · 244,LV · 243,True,,642.5857467651367,57
+section,LV · 243,LV · 244,True,,642.5857467651367,57
+section,LV · 245,LV · 244,True,,645.4535970687866,57
+section,LV · 244,LV · 245,True,,645.4535970687866,57
+section,LV · 246,LV · 245,True,,847.5940179824829,74
+section,LV · 245,LV · 246,True,,847.5940189361572,74
+section,Skrunda,LV · 246,True,,434.8160619735718,40
+section,LV · 246,Skrunda,True,,434.8160619735718,40
+section,Stende,LV · 247,True,,655.3958711624146,58
+section,LV · 247,Stende,True,,655.3958730697632,58
+section,LV · 247,Sabile,True,,637.172679901123,55
+section,Sabile,LV · 247,True,,637.172679901123,55
+section,Sabile,LV · 248,True,,496.6313705444336,45
+section,LV · 248,Sabile,True,,496.6313724517822,45
+section,LV · 248,LV · 249,True,,492.7481460571289,44
+section,LV · 249,LV · 248,True,,492.7481470108032,44
+section,LV · 249,Kandava,True,,979.9153738021851,84
+section,Kandava,LV · 249,True,,979.9153738021851,84
+section,Kandava,Pūre,True,,872.6329803466797,75
+section,Pūre,Kandava,True,,872.632981300354,75
+section,Pūre,LV · 250,True,,647.0280427932739,57
+section,LV · 250,Pūre,True,,647.0280447006226,57
+section,LV · 250,Zvāre,True,,643.2242956161499,56
+section,Zvāre,LV · 250,True,,643.2242984771729,56
+section,LV · 251,Biksti,True,,567.6937026977539,50
+section,Biksti,LV · 251,True,,567.6937026977539,50
+section,LV · 252,LV · 251,True,,862.6800422668457,75
+section,LV · 251,LV · 252,True,,862.6800413131714,75
+section,LV · 253,LV · 252,True,,571.8700275421143,51
+section,LV · 252,LV · 253,True,,571.8700275421143,51
+section,LV · 254,LV · 253,True,,868.1216440200806,75
+section,LV · 253,LV · 254,True,,868.1216459274292,75
+section,LV · 255,LV · 254,True,,703.8645963668823,62
+section,LV · 254,LV · 255,True,,703.864595413208,62
+section,LV · 256,LV · 255,True,,717.46604347229,63
+section,LV · 255,LV · 256,True,,717.46604347229,63
+section,LV · 257,LV · 256,True,,856.5252666473389,74
+section,LV · 256,LV · 257,True,,856.5252666473389,74
+section,Saldus,LV · 257,True,,569.7104530334473,51
+section,LV · 257,Saldus,True,,569.7104530334473,51
+section,Zvāre,LV · 258,True,,379.476393699646,35
+section,LV · 258,Zvāre,True,,379.47639560699463,35
+section,LV · 258,LV · 259,True,,432.1290855407715,38
+section,LV · 259,LV · 258,True,,432.1290864944458,38
+section,LV · 259,LV · 260,True,,527.7597370147705,43
+section,LV · 260,LV · 259,True,,527.7597360610962,43
+section,LV · 260,Tukums II,True,,388.84599018096924,35
+section,Tukums II,LV · 260,True,,388.84599113464355,35
+section,LV · 261,Bēne,True,,643.4489545822144,56
+section,Bēne,LV · 261,True,,643.4489545822144,56
+section,LV · 262,LV · 261,True,,647.4099388122559,57
+section,LV · 261,LV · 262,True,,647.4099388122559,57
+section,LV · 263,LV · 262,True,,648.284649848938,57
+section,LV · 262,LV · 263,True,,648.284649848938,57
+section,LV · 264,LV · 263,True,,648.9144420623779,57
+section,LV · 263,LV · 264,True,,648.9144401550293,57
+section,LV · 265,LV · 264,True,,653.4162139892578,58
+section,LV · 264,LV · 265,True,,653.4162149429321,58
+section,LV · 266,LV · 265,True,,654.6159820556641,58
+section,LV · 265,LV · 266,True,,654.6159791946411,58
+section,LV · 267,LV · 266,True,,650.0761632919312,57
+section,LV · 266,LV · 267,True,,650.0761613845825,57
+section,Robeža 5,LV · 267,True,,683.9200325012207,60
+section,LV · 267,Robeža 5,True,,683.9200325012207,60
+section,Tukums II,Tukums I,True,,604.2107677459717,52
+section,Tukums I,Tukums II,True,,604.2107696533203,52
+section,Tukums I,Milzkalne,True,,632.1486749649048,55
+section,Milzkalne,Tukums I,True,,632.1486749649048,55
+section,LV · 268,Dobele,True,,888.388126373291,76
+section,Dobele,LV · 268,True,,888.3881282806396,76
+section,LV · 269,LV · 268,True,,891.1065702438354,77
+section,LV · 268,LV · 269,True,,891.1065731048584,77
+section,LV · 270,LV · 269,True,,451.67791271209717,41
+section,LV · 269,LV · 270,True,,451.67791271209717,41
+section,LV · 271,LV · 270,True,,447.4468641281128,40
+section,LV · 270,LV · 271,True,,447.4468641281128,40
+section,Biksti,LV · 271,True,,882.7920293807983,77
+section,LV · 271,Biksti,True,,882.7920293807983,77
+section,LV · 272,Slampe,True,,622.1739845275879,54
+section,Slampe,LV · 272,True,,622.1739826202393,54
+section,LV · 273,LV · 272,True,,619.3931503295898,55
+section,LV · 272,LV · 273,True,,619.3931503295898,55
+section,LV · 274,LV · 273,True,,633.7524347305298,56
+section,LV · 273,LV · 274,True,,633.7524337768555,56
+section,Tukums II,LV · 274,True,,595.2277183532715,49
+section,LV · 274,Tukums II,True,,595.2277202606201,49
+section,Slampe,Džūkste,True,,664.7635068893433,58
+section,Džūkste,Slampe,True,,664.7635068893433,58
+section,LV · 275,Smārde,True,,619.3002672195435,54
+section,Smārde,LV · 275,True,,619.3002672195435,54
+section,Milzkalne,LV · 275,True,,617.9996614456177,55
+section,LV · 275,Milzkalne,True,,617.9996614456177,55
+section,LV · 276,Līvbērze,True,,514.827073097229,46
+section,Līvbērze,LV · 276,True,,514.8270721435547,46
+section,LV · 277,LV · 276,True,,626.6374206542969,52
+section,LV · 276,LV · 277,True,,626.6374206542969,52
+section,LV · 278,LV · 277,True,,502.94853687286377,44
+section,LV · 277,LV · 278,True,,502.94853687286377,44
+section,Džūkste,LV · 278,True,,402.3827133178711,37
+section,LV · 278,Džūkste,True,,402.3827142715454,37
+section,LV · 279,Ķemeri,True,,865.2483959197998,74
+section,Ķemeri,LV · 279,True,,865.2483959197998,74
+section,Smārde,LV · 279,True,,873.1146898269653,76
+section,LV · 279,Smārde,True,,873.1146898269653,76
+section,Glūda,LV · 280,True,,1117.9624490737915,93
+section,LV · 280,Glūda,True,,1117.9624481201172,93
+section,LV · 281,LV · 280,True,,621.8994989395142,53
+section,LV · 280,LV · 281,True,,621.8994989395142,53
+section,LV · 282,LV · 281,True,,619.6250286102295,55
+section,LV · 281,LV · 282,True,,619.6250276565552,55
+section,LV · 283,LV · 282,True,,620.2844886779785,55
+section,LV · 282,LV · 283,True,,620.2844886779785,55
+section,LV · 284,LV · 283,True,,623.3471803665161,55
+section,LV · 283,LV · 284,True,,623.3471813201904,55
+section,LV · 285,LV · 284,True,,623.1163034439087,55
+section,LV · 284,LV · 285,True,,623.1163053512573,55
+section,LV · 286,LV · 285,True,,795.7301139831543,69
+section,LV · 285,LV · 286,True,,795.73011302948,69
+section,Bēne,LV · 286,True,,439.0861759185791,40
+section,LV · 286,Bēne,True,,439.0861759185791,40
+section,LV · 287,Glūda,True,,712.3522605895996,62
+section,Glūda,LV · 287,True,,712.3522605895996,62
+section,LV · 288,LV · 287,True,,475.74102687835693,43
+section,LV · 287,LV · 288,True,,475.74102687835693,43
+section,LV · 289,LV · 288,True,,594.7965307235718,53
+section,LV · 288,LV · 289,True,,594.7965307235718,53
+section,Dobele,LV · 289,True,,592.103985786438,53
+section,LV · 289,Dobele,True,,592.1039848327637,53
+section,Ķemeri,Kūdra,True,,619.2569637298584,54
+section,Kūdra,Ķemeri,True,,619.2569646835327,54
+section,Kūdra,Sloka,True,,838.5269012451172,73
+section,Sloka,Kūdra,True,,838.5269012451172,73
+section,Meitene,Robeža 4,True,,548.0350656509399,48
+section,Robeža 4,Meitene,True,,548.0350646972656,48
+section,Sloka,Vaivari,True,,571.08873462677,50
+section,Vaivari,Sloka,True,,571.08873462677,50
+section,Vaivari,Asari,True,,236.3627758026123,22
+section,Asari,Vaivari,True,,236.36277770996094,22
+section,LV · 290,Meitene,True,,768.6221227645874,66
+section,Meitene,LV · 290,True,,768.6221227645874,66
+section,LV · 291,LV · 290,True,,772.2240610122681,67
+section,LV · 290,LV · 291,True,,772.2240600585938,67
+section,LV · 292,LV · 291,True,,457.12885761260986,41
+section,LV · 291,LV · 292,True,,457.1288585662842,41
+section,LV · 293,LV · 292,True,,262.53569984436035,25
+section,LV · 292,LV · 293,True,,262.53569984436035,25
+section,LV · 294,LV · 293,True,,314.96545219421387,31
+section,LV · 293,LV · 294,True,,314.96545124053955,31
+section,LV · 294,Jelgava,True,,333.48527240753174,32
+section,Jelgava,LV · 294,True,,333.48527336120605,32
+section,Asari,Melluži,True,,246.76544570922852,23
+section,Melluži,Asari,True,,246.76544570922852,23
+section,LV · 295,LV · 294,True,,615.1322107315063,53
+section,LV · 294,LV · 295,True,,615.1322088241577,53
+section,LV · 296,LV · 295,True,,798.7054090499878,69
+section,LV · 295,LV · 296,True,,798.7054090499878,69
+section,LV · 297,LV · 296,True,,791.744571685791,69
+section,LV · 296,LV · 297,True,,791.744571685791,69
+section,Līvbērze,LV · 297,True,,852.0743370056152,75
+section,LV · 297,Līvbērze,True,,852.0743370056152,75
+section,LV · 298,LV · 294,True,,561.5293416976929,53
+section,LV · 294,LV · 298,True,,561.5293426513672,53
+section,LV · 299,LV · 298,True,,883.6667289733887,77
+section,LV · 298,LV · 299,True,,883.6667280197144,77
+section,Glūda,LV · 299,True,,879.6990652084351,75
+section,LV · 299,Glūda,True,,879.6990633010864,75
+section,Jelgava,Jelgava-2,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Jelgava-2,Jelgava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Melluži,Pumpuri,True,,255.27171802520752,24
+section,Pumpuri,Melluži,True,,255.27171802520752,24
+section,Cukurfabrika,Jelgava-2,True,,680.0081071853638,56
+section,Jelgava-2,Cukurfabrika,True,,680.0081081390381,56
+section,Jelgava-2,LV · 300,True,,1155.9350500106812,100
+section,LV · 300,Jelgava-2,True,,1155.9350490570068,100
+section,LV · 300,Garoza,True,,1082.7029829025269,93
+section,Garoza,LV · 300,True,,1082.7029838562012,93
+section,Pumpuri,Jaundubulti,True,,217.3708152770996,21
+section,Jaundubulti,Pumpuri,True,,217.3708152770996,21
+section,Jaundubulti,Dubulti,True,,231.8005781173706,22
+section,Dubulti,Jaundubulti,True,,231.8005781173706,22
+section,Dubulti,Majori,True,,250.98622226715088,24
+section,Majori,Dubulti,True,,250.98622226715088,24
+section,Cukurfabrika,Ozolnieki,True,,624.0464468002319,53
+section,Ozolnieki,Cukurfabrika,True,,624.0464458465576,53
+section,Majori,Dzintari,True,,278.0797052383423,26
+section,Dzintari,Majori,True,,278.0797052383423,26
+section,Ozolnieki,Cena,True,,401.93179988861084,36
+section,Cena,Ozolnieki,True,,401.93179988861084,36
+section,Dzintari,Bulduri,True,,342.47296142578125,31
+section,Bulduri,Dzintari,True,,342.4729595184326,31
+section,Bulduri,Lielupe,True,,195.1811285018921,19
+section,Lielupe,Bulduri,True,,195.1811285018921,19
+section,Lielupe,Priedaine,True,,259.0419635772705,24
+section,Priedaine,Lielupe,True,,259.0419635772705,24
+section,Cena,Dalbe,True,,628.5552978515625,55
+section,Dalbe,Cena,True,,628.5552978515625,55
+section,Priedaine,Babīte,True,,752.0787630081177,65
+section,Babīte,Priedaine,True,,752.0787630081177,65
+section,LV · 301,Olaine,True,,482.00683784484863,43
+section,Olaine,LV · 301,True,,482.0068368911743,43
+section,Dalbe,LV · 301,True,,487.3298034667969,44
+section,LV · 301,Dalbe,True,,487.3298034667969,44
+section,Garoza,LV · 302,True,,639.7578115463257,57
+section,LV · 302,Garoza,True,,639.7578115463257,57
+section,LV · 302,Zālīte,True,,819.6686220169067,71
+section,Zālīte,LV · 302,True,,819.6686210632324,71
+section,Olaine,Jaunolaine,True,,484.2044200897217,43
+section,Jaunolaine,Olaine,True,,484.2044200897217,43
+section,Babīte,Imanta,True,,534.7968320846558,47
+section,Imanta,Babīte,True,,534.7968330383301,47
+section,Imanta,Zolitūde,True,,232.9489221572876,22
+section,Zolitūde,Imanta,True,,232.9489221572876,22
+section,Zolitūde,Depo,True,,185.4590721130371,18
+section,Depo,Zolitūde,True,,185.45907306671143,18
+section,Depo,Zasulauks,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Zasulauks,Depo,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Lāčupe,Iļģuciems,True,,213.14741039276123,20
+section,Iļģuciems,Lāčupe,True,,213.1474094390869,20
+section,Bolderāja II,Lāčupe,True,,366.31973361968994,36
+section,Lāčupe,Bolderāja II,True,,366.31973361968994,36
+section,Lāčupe,Iļģuciema Kravas stacija,True,,172.921555519104,19
+section,Iļģuciema Kravas stacija,Lāčupe,True,,172.921555519104,19
+section,Bolderāja,Bolderāja II,True,,318.43077087402344,29
+section,Bolderāja II,Bolderāja,True,,318.43077087402344,29
+section,Iļģuciems,Zasulauks,True,,311.7908945083618,27
+section,Zasulauks,Iļģuciems,True,,311.7908945083618,27
+section,LV · 303,Medemciems,True,,529.8996896743774,45
+section,Medemciems,LV · 303,True,,529.8996887207031,45
+section,Jaunolaine,LV · 303,True,,504.4375581741333,46
+section,LV · 303,Jaunolaine,True,,504.4375591278076,46
+section,Tīraine,Medemciems,True,,645.0351934432983,55
+section,Medemciems,Tīraine,True,,645.035192489624,55
+section,"Biznesa augstskola ""Turība""",Tīraine,True,,235.09492683410645,22
+section,Tīraine,"Biznesa augstskola ""Turība""",True,,235.09492683410645,22
+section,Bieriņi/Bērnu slimnīca,"Biznesa augstskola ""Turība""",True,,174.54201984405518,17
+section,"Biznesa augstskola ""Turība""",Bieriņi/Bērnu slimnīca,True,,174.54201984405518,17
+section,Zālīte,LV · 304,True,,565.0635681152344,51
+section,LV · 304,Zālīte,True,,565.0635681152344,51
+section,LV · 304,LV · 305,True,,568.647575378418,50
+section,LV · 305,LV · 304,True,,568.6475791931152,50
+section,LV · 305,Iecava,True,,589.3310604095459,51
+section,Iecava,LV · 305,True,,589.3310604095459,51
+section,Torņakalns,Bieriņi/Bērnu slimnīca,True,,410.5456085205078,35
+section,Bieriņi/Bērnu slimnīca,Torņakalns,True,,410.5456085205078,35
+section,LV · 306,Torņakalns,True,,283.66411304473877,26
+section,Torņakalns,LV · 306,True,,283.66411304473877,26
+section,Zasulauks,LV · 306,True,,259.5068464279175,25
+section,LV · 306,Zasulauks,True,,259.5068464279175,25
+section,Vecdaugava,Ziemeļblāzma,True,,249.37732124328613,24
+section,Ziemeļblāzma,Vecdaugava,True,,249.37732219696045,24
+section,Ziemeļblāzma,Mangaļi,True,,316.08996868133545,29
+section,Mangaļi,Ziemeļblāzma,True,,316.08996868133545,29
+section,Vecāķi,Vecdaugava,True,,488.381441116333,42
+section,Vecdaugava,Vecāķi,True,,488.3814401626587,42
+section,Vecāķi,Kalngale,True,,415.6225175857544,36
+section,Kalngale,Vecāķi,True,,415.6225175857544,36
+section,Torņakalns,Rīga Centrālā,True,,399.8996162414551,35
+section,Rīga Centrālā,Torņakalns,True,,399.89961433410645,35
+section,Zemitāni,Vagonu parks,True,,498.7520923614502,42
+section,Vagonu parks,Zemitāni,True,,498.7520914077759,42
+section,Mangaļi,Dauderi,True,,183.04712867736816,18
+section,Dauderi,Mangaļi,True,,183.04712867736816,18
+section,Dauderi,Sarkandaugava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Sarkandaugava,Dauderi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Sarkandaugava,Brasa,True,,513.1018581390381,52
+section,Brasa,Sarkandaugava,True,,513.1018590927124,52
+section,Brasa,Zemitāni,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Zemitāni,Brasa,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Rīga Centrālā,Vagonu parks,True,,369.0523805618286,32
+section,Vagonu parks,Rīga Centrālā,True,,369.05238246917725,32
+section,Vagonu parks,Jāņavārti,True,,480.7022476196289,46
+section,Jāņavārti,Vagonu parks,True,,480.70224952697754,46
+section,Zemitāni,LV · 307,True,,1480.858383178711,137
+section,LV · 307,Zemitāni,True,,1480.8583841323853,137
+section,LV · 307,Jāņavārti,True,,427.406777381897,39
+section,Jāņavārti,LV · 307,True,,427.406777381897,39
+section,Brasa,Čiekurkalns,True,,259.5507183074951,29
+section,Čiekurkalns,Brasa,True,,259.5507183074951,29
+section,Jāņavārti,Rīga-Preču,True,,346.82640743255615,33
+section,Rīga-Preču,Jāņavārti,True,,346.82640743255615,33
+section,Čiekurkalns,Šmerlis,True,,350.9234924316406,32
+section,Šmerlis,Čiekurkalns,True,,350.92349338531494,32
+section,Šmerlis,Jugla,True,,395.1314744949341,36
+section,Jugla,Šmerlis,True,,395.1314744949341,36
+section,Jāņavārti,Daugmale,True,,259.09789276123047,22
+section,Daugmale,Jāņavārti,True,,259.09789180755615,22
+section,Kalngale,Garciems,True,,624.2008037567139,55
+section,Garciems,Kalngale,True,,624.2008028030396,55
+section,Garciems,Garupe,True,,476.7364101409912,42
+section,Garupe,Garciems,True,,476.7364110946655,42
+section,Daugmale,Šķirotava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Šķirotava,Daugmale,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Šķirotava,Gaisma,True,,261.16068744659424,25
+section,Gaisma,Šķirotava,True,,261.16068744659424,25
+section,Rīga-Preču,Acone,True,,847.6873817443848,73
+section,Acone,Rīga-Preču,True,,847.6873817443848,73
+section,Iecava,LV · 308,True,,902.0704679489136,79
+section,LV · 308,Iecava,True,,902.0704679489136,79
+section,LV · 308,Misa,True,,928.4402618408203,80
+section,Misa,LV · 308,True,,928.4402627944946,80
+section,Gaisma,Rumbula,True,,257.15178966522217,24
+section,Rumbula,Gaisma,True,,257.1517906188965,24
+section,Garupe,Carnikava,True,,404.18346977233887,35
+section,Carnikava,Garupe,True,,404.18346977233887,35
+section,Gauja,Carnikava,True,,748.0182628631592,62
+section,Carnikava,Gauja,True,,748.0182647705078,62
+section,Rumbula,Dārziņi,True,,370.7190294265747,34
+section,Dārziņi,Rumbula,True,,370.7190294265747,34
+section,Dārziņi,Dole,True,,479.4021186828613,43
+section,Dole,Dārziņi,True,,479.4021186828613,43
+section,Gauja,Lilaste,True,,722.7693014144897,62
+section,Lilaste,Gauja,True,,722.7693042755127,62
+section,Acone,Saurieši,True,,661.4564933776855,58
+section,Saurieši,Acone,True,,661.4564943313599,58
+section,Dole,Salaspils,True,,323.92967319488525,30
+section,Salaspils,Dole,True,,323.92967224121094,30
+section,Lilaste,LV · 309,True,,430.940523147583,39
+section,LV · 309,Lilaste,True,,430.940523147583,39
+section,LV · 309,Inčupe,True,,468.3040199279785,40
+section,Inčupe,LV · 309,True,,468.3040199279785,40
+section,Misa,LV · 310,True,,776.3872566223145,68
+section,LV · 310,Misa,True,,776.3872566223145,68
+section,LV · 310,Vecumnieki,True,,815.701078414917,70
+section,Vecumnieki,LV · 310,True,,815.701078414917,70
+section,Pabaži,Inčupe,True,,505.87252616882324,43
+section,Inčupe,Pabaži,True,,505.87252616882324,43
+section,LV · 311,Garkalne,True,,525.9221258163452,46
+section,Garkalne,LV · 311,True,,525.9221267700195,46
+section,LV · 312,LV · 311,True,,520.0668029785156,46
+section,LV · 311,LV · 312,True,,520.0668039321899,46
+section,LV · 313,LV · 312,True,,527.7123622894287,47
+section,LV · 312,LV · 313,True,,527.7123622894287,47
+section,Jugla,LV · 313,True,,522.2763652801514,47
+section,LV · 313,Jugla,True,,522.2763652801514,47
+section,Saulkrasti,Pabaži,True,,398.9771203994751,36
+section,Pabaži,Saulkrasti,True,,398.9771203994751,36
+section,Ķīšupe,Saulkrasti,True,,208.6677885055542,20
+section,Saulkrasti,Ķīšupe,True,,208.6677885055542,20
+section,Zvejniekciems,Ķīšupe,True,,255.41229343414307,24
+section,Ķīšupe,Zvejniekciems,True,,255.41229438781738,24
+section,Salaspils,Saulkalne,True,,925.7312717437744,80
+section,Saulkalne,Salaspils,True,,925.7312717437744,80
+section,Saulkalne,Ikšķile,True,,784.8746061325073,68
+section,Ikšķile,Saulkalne,True,,784.8746061325073,68
+section,Skulte,Zvejniekciems,True,,431.1972761154175,39
+section,Zvejniekciems,Skulte,True,,431.1972770690918,39
+section,Ikšķile,Jaunogre,True,,866.7112731933594,75
+section,Jaunogre,Ikšķile,True,,866.7112712860107,75
+section,Garkalne,Krievupe,True,,1068.3087930679321,92
+section,Krievupe,Garkalne,True,,1068.3087911605835,92
+section,Krievupe,Vangaži,True,,882.0091524124146,76
+section,Vangaži,Krievupe,True,,882.0091533660889,76
+section,Vecumnieki,LV · 314,True,,853.8353824615479,75
+section,LV · 314,Vecumnieki,True,,853.8353843688965,75
+section,LV · 314,LV · 315,True,,877.5480318069458,76
+section,LV · 315,LV · 314,True,,877.5480318069458,76
+section,LV · 315,LV · 316,True,,759.8412427902222,66
+section,LV · 316,LV · 315,True,,759.8412418365479,66
+section,LV · 316,Lāčplēsis,True,,405.1231393814087,36
+section,Lāčplēsis,LV · 316,True,,405.1231393814087,36
+section,Jaunogre,Ogre,True,,224.1186876296997,21
+section,Ogre,Jaunogre,True,,224.1186876296997,21
+section,Ogre,Pārogre,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Pārogre,Ogre,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,Pārogre,Ciemupe,True,,552.2701301574707,49
+section,Ciemupe,Pārogre,True,,552.2701301574707,49
+section,LV · 317,Inčukalns,True,,557.7177543640137,49
+section,Inčukalns,LV · 317,True,,557.7177534103394,49
+section,Vangaži,LV · 317,True,,564.3647089004517,50
+section,LV · 317,Vangaži,True,,564.3647079467773,50
+section,LV · 318,Ķegums,True,,477.22598457336426,42
+section,Ķegums,LV · 318,True,,477.22598361968994,42
+section,Ciemupe,LV · 318,True,,462.2015075683594,42
+section,LV · 318,Ciemupe,True,,462.2015085220337,42
+section,Inčukalns,Egļupe,True,,618.7484035491943,54
+section,Egļupe,Inčukalns,True,,618.7484045028687,54
+section,Lāčplēsis,LV · 319,True,,810.0496187210083,71
+section,LV · 319,Lāčplēsis,True,,810.0496168136597,71
+section,LV · 319,Taurkalne,True,,802.249979019165,69
+section,Taurkalne,LV · 319,True,,802.249979019165,69
+section,LV · 320,Lielvārde,True,,477.3895616531372,42
+section,Lielvārde,LV · 320,True,,477.3895606994629,42
+section,Ķegums,LV · 320,True,,492.34963607788086,44
+section,LV · 320,Ķegums,True,,492.34963607788086,44
+section,LV · 321,Sigulda,True,,692.3822860717773,60
+section,Sigulda,LV · 321,True,,692.3822860717773,60
+section,Egļupe,LV · 321,True,,713.1482934951782,63
+section,LV · 321,Egļupe,True,,713.1482944488525,63
+section,Sigulda,LV · 322,True,,953.5968761444092,83
+section,LV · 322,Sigulda,True,,953.5968761444092,83
+section,LV · 322,Līgatne,True,,949.0999870300293,81
+section,Līgatne,LV · 322,True,,949.099986076355,81
+section,Lielvārde,Kaibala,True,,914.2606544494629,79
+section,Kaibala,Lielvārde,True,,914.2606544494629,79
+section,Kaibala,Jumprava,True,,920.2515802383423,79
+section,Jumprava,Kaibala,True,,920.2515783309937,79
+section,Jumprava,LV · 323,True,,897.5662612915039,78
+section,LV · 323,Jumprava,True,,897.5662622451782,78
+section,LV · 323,Skrīveri,True,,880.3753786087036,76
+section,Skrīveri,LV · 323,True,,880.3753795623779,76
+section,LV · 324,Menta,True,,626.3252086639404,55
+section,Menta,LV · 324,True,,626.3252096176147,55
+section,LV · 325,LV · 324,True,,581.7194576263428,52
+section,LV · 324,LV · 325,True,,581.7194557189941,52
+section,Taurkalne,LV · 325,True,,579.391806602478,52
+section,LV · 325,Taurkalne,True,,579.3918056488037,52
+section,Menta,LV · 326,True,,848.7736482620239,74
+section,LV · 326,Menta,True,,848.7736482620239,74
+section,LV · 326,Daudzeva,True,,822.1583042144775,71
+section,Daudzeva,LV · 326,True,,822.1583051681519,71
+section,LV · 327,Ieriķi,True,,843.2336845397949,73
+section,Ieriķi,LV · 327,True,,843.233681678772,73
+section,Līgatne,LV · 327,True,,854.598539352417,75
+section,LV · 327,Līgatne,True,,854.5985383987427,75
+section,Ieriķi,Melturi,True,,710.7758321762085,62
+section,Melturi,Ieriķi,True,,710.7758302688599,62
+section,Skrīveri,Muldakmens,True,,943.3371658325195,81
+section,Muldakmens,Skrīveri,True,,943.3371667861938,81
+section,Muldakmens,Aizkraukle,True,,747.7114839553833,65
+section,Aizkraukle,Muldakmens,True,,747.7114839553833,65
+section,Melturi,Āraiši,True,,847.4080867767334,72
+section,Āraiši,Melturi,True,,847.4080858230591,72
+section,Daudzeva,LV · 328,True,,690.0290050506592,61
+section,LV · 328,Daudzeva,True,,690.0290060043335,61
+section,LV · 328,Sece,True,,689.9232997894287,60
+section,Sece,LV · 328,True,,689.9232997894287,60
+section,Aizkraukle,LV · 329,True,,533.5005702972412,48
+section,LV · 329,Aizkraukle,True,,533.5005693435669,48
+section,LV · 329,LV · 330,True,,537.0678844451904,48
+section,LV · 330,LV · 329,True,,537.0678834915161,48
+section,LV · 330,LV · 331,True,,422.7372074127197,38
+section,LV · 331,LV · 330,True,,422.7372074127197,38
+section,LV · 331,Koknese,True,,432.8413667678833,38
+section,Koknese,LV · 331,True,,432.8413667678833,38
+section,Cēsis,Jāņamuiža,True,,727.0639400482178,62
+section,Jāņamuiža,Cēsis,True,,727.0639400482178,62
+section,LV · 332,Āraiši,True,,472.9442081451416,40
+section,Āraiši,LV · 332,True,,472.9442071914673,40
+section,LV · 333,LV · 332,True,,288.9581661224365,27
+section,LV · 332,LV · 333,True,,288.9581661224365,27
+section,LV · 334,LV · 333,True,,316.94640159606934,30
+section,LV · 333,LV · 334,True,,316.946400642395,30
+section,Cēsis,LV · 334,True,,401.54830980300903,35
+section,LV · 334,Cēsis,True,,401.5483088493347,35
+section,Jāņamuiža,LV · 335,True,,504.856333732605,46
+section,LV · 335,Jāņamuiža,True,,504.8563346862793,46
+section,LV · 335,Lode,True,,511.7382335662842,44
+section,Lode,LV · 335,True,,511.7382335662842,44
+section,Sece,LV · 336,True,,696.1405029296875,61
+section,LV · 336,Sece,True,,696.1405029296875,61
+section,LV · 336,LV · 337,True,,694.6660251617432,61
+section,LV · 337,LV · 336,True,,694.6660251617432,61
+section,LV · 337,LV · 338,True,,700.1307134628296,61
+section,LV · 338,LV · 337,True,,700.1307125091553,61
+section,LV · 338,Sēlpils,True,,696.0087261199951,60
+section,Sēlpils,LV · 338,True,,696.0087270736694,60
+section,LV · 339,Lode,True,,705.7635507583618,60
+section,Lode,LV · 339,True,,705.7635488510132,60
+section,Bāle,LV · 339,True,,454.6629877090454,41
+section,LV · 339,Bāle,True,,454.6629886627197,41
+section,Koknese,LV · 340,True,,816.3536319732666,71
+section,LV · 340,Koknese,True,,816.3536319732666,71
+section,LV · 340,Alotene,True,,810.904613494873,70
+section,Alotene,LV · 340,True,,810.904613494873,70
+section,Valmiera,LV · 341,True,,683.9136085510254,59
+section,LV · 341,Valmiera,True,,683.9136095046997,59
+section,LV · 341,Brenguļi,True,,686.5323867797852,60
+section,Brenguļi,LV · 341,True,,686.5323858261108,60
+section,Valmiera,Bāle,True,,958.0791130065918,81
+section,Bāle,Valmiera,True,,958.0791139602661,81
+section,Sēlpils,LV · 342,True,,510.1375570297241,46
+section,LV · 342,Sēlpils,True,,510.13755798339844,46
+section,LV · 342,Daugava,True,,643.0586700439453,56
+section,Daugava,LV · 342,True,,643.0586700439453,56
+section,LV · 343,Strenči,True,,725.4594955444336,63
+section,Strenči,LV · 343,True,,725.4594945907593,63
+section,LV · 344,LV · 343,True,,561.7317399978638,50
+section,LV · 343,LV · 344,True,,561.7317390441895,50
+section,Brenguļi,LV · 344,True,,578.2352709770203,52
+section,LV · 344,Brenguļi,True,,578.2352709770203,52
+section,Strenči,LV · 345,True,,575.9307537078857,51
+section,LV · 345,Strenči,True,,575.9307518005371,51
+section,LV · 345,LV · 346,True,,570.9869756698608,51
+section,LV · 346,LV · 345,True,,570.9869766235352,51
+section,LV · 346,LV · 347,True,,571.7151002883911,51
+section,LV · 347,LV · 346,True,,571.7151012420654,51
+section,LV · 347,Saule,True,,572.1088438034058,50
+section,Saule,LV · 347,True,,572.1088428497314,50
+section,LV · 348,Pļaviņas,True,,385.9233627319336,33
+section,Pļaviņas,LV · 348,True,,385.9233627319336,33
+section,LV · 349,LV · 348,True,,378.9534091949463,35
+section,LV · 348,LV · 349,True,,378.9534091949463,35
+section,Alotene,LV · 349,True,,769.222186088562,68
+section,LV · 349,Alotene,True,,769.2221870422363,68
+section,Pļaviņas,LV · 350,True,,561.8782901763916,50
+section,LV · 350,Pļaviņas,True,,561.8782892227173,50
+section,LV · 350,LV · 351,True,,270.9427080154419,25
+section,LV · 351,LV · 350,True,,270.9427080154419,25
+section,LV · 351,LV · 352,True,,481.55134677886963,42
+section,LV · 352,LV · 351,True,,481.55134677886963,42
+section,LV · 352,LV · 353,True,,652.450343132019,55
+section,LV · 353,LV · 352,True,,652.450343132019,55
+section,LV · 353,Krustpils,True,,734.0680818557739,67
+section,Krustpils,LV · 353,True,,734.0680809020996,67
+section,LV · 354,Pļaviņas,True,,1369.5781507492065,114
+section,Pļaviņas,LV · 354,True,,1369.5781507492065,114
+section,LV · 354,LV · 355,True,,396.1541624069214,35
+section,LV · 355,LV · 354,True,,396.1541633605957,35
+section,LV · 355,LV · 356,True,,398.30144214630127,36
+section,LV · 356,LV · 355,True,,398.3014440536499,36
+section,LV · 356,LV · 357,True,,774.3547039031982,66
+section,LV · 357,LV · 356,True,,774.3547048568726,66
+section,Jaunkalsnava,LV · 357,True,,1350.8340158462524,112
+section,LV · 357,Jaunkalsnava,True,,1350.834017753601,112
+section,Daugava,LV · 358,True,,867.580002784729,76
+section,LV · 358,Daugava,True,,867.580002784729,76
+section,LV · 358,LV · 359,True,,432.16854095458984,38
+section,LV · 359,LV · 358,True,,432.16854095458984,38
+section,LV · 359,Krustpils,True,,533.3829383850098,46
+section,Krustpils,LV · 359,True,,533.3829402923584,46
+section,Veseta,LV · 360,True,,1003.2525949478149,86
+section,LV · 360,Veseta,True,,1003.2525978088379,86
+section,LV · 360,LV · 361,True,,535.0358762741089,44
+section,LV · 361,LV · 360,True,,535.0358762741089,44
+section,LV · 361,LV · 362,True,,304.77643299102783,29
+section,LV · 362,LV · 361,True,,304.77643299102783,29
+section,LV · 362,Jaunkalsnava,True,,604.148814201355,53
+section,Jaunkalsnava,LV · 362,True,,604.1488132476807,53
+section,Krustpils,LV · 363,True,,625.5081377029419,54
+section,LV · 363,Krustpils,True,,625.5081377029419,54
+section,LV · 363,LV · 364,True,,661.0079746246338,59
+section,LV · 364,LV · 363,True,,661.0079755783081,59
+section,LV · 364,LV · 365,True,,664.7378749847412,58
+section,LV · 365,LV · 364,True,,664.7378759384155,58
+section,LV · 365,LV · 366,True,,322.31112575531006,29
+section,LV · 366,LV · 365,True,,322.31112480163574,29
+section,LV · 366,Trepe,True,,529.0380010604858,43
+section,Trepe,LV · 366,True,,529.0380020141602,43
+section,Jaunkalsnava,LV · 367,True,,416.74845600128174,35
+section,LV · 367,Jaunkalsnava,True,,416.74845695495605,35
+section,Kalsnava,LV · 367,True,,861.8981943130493,71
+section,LV · 367,Kalsnava,True,,861.898193359375,71
+section,LV · 368,Lugaži,True,,709.3141040802002,62
+section,Lugaži,LV · 368,True,,709.3141031265259,62
+section,Saule,LV · 368,True,,705.9940481185913,62
+section,LV · 368,Saule,True,,705.9940481185913,62
+section,Lugaži,Robeža 7,True,,328.99492263793945,30
+section,Robeža 7,Lugaži,True,,328.99492263793945,30
+section,Kalsnava,LV · 369,True,,507.3587598800659,44
+section,LV · 369,Kalsnava,True,,507.3587598800659,44
+section,LV · 369,Mārciena,True,,520.0005760192871,46
+section,Mārciena,LV · 369,True,,520.0005750656128,46
+section,LV · 370,Kūkas,True,,632.1634244918823,55
+section,Kūkas,LV · 370,True,,632.1634254455566,55
+section,LV · 371,LV · 370,True,,518.3115129470825,46
+section,LV · 370,LV · 371,True,,518.3115129470825,46
+section,LV · 372,LV · 371,True,,580.3162832260132,51
+section,LV · 371,LV · 372,True,,580.3162832260132,51
+section,Krustpils,LV · 372,True,,457.2654447555542,43
+section,LV · 372,Krustpils,True,,457.2654447555542,43
+section,Mārciena,LV · 373,True,,450.5850715637207,39
+section,LV · 373,Mārciena,True,,450.5850706100464,39
+section,LV · 374,LV · 373,True,,946.2724313735962,78
+section,LV · 373,LV · 374,True,,946.2724304199219,78
+section,LV · 374,LV · 375,True,,436.40024280548096,38
+section,LV · 375,LV · 374,True,,436.40024280548096,38
+section,LV · 375,Madona,True,,457.60217475891113,41
+section,Madona,LV · 375,True,,457.60217666625977,41
+section,LV · 376,Līvāni,True,,495.0233106613159,42
+section,Līvāni,LV · 376,True,,495.0233106613159,42
+section,LV · 377,LV · 376,True,,404.42231464385986,36
+section,LV · 376,LV · 377,True,,404.4223155975342,36
+section,LV · 378,LV · 377,True,,412.62445545196533,37
+section,LV · 377,LV · 378,True,,412.62445640563965,37
+section,Trepe,LV · 378,True,,414.7159948348999,38
+section,LV · 378,Trepe,True,,414.7159938812256,38
+section,LV · 379,Jersika,True,,685.885573387146,58
+section,Jersika,LV · 379,True,,685.8855724334717,58
+section,Līvāni,LV · 379,True,,576.4479465484619,51
+section,LV · 379,Līvāni,True,,576.4479455947876,51
+section,LV · 380,Mežāre,True,,1068.875436782837,91
+section,Mežāre,LV · 380,True,,1068.8754358291626,91
+section,Kūkas,LV · 380,True,,1067.0398559570312,92
+section,LV · 380,Kūkas,True,,1067.0398569107056,92
+section,Cesvaine,LV · 381,True,,676.2425346374512,58
+section,LV · 381,Cesvaine,True,,676.2425336837769,58
+section,LV · 381,LV · 382,True,,749.0409250259399,63
+section,LV · 382,LV · 381,True,,749.0409259796143,63
+section,LV · 383,LV · 382,True,,499.7963457107544,43
+section,LV · 382,LV · 383,True,,499.796347618103,43
+section,Madona,LV · 383,True,,495.07478046417236,45
+section,LV · 383,Madona,True,,495.07477951049805,45
+section,LV · 384,Nīcgale,True,,535.1610403060913,47
+section,Nīcgale,LV · 384,True,,535.1610403060913,47
+section,LV · 385,LV · 384,True,,541.6256189346313,48
+section,LV · 384,LV · 385,True,,541.6256198883057,48
+section,LV · 386,LV · 385,True,,627.5740385055542,55
+section,LV · 385,LV · 386,True,,627.5740394592285,55
+section,Jersika,LV · 386,True,,656.1193375587463,58
+section,LV · 386,Jersika,True,,656.1193375587463,58
+section,LV · 387,Atašiene,True,,872.559609413147,75
+section,Atašiene,LV · 387,True,,872.5596103668213,75
+section,Mežāre,LV · 387,True,,872.5348978042603,76
+section,LV · 387,Mežāre,True,,872.5348987579346,76
+section,Vabole,Līksna,True,,475.44735527038574,42
+section,Līksna,Vabole,True,,475.44735527038574,42
+section,LV · 388,Vabole,True,,494.35601806640625,44
+section,Vabole,LV · 388,True,,494.35601711273193,44
+section,LV · 389,LV · 388,True,,545.3597049713135,47
+section,LV · 388,LV · 389,True,,545.3597068786621,47
+section,Nīcgale,LV · 389,True,,538.8262710571289,48
+section,LV · 389,Nīcgale,True,,538.8262720108032,48
+section,LV · 390,Daugavpils,True,,302.19547271728516,27
+section,Daugavpils,LV · 390,True,,302.19547271728516,27
+section,LV · 391,LV · 390,True,,413.48889446258545,35
+section,LV · 390,LV · 391,True,,413.48889541625977,35
+section,LV · 392,LV · 391,True,,331.86797046661377,30
+section,LV · 391,LV · 392,True,,331.8679714202881,30
+section,LV · 393,LV · 392,True,,397.5226860046387,36
+section,LV · 392,LV · 393,True,,397.5226860046387,36
+section,LV · 394,LV · 393,True,,369.50689220428467,34
+section,LV · 393,LV · 394,True,,369.50689125061035,34
+section,LV · 395,LV · 394,True,,368.2315149307251,34
+section,LV · 394,LV · 395,True,,368.2315149307251,34
+section,LV · 396,LV · 395,True,,728.0728693008423,64
+section,LV · 395,LV · 396,True,,728.0728693008423,64
+section,LV · 397,LV · 396,True,,729.0236539840698,64
+section,LV · 396,LV · 397,True,,729.0236558914185,64
+section,LV · 398,LV · 397,True,,725.9329404830933,64
+section,LV · 397,LV · 398,True,,725.9329404830933,64
+section,LV · 399,LV · 398,True,,743.1888408660889,65
+section,LV · 398,LV · 399,True,,743.1888408660889,65
+section,Robeža 8,LV · 399,True,,705.5633668899536,62
+section,LV · 399,Robeža 8,True,,705.5633668899536,62
+section,LV · 400,LV · 390,True,,252.30579948425293,22
+section,LV · 390,LV · 400,True,,252.30579948425293,22
+section,LV · 401,LV · 400,True,,377.6767578125,35
+section,LV · 400,LV · 401,True,,377.6767578125,35
+section,Līksna,LV · 401,True,,840.1846685409546,73
+section,LV · 401,Līksna,True,,840.184666633606,73
+section,LV · 391,LV · 402,True,,303.88761806488037,27
+section,LV · 402,LV · 391,True,,303.88761806488037,27
+section,LV · 402,LV · 403,True,,245.88644695281982,24
+section,LV · 403,LV · 402,True,,245.88644695281982,24
+section,LV · 403,LV · 404,True,,233.03980445861816,23
+section,LV · 404,LV · 403,True,,233.03980445861816,23
+section,LV · 404,LV · 405,True,,287.5343084335327,27
+section,LV · 405,LV · 404,True,,287.53430938720703,27
+section,LV · 405,LV · 406,True,,285.6232719421387,27
+section,LV · 406,LV · 405,True,,285.6232719421387,27
+section,LV · 406,Robeža 3,True,,769.7018203735352,67
+section,Robeža 3,LV · 406,True,,769.7018203735352,67
+section,LV · 407,Daugavpils,True,,729.2147088050842,60
+section,Daugavpils,LV · 407,True,,729.2147059440613,60
+section,LV · 407,LV · 408,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,LV · 408,LV · 407,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+section,524. kilometrs,LV · 408,True,,860.3918170928955,72
+section,LV · 408,524. kilometrs,True,,860.3918170928955,72
+section,LV · 409,524. kilometrs,True,,431.84900188446045,41
+section,524. kilometrs,LV · 409,True,,431.84900188446045,41
+section,Zaļumi,LV · 409,True,,725.8514928817749,62
+section,LV · 409,Zaļumi,True,,725.8514919281006,62
+section,524. kilometrs,LV · 410,True,,422.51815128326416,41
+section,LV · 410,524. kilometrs,True,,422.51815032958984,41
+section,LV · 410,LV · 411,True,,516.1794385910034,46
+section,LV · 411,LV · 410,True,,516.1794376373291,46
+section,LV · 411,Naujene,True,,1050.8161535263062,90
+section,Naujene,LV · 411,True,,1050.8161544799805,90
+section,LV · 412,Jaungulbene,True,,548.9886922836304,48
+section,Jaungulbene,LV · 412,True,,548.9886922836304,48
+section,LV · 413,LV · 412,True,,551.7001523971558,49
+section,LV · 412,LV · 413,True,,551.7001533508301,49
+section,LV · 414,LV · 413,True,,596.3474559783936,53
+section,LV · 413,LV · 414,True,,596.3474569320679,53
+section,LV · 415,LV · 414,True,,460.4738063812256,41
+section,LV · 414,LV · 415,True,,460.47380542755127,41
+section,LV · 416,LV · 415,True,,453.79192543029785,41
+section,LV · 415,LV · 416,True,,453.79192543029785,41
+section,LV · 417,LV · 416,True,,380.2116594314575,35
+section,LV · 416,LV · 417,True,,380.2116584777832,35
+section,Cesvaine,LV · 417,True,,439.2349796295166,39
+section,LV · 417,Cesvaine,True,,439.2349786758423,39
+section,Zaļumi,LV · 418,True,,457.56175899505615,40
+section,LV · 418,Zaļumi,True,,457.5617609024048,40
+section,LV · 418,LV · 419,True,,416.2970018386841,38
+section,LV · 419,LV · 418,True,,416.29700088500977,38
+section,LV · 419,LV · 420,True,,420.73386573791504,38
+section,LV · 420,LV · 419,True,,420.73386669158936,38
+section,LV · 420,Višķi,True,,428.9228582382202,38
+section,Višķi,LV · 420,True,,428.9228582382202,38
+section,LV · 421,Stirniene,True,,654.7892932891846,57
+section,Stirniene,LV · 421,True,,654.7892913818359,57
+section,LV · 422,LV · 421,True,,664.3190336227417,58
+section,LV · 421,LV · 422,True,,664.3190336227417,58
+section,LV · 423,LV · 422,True,,660.1184844970703,58
+section,LV · 422,LV · 423,True,,660.1184844970703,58
+section,Atašiene,LV · 423,True,,653.4438428878784,58
+section,LV · 423,Atašiene,True,,653.4438409805298,58
+section,Naujene,LV · 424,True,,547.6684217453003,49
+section,LV · 424,Naujene,True,,547.6684217453003,49
+section,LV · 424,LV · 425,True,,551.2044067382812,49
+section,LV · 425,LV · 424,True,,551.2044067382812,49
+section,LV · 425,LV · 426,True,,550.1423206329346,49
+section,LV · 426,LV · 425,True,,550.1423206329346,49
+section,LV · 426,LV · 427,True,,549.7887659072876,49
+section,LV · 427,LV · 426,True,,549.7887668609619,49
+section,LV · 427,LV · 428,True,,554.2699861526489,49
+section,LV · 428,LV · 427,True,,554.2699851989746,49
+section,LV · 428,LV · 429,True,,549.9084510803223,49
+section,LV · 429,LV · 428,True,,549.9084520339966,49
+section,LV · 429,LV · 430,True,,543.5567378997803,48
+section,LV · 430,LV · 429,True,,543.5567388534546,48
+section,LV · 430,Krāslava,True,,554.7217540740967,49
+section,Krāslava,LV · 430,True,,554.7217540740967,49
+section,LV · 431,Gulbene,True,,631.3062515258789,54
+section,Gulbene,LV · 431,True,,631.3062515258789,54
+section,LV · 431,LV · 432,True,,1098.7068510055542,91
+section,LV · 432,LV · 431,True,,1098.7068519592285,91
+section,LV · 433,LV · 432,True,,604.8293981552124,51
+section,LV · 432,LV · 433,True,,604.8293981552124,51
+section,Jaungulbene,LV · 433,True,,580.1838817596436,52
+section,LV · 433,Jaungulbene,True,,580.1838817596436,52
+section,Gulbene,Birze,True,,470.65042304992676,42
+section,Birze,Gulbene,True,,470.65042304992676,42
+section,LV · 434,Varakļāni,True,,723.4831762313843,63
+section,Varakļāni,LV · 434,True,,723.4831762313843,63
+section,Stirniene,LV · 434,True,,730.558952331543,64
+section,LV · 434,Stirniene,True,,730.5589532852173,64
+section,Birze,Pūriņi,True,,355.9211311340332,32
+section,Pūriņi,Birze,True,,355.9211311340332,32
+section,Pūriņi,Stāmeriene,True,,634.2498645782471,56
+section,Stāmeriene,Pūriņi,True,,634.2498655319214,56
+section,LV · 435,Aglona,True,,682.8342790603638,59
+section,Aglona,LV · 435,True,,682.8342790603638,59
+section,LV · 436,LV · 435,True,,697.7821645736694,61
+section,LV · 435,LV · 436,True,,697.7821626663208,61
+section,Višķi,LV · 436,True,,724.011661529541,64
+section,LV · 436,Višķi,True,,724.011664390564,64
+section,Stāmeriene,Kalniena,True,,667.6787004470825,58
+section,Kalniena,Stāmeriene,True,,667.6787023544312,58
+section,LV · 437,Viļāni,True,,947.260908126831,81
+section,Viļāni,LV · 437,True,,947.260908126831,81
+section,Varakļāni,LV · 437,True,,953.2356033325195,83
+section,LV · 437,Varakļāni,True,,953.2356042861938,83
+section,Kalniena,Dunduri,True,,605.6273126602173,53
+section,Dunduri,Kalniena,True,,605.6273126602173,53
+section,Dunduri,Paparde,True,,331.9558620452881,29
+section,Paparde,Dunduri,True,,331.9558620452881,29
+section,Umernieki,Paparde,True,,650.1654605865479,55
+section,Paparde,Umernieki,True,,650.1654605865479,55
+section,Vējiņi,Umernieki,True,,315.98184299468994,29
+section,Umernieki,Vējiņi,True,,315.98184394836426,29
+section,Alūksne,LV · 438,True,,314.8172082901001,30
+section,LV · 438,Alūksne,True,,314.81720638275146,30
+section,LV · 438,Vējiņi,True,,374.43647384643555,34
+section,Vējiņi,LV · 438,True,,374.43647289276123,34
+section,LV · 439,Krāce,True,,525.7117185592651,46
+section,Krāce,LV · 439,True,,525.7117176055908,46
+section,LV · 440,LV · 439,True,,537.713041305542,48
+section,LV · 439,LV · 440,True,,537.7130422592163,48
+section,LV · 441,LV · 440,True,,543.4752626419067,48
+section,LV · 440,LV · 441,True,,543.4752645492554,48
+section,Aglona,LV · 441,True,,536.8320331573486,48
+section,LV · 441,Aglona,True,,536.8320331573486,48
+section,Krāce,LV · 442,True,,675.3547735214233,58
+section,LV · 442,Krāce,True,,675.3547763824463,58
+section,LV · 443,LV · 442,True,,1101.0996494293213,91
+section,LV · 442,LV · 443,True,,1101.099648475647,91
+section,LV · 443,LV · 444,True,,325.4708595275879,27
+section,LV · 444,LV · 443,True,,325.4708595275879,27
+section,LV · 445,LV · 444,True,,874.5196504592896,72
+section,LV · 444,LV · 445,True,,874.5196514129639,72
+section,LV · 445,Pūpoli,True,,672.4846982955933,57
+section,Pūpoli,LV · 445,True,,672.4846992492676,57
+section,LV · 446,Sakstagals,True,,668.521333694458,58
+section,Sakstagals,LV · 446,True,,668.5213346481323,58
+section,LV · 447,LV · 446,True,,546.3014793395996,49
+section,LV · 446,LV · 447,True,,546.301477432251,49
+section,LV · 448,LV · 447,True,,541.1349821090698,48
+section,LV · 447,LV · 448,True,,541.1349821090698,48
+section,Viļāni,LV · 448,True,,659.5535335540771,58
+section,LV · 448,Viļāni,True,,659.5535335540771,58
+section,Pūpoli,LV · 449,True,,446.7984857559204,39
+section,LV · 449,Pūpoli,True,,446.79848766326904,39
+section,LV · 450,LV · 449,True,,898.0191316604614,74
+section,LV · 449,LV · 450,True,,898.0191297531128,74
+section,LV · 450,Rēzekne 1,True,,712.9810400009155,59
+section,Rēzekne 1,LV · 450,True,,712.9810400009155,59
+section,Rēzekne-2,Rēzekne 1,True,,883.9701828956604,76
+section,Rēzekne 1,Rēzekne-2,True,,883.9701828956604,76
+section,Burzava,LV · 451,True,,519.4871606826782,45
+section,LV · 451,Burzava,True,,519.4871606826782,45
+section,LV · 451,Ilzēni,True,,526.8449792861938,46
+section,Ilzēni,LV · 451,True,,526.8449802398682,46
+section,LV · 452,Rēzekne-2,True,,890.8615560531616,80
+section,Rēzekne-2,LV · 452,True,,890.8615560531616,80
+section,LV · 453,LV · 452,True,,661.5864543914795,58
+section,LV · 452,LV · 453,True,,661.5864553451538,58
+section,Sakstagals,LV · 453,True,,650.925784111023,58
+section,LV · 453,Sakstagals,True,,650.92578125,58
+section,LV · 454,Rēzekne-2,True,,476.7039361000061,43
+section,Rēzekne-2,LV · 454,True,,476.7039370536804,43
+section,LV · 455,LV · 454,True,,192.61798477172852,19
+section,LV · 454,LV · 455,True,,192.61798477172852,19
+section,Burzava,LV · 455,True,,721.4459743499756,62
+section,LV · 455,Burzava,True,,721.4459762573242,62
+section,Rēzekne-2,LV · 456,True,,701.659182548523,64
+section,LV · 456,Rēzekne-2,True,,701.6591806411743,64
+section,LV · 456,Taudejāņi,True,,422.81610012054443,38
+section,Taudejāņi,LV · 456,True,,422.81610012054443,38
+section,Ilzēni,LV · 457,True,,729.9827451705933,64
+section,LV · 457,Ilzēni,True,,729.9827451705933,64
+section,LV · 457,Mežvidi,True,,727.897500038147,63
+section,Mežvidi,LV · 457,True,,727.897500038147,63
+section,Taudejāņi,Cirma,True,,886.6086921691895,77
+section,Cirma,Taudejāņi,True,,886.6086912155151,77
+section,Mežvidi,LV · 458,True,,558.3068199157715,50
+section,LV · 458,Mežvidi,True,,558.3068208694458,50
+section,LV · 458,Pureņi,True,,559.7864656448364,49
+section,Pureņi,LV · 458,True,,559.7864646911621,49
+section,LV · 459,Indra,True,,575.1069965362549,50
+section,Indra,LV · 459,True,,575.1069965362549,50
+section,LV · 460,LV · 459,True,,567.6317758560181,50
+section,LV · 459,LV · 460,True,,567.6317768096924,50
+section,LV · 461,LV · 460,True,,575.9071426391602,51
+section,LV · 460,LV · 461,True,,575.9071426391602,51
+section,LV · 462,LV · 461,True,,562.6952095031738,50
+section,LV · 461,LV · 462,True,,562.6952104568481,50
+section,LV · 463,LV · 462,True,,568.4659805297852,50
+section,LV · 462,LV · 463,True,,568.4659795761108,50
+section,LV · 464,LV · 463,True,,568.1485424041748,50
+section,LV · 463,LV · 464,True,,568.1485433578491,50
+section,LV · 465,LV · 464,True,,738.5607538223267,65
+section,LV · 464,LV · 465,True,,738.5607538223267,65
+section,Krāslava,LV · 465,True,,387.5748291015625,36
+section,LV · 465,Krāslava,True,,387.5748291015625,36
+section,Indra,LV · 466,True,,568.1254568099976,51
+section,LV · 466,Indra,True,,568.1254568099976,51
+section,LV · 466,Robeža 1,True,,579.3927803039551,51
+section,Robeža 1,LV · 466,True,,579.3927812576294,51
+section,Pureņi,LV · 467,True,,705.2441272735596,62
+section,LV · 467,Pureņi,True,,705.2441282272339,62
+section,LV · 467,Kārsava,True,,570.1273317337036,50
+section,Kārsava,LV · 467,True,,570.1273317337036,50
+section,LV · 468,Ludza,True,,576.4121675491333,50
+section,Ludza,LV · 468,True,,576.4121675491333,50
+section,LV · 469,LV · 468,True,,580.0718030929565,51
+section,LV · 468,LV · 469,True,,580.0718030929565,51
+section,Cirma,LV · 469,True,,937.8642406463623,82
+section,LV · 469,Cirma,True,,937.8642406463623,82
+section,Robeža 6,LV · 470,True,,571.2179660797119,49
+section,LV · 470,Robeža 6,True,,571.2179651260376,49
+section,Kārsava,LV · 470,True,,349.8925542831421,31
+section,LV · 470,Kārsava,True,,349.8925542831421,31
+section,LV · 471,Istalsna,True,,339.36628913879395,31
+section,Istalsna,LV · 471,True,,339.36629009246826,31
+section,LV · 472,LV · 471,True,,488.4515542984009,40
+section,LV · 471,LV · 472,True,,488.45155334472656,40
+section,Ludza,LV · 472,True,,685.4502458572388,60
+section,LV · 472,Ludza,True,,685.4502487182617,60
+section,LV · 473,Nerza,True,,810.9926099777222,70
+section,Nerza,LV · 473,True,,810.9926099777222,70
+section,LV · 474,LV · 473,True,,455.8313932418823,41
+section,LV · 473,LV · 474,True,,455.83139419555664,41
+section,Istalsna,LV · 474,True,,394.5652198791504,36
+section,LV · 474,Istalsna,True,,394.5652198791504,36
+section,Nerza,Briģi,True,,1042.7138605117798,90
+section,Briģi,Nerza,True,,1042.713861465454,90
+section,LV · 475,Zilupe,True,,398.45400047302246,36
+section,Zilupe,LV · 475,True,,398.4540014266968,36
+section,Briģi,LV · 475,True,,402.34650802612305,37
+section,LV · 475,Briģi,True,,402.34650897979736,37
+section,Zilupe,Robeža 2,True,,613.4055547714233,54
+section,Robeža 2,Zilupe,True,,613.405553817749,54
+journey,Rīga Centrālā,524. kilometrs,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,524. kilometrs,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Acone,True,,2152.5747680664062,196
+journey,Acone,Rīga Centrālā,True,,2152.5747718811035,196
+journey,Rīga Centrālā,Aglona,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Aglona,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Aizkraukle,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Aizkraukle,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Alotene,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Alotene,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Alūksne,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Alūksne,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Asari,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Asari,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Atašiene,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Atašiene,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Babīte,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Babīte,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Bieriņi/Bērnu slimnīca,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Bieriņi/Bērnu slimnīca,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Biksti,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Biksti,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Birze,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Birze,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,"Biznesa augstskola ""Turība""",False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,"Biznesa augstskola ""Turība""",Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Bolderāja,True,,2182.497537612915,200
+journey,Bolderāja,Rīga Centrālā,True,,2182.497540473938,200
+journey,Rīga Centrālā,Bolderāja II,True,,1856.632227897644,170
+journey,Bolderāja II,Rīga Centrālā,True,,1856.632230758667,170
+journey,Rīga Centrālā,Kārsava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Kārsava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Brasa,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Brasa,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Brenguļi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Brenguļi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Briģi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Briģi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Bulduri,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Bulduri,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Burzava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Burzava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Bāle,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Bāle,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Bēne,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Bēne,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Carnikava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Carnikava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Cena,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Cena,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Cesvaine,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Cesvaine,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ciemupe,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ciemupe,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Cirma,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Cirma,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Cukurfabrika,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Cukurfabrika,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Cēsis,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Cēsis,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Dalbe,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Dalbe,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Dauderi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Dauderi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Daudzeva,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Daudzeva,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Daugava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Daugava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Daugavpils,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Daugavpils,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Daugmale,True,,1278.8497867584229,120
+journey,Daugmale,Rīga Centrālā,True,,1278.8497896194458,120
+journey,Rīga Centrālā,Depo,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Depo,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Dobele,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Dobele,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Dole,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Dole,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Dubulti,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Dubulti,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Dunduri,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Dunduri,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Dzintari,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Dzintari,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Dārziņi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Dārziņi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Džūkste,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Džūkste,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Egļupe,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Egļupe,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Elkšķene,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Elkšķene,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Gaisma,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Gaisma,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Garciems,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Garciems,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Garkalne,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Garkalne,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Garoza,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Garoza,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Garupe,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Garupe,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Gauja,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Gauja,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Glūda,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Glūda,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Gulbene,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Gulbene,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Iecava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Iecava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ieriķi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ieriķi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ikšķile,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ikšķile,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ilzēni,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ilzēni,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Imanta,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Imanta,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Indra,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Indra,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Inčukalns,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Inčukalns,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Inčupe,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Inčupe,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Istalsna,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Istalsna,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Iļģuciema Kravas stacija,True,,1663.234049797058,153
+journey,Iļģuciema Kravas stacija,Rīga Centrālā,True,,1663.234052658081,153
+journey,Rīga Centrālā,Iļģuciems,True,,1269.7305459976196,114
+journey,Iļģuciems,Rīga Centrālā,True,,1269.7305479049683,114
+journey,Rīga Centrālā,Jaundubulti,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Jaundubulti,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Jaungulbene,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Jaungulbene,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Jaunkalsnava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Jaunkalsnava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Jaunogre,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Jaunogre,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Jaunolaine,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Jaunolaine,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Jelgava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Jelgava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Jelgava-2,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Jelgava-2,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Jersika,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Jersika,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Jugla,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Jugla,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Jumprava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Jumprava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Jāņamuiža,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Jāņamuiža,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Jāņavārti,True,,857.1891670227051,79
+journey,Jāņavārti,Rīga Centrālā,True,,857.1891708374023,79
+journey,Rīga Centrālā,Kaibala,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Kaibala,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Kalngale,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Kalngale,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Kalniena,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Kalniena,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Muzejs,Kalns,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Kalns,Muzejs,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Kalsnava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Kalsnava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Kandava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Kandava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Koknese,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Koknese,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Krievupe,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Krievupe,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Krustpils,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Krustpils,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Krāce,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Krāce,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Krāslava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Krāslava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Kūdra,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Kūdra,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Kūkas,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Kūkas,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Lielupe,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Lielupe,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Lielvārde,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Lielvārde,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Liepāja,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Liepāja,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Lilaste,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Lilaste,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Lode,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Lode,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ludza,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ludza,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Lugaži,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Lugaži,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Lāčplēsis,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Lāčplēsis,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Lāčupe,True,,1490.312494277954,135
+journey,Lāčupe,Rīga Centrālā,True,,1490.312497138977,135
+journey,Rīga Centrālā,Līgatne,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Līgatne,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Līksna,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Līksna,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Līvbērze,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Līvbērze,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Līvāni,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Līvāni,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Līči,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Līči,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Madona,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Madona,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Majori,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Majori,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Mangaļi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Mangaļi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Medemciems,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Medemciems,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Meitene,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Meitene,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Melluži,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Melluži,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Melturi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Melturi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Menta,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Menta,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Mežvidi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Mežvidi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Mežāre,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Mežāre,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Milzkalne,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Milzkalne,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Misa,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Misa,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Muldakmens,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Muldakmens,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Mārciena,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Mārciena,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Naujene,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Naujene,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Nerza,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Nerza,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Nīcgale,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Nīcgale,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ogre,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ogre,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Olaine,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Olaine,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ozolnieki,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ozolnieki,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Pabaži,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Pabaži,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Paparde,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Paparde,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Muzejs,Pludmale,True,,289.99806356430054,25
+journey,Pludmale,Muzejs,True,,289.99806356430054,25
+journey,Rīga Centrālā,Priedaine,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Priedaine,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Muzejs,Priedes,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Priedes,Muzejs,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Pumpuri,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Pumpuri,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Pureņi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Pureņi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Pārogre,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Pārogre,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Pļaviņas,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Pļaviņas,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Pūpoli,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Pūpoli,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Pūre,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Pūre,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Pūriņi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Pūriņi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Rumbula,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rumbula,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Rēzekne 1,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rēzekne 1,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Rēzekne-2,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rēzekne-2,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Rīga-Preču,True,,1297.452847480774,122
+journey,Rīga-Preču,Rīga Centrālā,True,,1297.4528512954712,122
+journey,Rīga Centrālā,Sabile,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Sabile,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Sakstagals,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Sakstagals,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Salaspils,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Salaspils,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Saldus,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Saldus,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Sarkandaugava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Sarkandaugava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Saule,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Saule,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Saulkalne,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Saulkalne,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Saulkrasti,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Saulkrasti,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Saurieši,True,,2821.4658002853394,255
+journey,Saurieši,Rīga Centrālā,True,,2821.465805053711,255
+journey,Rīga Centrālā,Sece,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Sece,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Sigulda,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Sigulda,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Skrunda,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Skrunda,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Skrīveri,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Skrīveri,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Skulte,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Skulte,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Slampe,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Slampe,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Sloka,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Sloka,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Smārde,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Smārde,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Spāre,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Spāre,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Stende,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Stende,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Stirniene,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Stirniene,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Strenči,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Strenči,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Stāmeriene,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Stāmeriene,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Sēlpils,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Sēlpils,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Taudejāņi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Taudejāņi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Taurkalne,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Taurkalne,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Torņakalns,True,,399.89961433410645,35
+journey,Torņakalns,Rīga Centrālā,True,,399.8996162414551,35
+journey,Rīga Centrālā,Trepe,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Trepe,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Tukums I,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Tukums I,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Tukums II,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Tukums II,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Tīraine,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Tīraine,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ugāle,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ugāle,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Umernieki,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Umernieki,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Usma,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Usma,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Vabole,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Vabole,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Vagonu parks,True,,369.0523805618286,32
+journey,Vagonu parks,Rīga Centrālā,True,,369.05238246917725,32
+journey,Rīga Centrālā,Vaivari,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Vaivari,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Valmiera,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Valmiera,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Vangaži,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Vangaži,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Varakļāni,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Varakļāni,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Vecdaugava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Vecdaugava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Vecumnieki,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Vecumnieki,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Vecāķi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Vecāķi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ventspils II,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ventspils II,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ventspils-1,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ventspils-1,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Veseta,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Veseta,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Viļāni,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Viļāni,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Višķi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Višķi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Vējiņi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Vējiņi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Zasulauks,True,,950.5051126480103,86
+journey,Zasulauks,Rīga Centrālā,True,,950.5051145553589,86
+journey,Rīga Centrālā,Zaļumi,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Zaļumi,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Zemitāni,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Zemitāni,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ziemeļblāzma,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ziemeļblāzma,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Zilupe,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Zilupe,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Zolitūde,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Zolitūde,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Zvejniekciems,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Zvejniekciems,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Zvāre,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Zvāre,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Zālīte,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Zālīte,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Āraiši,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Āraiši,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Čiekurkalns,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Čiekurkalns,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ķegums,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ķegums,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ķemeri,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ķemeri,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Ķīšupe,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Ķīšupe,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Šmerlis,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Šmerlis,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Rīga Centrālā,Šķirotava,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+journey,Šķirotava,Rīga Centrālā,False,"no way to the goal (dead ends, gauge, or reversing needed)",,
+leg,524. kilometrs,Zaļumi,True,,1157.700493812561,102
+leg,Zaļumi,524. kilometrs,True,,1157.7004947662354,102
+leg,Aglona,LV · 442,True,,2826.5213680267334,246
+leg,LV · 442,Aglona,True,,2826.521372795105,246
+leg,Aizkraukle,Cukurfabrika,True,,32736.169617652893,2848
+leg,Cukurfabrika,Aizkraukle,True,,32736.16960811615,2848
+leg,Alotene,Cukurfabrika,True,,29167.895265579224,2537
+leg,Cukurfabrika,Alotene,True,,29167.89525794983,2537
+leg,Alūksne,Paparde,True,,1670.2700634002686,149
+leg,Paparde,Alūksne,True,,1670.27006149292,149
+leg,Atašiene,Cukurfabrika,True,,30831.97474002838,2669
+leg,Cukurfabrika,Atašiene,True,,30831.97473049164,2669
+leg,Birze,LV · 431,True,,1109.3912134170532,97
+leg,LV · 431,Birze,True,,1109.3912134170532,97
+leg,"Biznesa augstskola ""Turība""",Torņakalns,True,,592.5221672058105,53
+leg,Torņakalns,"Biznesa augstskola ""Turība""",True,,592.5221672058105,53
+leg,Briģi,Cukurfabrika,True,,49943.52425289154,4337
+leg,Cukurfabrika,Briģi,True,,49943.52424621582,4337
+leg,Burzava,Cukurfabrika,True,,43028.57246923447,3736
+leg,Cukurfabrika,Burzava,True,,43028.57246732712,3736
+leg,Burzava,Ilzēni,True,,1046.332139968872,90
+leg,Ilzēni,Burzava,True,,1046.3321409225464,90
+leg,Burzava,Kārsava,True,,4919.980746269226,428
+leg,Kārsava,Burzava,True,,4919.980748176575,428
+leg,Burzava,Mežvidi,True,,2511.64692401886,217
+leg,Mežvidi,Burzava,True,,2511.646924972534,217
+leg,Burzava,Pureņi,True,,3637.1747484207153,316
+leg,Pureņi,Burzava,True,,3637.1747493743896,316
+leg,Cena,Medemciems,True,,3138.737223625183,277
+leg,Medemciems,Cena,True,,3138.737222671509,277
+leg,Cesvaine,Jaungulbene,True,,3430.7486715316772,300
+leg,Jaungulbene,Cesvaine,True,,3430.748670578003,300
+leg,Cesvaine,LV · 382,True,,1425.283459663391,120
+leg,LV · 382,Cesvaine,True,,1425.283459663391,120
+leg,Ciemupe,Cukurfabrika,True,,40000.88060379028,3480
+leg,Cukurfabrika,Ciemupe,True,,40000.88059425354,3480
+leg,Cirma,Cukurfabrika,True,,43587.19763088226,3784
+leg,Cukurfabrika,Cirma,True,,43587.197628974915,3784
+leg,Cukurfabrika,Daudzeva,True,,17557.640511512756,1519
+leg,Daudzeva,Cukurfabrika,True,,17557.64051437378,1519
+leg,Cukurfabrika,Daugava,True,,22900.03862762451,1983
+leg,Daugava,Cukurfabrika,True,,22900.038632392883,1983
+leg,Cukurfabrika,Daugavpils,True,,36808.37390756607,3194
+leg,Daugavpils,Cukurfabrika,True,,36808.373917102814,3194
+leg,Cukurfabrika,Garoza,True,,2926.0806789398193,249
+leg,Garoza,Cukurfabrika,True,,2926.0806798934937,249
+leg,Cukurfabrika,Iecava,True,,6123.418394088745,528
+leg,Iecava,Cukurfabrika,True,,6123.418397903442,528
+leg,Cukurfabrika,Istalsna,True,,47224.55208492279,4100
+leg,Istalsna,Cukurfabrika,True,,47224.55208969116,4100
+leg,Cukurfabrika,Jersika,True,,30576.934591293335,2648
+leg,Jersika,Cukurfabrika,True,,30576.93459892273,2648
+leg,Cukurfabrika,Jumprava,True,,36227.463517189026,3150
+leg,Jumprava,Cukurfabrika,True,,36227.463523864746,3150
+leg,Cukurfabrika,Kaibala,True,,37155.14963436127,3230
+leg,Kaibala,Cukurfabrika,True,,37155.149642944336,3230
+leg,Cukurfabrika,Koknese,True,,30802.588042259216,2678
+leg,Koknese,Cukurfabrika,True,,30802.58804988861,2678
+leg,Cukurfabrika,Krustpils,True,,24748.039187431335,2144
+leg,Krustpils,Cukurfabrika,True,,24748.039194107056,2144
+leg,Cukurfabrika,Kūkas,True,,26936.095852851868,2335
+leg,Kūkas,Cukurfabrika,True,,26936.095860481262,2335
+leg,Cukurfabrika,Lielvārde,True,,38076.84482765198,3310
+leg,Lielvārde,Cukurfabrika,True,,38076.84483623505,3310
+leg,Cukurfabrika,Ludza,True,,45688.980379104614,3966
+leg,Ludza,Cukurfabrika,True,,45688.98038101196,3966
+leg,Cukurfabrika,Lāčplēsis,True,,12464.668871879578,1076
+leg,Lāčplēsis,Cukurfabrika,True,,12464.668877601624,1076
+leg,Cukurfabrika,Līksna,True,,35021.14213132858,3037
+leg,Līksna,Cukurfabrika,True,,35021.142142772675,3037
+leg,Cukurfabrika,Līvāni,True,,29307.16653251648,2539
+leg,Līvāni,Cukurfabrika,True,,29307.166542053223,2539
+leg,Cukurfabrika,Medemciems,True,,4179.584547996521,368
+leg,Medemciems,Cukurfabrika,True,,4179.584546089172,368
+leg,Cukurfabrika,Menta,True,,15879.274020195007,1374
+leg,Menta,Cukurfabrika,True,,15879.274022102356,1374
+leg,Cukurfabrika,Mežāre,True,,29079.445684432983,2518
+leg,Mežāre,Cukurfabrika,True,,29079.445692062378,2518
+leg,Cukurfabrika,Misa,True,,7961.363662719727,687
+leg,Misa,Cukurfabrika,True,,7961.363667488098,687
+leg,Cukurfabrika,Muldakmens,True,,33491.31563091278,2914
+leg,Muldakmens,Cukurfabrika,True,,33491.315640449524,2914
+leg,Cukurfabrika,Nerza,True,,48893.37584686279,4246
+leg,Nerza,Cukurfabrika,True,,48893.37585258484,4246
+leg,Cukurfabrika,Nīcgale,True,,32944.849165439606,2854
+leg,Nīcgale,Cukurfabrika,True,,32944.84917497635,2854
+leg,Cukurfabrika,Pārogre,True,,40560.58526325226,3530
+leg,Pārogre,Cukurfabrika,True,,40560.585272789,3530
+leg,Cukurfabrika,Pļaviņas,True,,27626.361760139465,2402
+leg,Pļaviņas,Cukurfabrika,True,,27626.361768722534,2402
+leg,Cukurfabrika,Rēzekne 1,True,,42425.774752140045,3680
+leg,Rēzekne 1,Cukurfabrika,True,,42425.77475690842,3680
+leg,Cukurfabrika,Rēzekne-2,True,,41475.2418422699,3595
+leg,Rēzekne-2,Cukurfabrika,True,,41475.24184703827,3595
+leg,Cukurfabrika,Sakstagals,True,,39264.433508872986,3400
+leg,Sakstagals,Cukurfabrika,True,,39264.433515548706,3400
+leg,Cukurfabrika,Sece,True,,18945.02735519409,1640
+leg,Sece,Cukurfabrika,True,,18945.02735900879,1640
+leg,Cukurfabrika,Skrīveri,True,,34442.08733654022,2996
+leg,Skrīveri,Cukurfabrika,True,,34442.08734512329,2996
+leg,Cukurfabrika,Stirniene,True,,33472.07992362976,2898
+leg,Stirniene,Cukurfabrika,True,,33472.07992935181,2898
+leg,Cukurfabrika,Sēlpils,True,,21739.407861709595,1881
+leg,Sēlpils,Cukurfabrika,True,,21739.407865524292,1881
+leg,Cukurfabrika,Taudejāņi,True,,42693.15439796448,3706
+leg,Taudejāņi,Cukurfabrika,True,,42693.1544008255,3706
+leg,Cukurfabrika,Taurkalne,True,,14084.403008460999,1216
+leg,Taurkalne,Cukurfabrika,True,,14084.403012275696,1216
+leg,Cukurfabrika,Trepe,True,,27565.511379241943,2386
+leg,Trepe,Cukurfabrika,True,,27565.511387825012,2386
+leg,Cukurfabrika,Vabole,True,,34538.26023721695,2994
+leg,Vabole,Cukurfabrika,True,,34538.26024866104,2994
+leg,Cukurfabrika,Varakļāni,True,,34933.556591033936,3025
+leg,Varakļāni,Cukurfabrika,True,,34933.556597709656,3025
+leg,Cukurfabrika,Vecumnieki,True,,9560.886536598206,825
+leg,Vecumnieki,Cukurfabrika,True,,9560.886541366577,825
+leg,Cukurfabrika,Viļāni,True,,36841.487641334534,3189
+leg,Viļāni,Cukurfabrika,True,,36841.48764896393,3189
+leg,Cukurfabrika,Zilupe,True,,50751.75929355621,4410
+leg,Zilupe,Cukurfabrika,True,,50751.75930213928,4410
+leg,Cukurfabrika,Zālīte,True,,4392.941651344299,377
+leg,Zālīte,Cukurfabrika,True,,4392.941651344299,377
+leg,Cukurfabrika,Ķegums,True,,39054.01856327057,3396
+leg,Ķegums,Cukurfabrika,True,,39054.01857280731,3396
+leg,Dalbe,Medemciems,True,,2502.747386932373,221
+leg,Medemciems,Dalbe,True,,2502.7473859786987,221
+leg,Dunduri,LV · 431,True,,3402.6063804626465,300
+leg,LV · 431,Dunduri,True,,3402.6063776016235,300
+leg,Indra,Zaļumi,True,,12011.43539237976,1047
+leg,Zaļumi,Indra,True,,12011.435390472412,1047
+leg,Jaungulbene,LV · 432,True,,1185.013279914856,102
+leg,LV · 432,Jaungulbene,True,,1185.013279914856,102
+leg,Jaunolaine,Medemciems,True,,1034.3372478485107,90
+leg,Medemciems,Jaunolaine,True,,1034.3372478485107,90
+leg,Kalniena,LV · 431,True,,2789.5445289611816,246
+leg,LV · 431,Kalniena,True,,2789.5445261001587,246
+leg,Kalsnava,Mārciena,True,,1027.359335899353,89
+leg,Mārciena,Kalsnava,True,,1027.3593349456787,89
+leg,Krāslava,Zaļumi,True,,7459.9096212387085,651
+leg,Zaļumi,Krāslava,True,,7459.9096212387085,651
+leg,LV · 354,LV · 357,True,,1568.810308456421,135
+leg,LV · 357,LV · 354,True,,1568.8103122711182,135
+leg,LV · 357,Veseta,True,,3820.351354598999,326
+leg,Veseta,LV · 357,True,,3820.3513507843018,326
+leg,LV · 374,Madona,True,,894.0024175643921,78
+leg,Madona,LV · 374,True,,894.0024194717407,78
+leg,LV · 382,Madona,True,,994.8711271286011,87
+leg,Madona,LV · 382,True,,994.8711261749268,87
+leg,LV · 431,Paparde,True,,3741.996778488159,330
+leg,Paparde,LV · 431,True,,3741.996781349182,330
+leg,LV · 431,Pūriņi,True,,1472.746883392334,130
+leg,Pūriņi,LV · 431,True,,1472.746883392334,130
+leg,LV · 431,Stāmeriene,True,,2114.4312868118286,187
+leg,Stāmeriene,LV · 431,True,,2114.431287765503,187
+leg,LV · 442,Višķi,True,,4938.584017753601,429
+leg,Višķi,LV · 442,True,,4938.584012031555,429
+leg,LV · 442,Zaļumi,True,,6669.534043312073,581
+leg,Zaļumi,LV · 442,True,,6669.534035682678,581
+leg,Medemciems,Olaine,True,,1525.97620677948,134
+leg,Olaine,Medemciems,True,,1525.97620677948,134
+leg,Medemciems,Ozolnieki,True,,3548.103561401367,314
+leg,Ozolnieki,Medemciems,True,,3548.1035623550415,314
+leg,Medemciems,Torņakalns,True,,1487.5213642120361,132
+leg,Torņakalns,Medemciems,True,,1487.5213651657104,132
+leg,Naujene,Zaļumi,True,,3051.2142362594604,266
+leg,Zaļumi,Naujene,True,,3051.214238166809,266
+leg,Paparde,Vējiņi,True,,973.5818433761597,85
+leg,Vējiņi,Paparde,True,,973.5818424224854,85
+leg,Torņakalns,Tīraine,True,,835.0516328811646,76
+leg,Tīraine,Torņakalns,True,,835.0516328811646,76

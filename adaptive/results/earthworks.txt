@@ -1,0 +1,9 @@
+Mapped ridge tunnel length=160.0 matched=160 native=160 deep=160 peak=20.0 roof=8 rejected=False
+ridge 401 blocks, 34 nodes, grade 1:30, radius 32, ground 125, cutting 0, tunnel 161, embankment 115, trestle 0, A* 19819, 1 chords
+Mapped shallow tunnel length=160.0 matched=160 native=0 deep=0 peak=1.0 roof=8 rejected=False
+shallow 401 blocks, 34 nodes, grade 1:30, radius 32, ground 193, cutting 160, tunnel 0, embankment 48, trestle 0, A* 159, 1 chords
+Mapped gully bridge length=160.0 matched=160 native=160 deep=0 peak=0.0 roof=8 rejected=False
+gully 401 blocks, 34 nodes, grade 1:30, radius 32, ground 208, cutting 32, tunnel 0, embankment 1, trestle 160, A* 2057, 1 chords
+Mapped water bridge length=160.0 matched=160 native=160 deep=0 peak=0.0 roof=8 rejected=False
+water 401 blocks, 34 nodes, grade 1:30, radius 32, ground 180, cutting 0, tunnel 0, embankment 60, trestle 161, A* 15615, 2 chords
+limited no route with tunnels of at most 30 blocks (no route found)

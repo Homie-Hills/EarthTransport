@@ -1,0 +1,154 @@
+{
+  "profile": "WestTerrainAutoHighE",
+  "finalBuild": true,
+  "testedZipSHA256": "30efeb62e42b29ff8ae33de8da72ecb5950beaa2ef62923bf395dbd77ebd4525",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "EC · C79 > Hoja Blanca",
+    "EC · C84 > EC · C85",
+    "Balana > Kadugannawa",
+    "Mettlach > Besseringen (Saar)",
+    "Hall's Creek > Rinadeena"
+  ],
+  "scale": 10,
+  "status": "0 pending, 13 placed, 2 unsuccessful this session. EC · C85 Rejected / EC · C84 – EC · C85 Skipped",
+  "routes": [
+    "/etroute EC · C79 > Hoja Blanca | EC · C79 → Hoja Blanca · direct · 211 blocks",
+    "/etroute Hoja Blanca > EC · C79 | Hoja Blanca → EC · C79 · direct · 211 blocks",
+    "/etroute EC · C84 > EC · C85 | Both endpoints must be built first.",
+    "/etroute EC · C85 > EC · C84 | Both endpoints must be built first.",
+    "/etroute Balana > Kadugannawa | Balana → Kadugannawa · direct · 401 blocks",
+    "/etroute Kadugannawa > Balana | Kadugannawa → Balana · direct · 401 blocks",
+    "/etroute Mettlach > Besseringen (Saar) | Mettlach → Besseringen (Saar) · direct · 241 blocks",
+    "/etroute Besseringen (Saar) > Mettlach | Besseringen (Saar) → Mettlach · direct · 241 blocks",
+    "/etroute Hall's Creek > Rinadeena | Hall's Creek → Rinadeena · direct · 245 blocks",
+    "/etroute Rinadeena > Hall's Creek | Rinadeena → Hall's Creek · direct · 245 blocks"
+  ],
+  "fields": [],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 170,
+  "sections": {
+    "l8001764_8001764_8001684": {
+      "mappedTrials": [
+        "tunnel length=12.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=19.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=12.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=31.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=9.8 matched=13 native=0 deep=0 peak=1.1 roof=8 rejected=False",
+        "tunnel length=23.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=7.6 max=19.6 blocks",
+      "length": 164,
+      "tunnel": 0,
+      "trestle": 36,
+      "hosts": 10,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001874_8001874_8001877": {
+      "mappedTrials": [
+        "tunnel length=30.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=20.4 max=40.0 blocks",
+      "length": 339,
+      "tunnel": 235,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 6,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n4012695_4012695_4013999": {
+      "mappedTrials": [
+        "tunnel length=119.8 matched=121 native=72 deep=50 peak=9.2 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=3.5 max=8.9 blocks",
+      "length": 145,
+      "tunnel": 72,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 6,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000261_8000261_8000270": {
+      "route": "fallback mean=28.1 max=56.4 blocks",
+      "length": 149,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "Mettlach",
+      "to": "Besseringen (Saar)",
+      "projectedGuideLength": 227.47,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        2.56,
+        7.98,
+        8.41
+      ]
+    },
+    {
+      "from": "Hall's Creek",
+      "to": "Rinadeena",
+      "projectedGuideLength": 278.07,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        29.13,
+        53.03,
+        55.65
+      ]
+    },
+    {
+      "from": "EC · C79",
+      "to": "Hoja Blanca",
+      "projectedGuideLength": 309.6,
+      "nodes": 13,
+      "median_p95_max_blocks": [
+        9.09,
+        12.9,
+        15.18
+      ]
+    },
+    {
+      "from": "Balana",
+      "to": "Kadugannawa",
+      "projectedGuideLength": 446.0,
+      "nodes": 27,
+      "median_p95_max_blocks": [
+        16.45,
+        35.28,
+        38.04
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {
+    "Mettlach": {
+      "sameNodes": true,
+      "sameTrace": true
+    }
+  },
+  "seed": 715191,
+  "decisions": [
+    "Mountain s8001764_8001764 surveyed 316, grading at 311, floor 111",
+    "Mountain s8001684_8001684 surveyed 304, grading at 305, floor 111",
+    "Mountain s8001767_8001767 surveyed 271, grading at 270, floor 111",
+    "Mountain s8001874_8001874 surveyed 158, grading at 150, floor 110",
+    "Mountain s8001877_8001877 surveyed 165, grading at 157, floor 110",
+    "Mountain s8000261_8000261 surveyed 121, grading at 128, floor 110",
+    "Mountain s8000270_8000270 surveyed 136, grading at 130, floor 111"
+  ]
+}

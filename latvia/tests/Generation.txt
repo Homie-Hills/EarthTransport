@@ -1,0 +1,66 @@
+24.12.2026 14:51:34 [Notification] [EarthTransport] Removed 14 structure groups. Ruined villages off.
+24.12.2026 14:51:34 [Notification] [EarthTransport] Lore dungeons off.
+24.12.2026 14:51:59 [Notification] [EarthTransport] Earth ready. new=True, selected=True, enrolled=False
+24.12.2026 14:51:59 [Notification] [EarthTransport] Latvia ready: 475 sites, 477 sections, 59 airfields.
+24.12.2026 14:52:00 [Notification] [EarthTransport] Story locations off.
+24.12.2026 14:52:11 [Notification] [EarthTransport] Start queue 10. Latvia · 206 stations and stops, 269 intermediate and border sites, 477 links, 59 airfields. Built 0 rail sites, 0 links, 0 airfields. Search with /etfind NAME.
+24.12.2026 14:52:11 [Notification] [LVCheck] Missing key lookups 0/1011
+24.12.2026 14:52:12 [Notification] [EarthTransport] Checking 846,143 at 2167540,368307
+24.12.2026 14:52:29 [Notification] [EarthTransport] 846,143 Placed
+24.12.2026 14:52:30 [Notification] [EarthTransport] Checking s141_141 at 2169230,368020
+24.12.2026 14:52:35 [Notification] [EarthTransport] s141_141 Placed
+24.12.2026 14:52:36 [Notification] [EarthTransport] Checking s177_177 at 2169605,368045
+24.12.2026 14:52:41 [Notification] [EarthTransport] s177_177 Placed
+24.12.2026 14:52:42 [Notification] [EarthTransport] Checking l141_141_177 at 2169417,368032
+24.12.2026 14:52:46 [Notification] [EarthTransport] Route l141_141_177 corridor 20 mean=11.4 max=19.9 blocks
+24.12.2026 14:52:50 [Notification] [EarthTransport] l141_141_177 Placed
+24.12.2026 14:52:51 [Notification] [EarthTransport] Checking s193_193 at 2169606,367811
+24.12.2026 14:52:57 [Notification] [EarthTransport] s193_193 Placed
+24.12.2026 14:52:58 [Notification] [EarthTransport] Checking s177_177 at 2169605,368045
+24.12.2026 14:52:59 [Notification] [EarthTransport] s177_177 Placed
+24.12.2026 14:53:00 [Notification] [EarthTransport] Checking n193_193_177 at 2169605,367928
+24.12.2026 14:53:05 [Notification] [EarthTransport] Route n193_193_177 corridor 20 mean=68.3 max=122.4 blocks
+24.12.2026 14:53:10 [Notification] [EarthTransport] n193_193_177 Placed
+24.12.2026 14:53:11 [Notification] [EarthTransport] Checking s177_177 at 2169605,368045
+24.12.2026 14:53:12 [Notification] [EarthTransport] s177_177 Placed
+24.12.2026 14:53:13 [Notification] [EarthTransport] Checking s77_77 at 2169936,368304
+24.12.2026 14:53:20 [Notification] [EarthTransport] s77_77 Placed
+24.12.2026 14:53:21 [Notification] [EarthTransport] Checking l177_177_77 at 2169770,368174
+24.12.2026 14:53:23 [Notification] [EarthTransport] Route l177_177_77 corridor 36 mean=26.2 max=56.8 blocks
+24.12.2026 14:53:26 [Notification] [EarthTransport] l177_177_77 Placed
+24.12.2026 14:53:27 [Notification] [EarthTransport] Checking 834,145 at 2135517,372902
+24.12.2026 14:53:42 [Notification] [EarthTransport] 834,145 Placed
+24.12.2026 14:53:43 [Notification] [EarthTransport] Checking s171_171 at 2158017,367874
+24.12.2026 14:53:48 [Notification] [EarthTransport] s171_171 Placed
+24.12.2026 14:53:49 [Notification] [EarthTransport] Checking s170_170 at 2158621,367806
+24.12.2026 14:53:53 [Notification] [EarthTransport] s170_170 Placed
+24.12.2026 14:53:55 [Notification] [EarthTransport] Checking l171_171_170 at 2158319,367840
+24.12.2026 14:54:00 [Notification] [EarthTransport] Route l171_171_170 corridor 10 mean=2.5 max=7.0 blocks
+24.12.2026 14:54:04 [Notification] [EarthTransport] l171_171_170 Placed
+24.12.2026 14:54:05 [Notification] [EarthTransport] Checking s390_390 at 2195785,379823
+24.12.2026 14:54:13 [Notification] [EarthTransport] s390_390 Placed
+24.12.2026 14:54:14 [Notification] [EarthTransport] Checking s35_35 at 2196019,379955
+24.12.2026 14:54:18 [Notification] [EarthTransport] s35_35 Placed
+24.12.2026 14:54:19 [Notification] [EarthTransport] Checking l390_390_35 at 2195902,379889
+24.12.2026 14:54:27 [Notification] [EarthTransport] Route l390_390_35 fallback mean=48.9 max=70.3 blocks
+24.12.2026 14:54:31 [Notification] [EarthTransport] l390_390_35 Placed
+24.12.2026 14:54:31 [Notification] [EarthTransport] Queue complete. Latvia · 206 stations and stops, 269 intermediate and border sites, 477 links, 59 airfields. Built 8 rail sites, 5 links, 2 airfields. Search with /etfind NAME.
+24.12.2026 14:54:35 [Notification] [LVCheck] Tukums II -> Tukums I nodes=52 length=604.2 
+24.12.2026 14:54:35 [Notification] [LVCheck] Tukums I -> Tukums II nodes=52 length=604.2 
+24.12.2026 14:54:35 [Notification] [LVCheck] Zemitāni -> Vagonu parks nodes=42 length=498.8 
+24.12.2026 14:54:35 [Notification] [LVCheck] Vagonu parks -> Zemitāni nodes=42 length=498.8 
+24.12.2026 14:54:35 [Notification] [LVCheck] Rīga Centrālā -> Vagonu parks nodes=32 length=369.1 
+24.12.2026 14:54:35 [Notification] [LVCheck] Vagonu parks -> Rīga Centrālā nodes=32 length=369.1 
+24.12.2026 14:54:35 [Notification] [LVCheck] Vagonu parks -> Jāņavārti nodes=46 length=480.7 
+24.12.2026 14:54:35 [Notification] [LVCheck] Jāņavārti -> Vagonu parks nodes=46 length=480.7 
+24.12.2026 14:54:35 [Notification] [LVCheck] LV · 390 -> Daugavpils nodes=27 length=302.2 
+24.12.2026 14:54:35 [Notification] [LVCheck] Daugavpils -> LV · 390 nodes=27 length=302.2 
+24.12.2026 14:54:35 [Notification] [LVCheck] Station Rīga Centrālā placed 2169230,368020
+24.12.2026 14:54:35 [Notification] [LVCheck] Station Vagonu parks placed 2169605,368045
+24.12.2026 14:54:35 [Notification] [LVCheck] Station Zemitāni placed 2169606,367811
+24.12.2026 14:54:35 [Notification] [LVCheck] Station Jāņavārti placed 2169936,368312
+24.12.2026 14:54:35 [Notification] [LVCheck] Station Tukums II placed 2158025,367882
+24.12.2026 14:54:35 [Notification] [LVCheck] Station Tukums I placed 2158629,367806
+24.12.2026 14:54:35 [Notification] [LVCheck] Station LV · 390 placed 2195785,379823
+24.12.2026 14:54:35 [Notification] [LVCheck] Station Daugavpils placed 2196027,379947
+24.12.2026 14:54:35 [Notification] [LVCheck] PASS all ten directions

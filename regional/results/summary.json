@@ -1,0 +1,81 @@
+{
+  "timestamp": "2026-12-26T01:18:52.1748584Z",
+  "generation_complete": true,
+  "graph_nodes": 26269,
+  "registered_nodes": 26269,
+  "named": {
+    "Placed": 207
+  },
+  "support": {
+    "Placed": 269
+  },
+  "sections": {
+    "Placed": 478
+  },
+  "airports": {
+    "Placed": 59
+  },
+  "main": {
+    "total": 203,
+    "named": 203,
+    "components": [
+      203
+    ],
+    "direct_pairs": 20126,
+    "expected": 41006,
+    "hub_return": 141
+  },
+  "museum": {
+    "total": 4,
+    "named": 4,
+    "components": [
+      4
+    ],
+    "direct_pairs": 12,
+    "expected": 12,
+    "hub_return": 4
+  },
+  "checked_links": 478,
+  "reported_gaps": 0,
+  "connected_with_transfers": {
+    "main": 203,
+    "museum": 4
+  },
+  "offsets": {
+    "mean": 19.7,
+    "median": 8.2,
+    "p95": 92.1,
+    "max": 272.0,
+    "within20": 73.4
+  },
+  "named_offsets": {
+    "median": 6.5,
+    "p95": 74.8,
+    "max": 175.6
+  },
+  "native": {
+    "journey": {
+      "passed": 286,
+      "total": 410
+    },
+    "section": {
+      "passed": 956,
+      "total": 956
+    },
+    "leg": {
+      "passed": 142,
+      "total": 142
+    },
+    "both_directions": 478,
+    "reachable_with_changes": 207,
+    "most_changes": 13
+  },
+  "saved_blocks": {
+    "columns": 9783,
+    "checked": 26269,
+    "missing": 0,
+    "in_use": 26269,
+    "missing_in_use": 0,
+    "matching_coordinates": true
+  }
+}

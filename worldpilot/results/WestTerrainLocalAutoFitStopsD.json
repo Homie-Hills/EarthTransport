@@ -1,0 +1,291 @@
+{
+  "profile": "WestTerrainLocalAutoFitStopsD",
+  "finalBuild": true,
+  "testedZipSHA256": "0bd020db7e60900b259c38e6723e7e52416529ddfdd111a39370a37f3793ba24",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "Rinadeena > Hall's Creek",
+    "落馬洲 Lok Ma Chau > HK · C23",
+    "HK · C10 > HK · C9",
+    "Balana > Kadugannawa",
+    "EC · C84 > EC · C85",
+    "Gangoda > Ihalakotte",
+    "Payagala South > Maggona",
+    "LK · C205 > Hatton",
+    "Ախթալա > AM · C31"
+  ],
+  "scale": 10,
+  "status": "0 pending, 27 placed, 0 unsuccessful this session.",
+  "routes": [
+    "/etroute Rinadeena > Hall's Creek | Rinadeena → Hall's Creek · direct · 234 blocks",
+    "/etroute Hall's Creek > Rinadeena | Hall's Creek → Rinadeena · direct · 234 blocks",
+    "/etroute 落馬洲 Lok Ma Chau > HK · C23 | 落馬洲 Lok Ma Chau → HK · C23 · direct · 281 blocks",
+    "/etroute HK · C23 > 落馬洲 Lok Ma Chau | HK · C23 → 落馬洲 Lok Ma Chau · direct · 281 blocks",
+    "/etroute HK · C10 > HK · C9 | HK · C10 → HK · C9 · direct · 317 blocks",
+    "/etroute HK · C9 > HK · C10 | HK · C9 → HK · C10 · direct · 317 blocks",
+    "/etroute Balana > Kadugannawa | Balana → Kadugannawa · direct · 401 blocks",
+    "/etroute Kadugannawa > Balana | Kadugannawa → Balana · direct · 401 blocks",
+    "/etroute EC · C84 > EC · C85 | EC · C84 → EC · C85 · direct · 380 blocks",
+    "/etroute EC · C85 > EC · C84 | EC · C85 → EC · C84 · direct · 380 blocks",
+    "/etroute Gangoda > Ihalakotte | Gangoda → Ihalakotte · direct · 265 blocks",
+    "/etroute Ihalakotte > Gangoda | Ihalakotte → Gangoda · direct · 265 blocks",
+    "/etroute Payagala South > Maggona | Payagala South → Maggona · direct · 160 blocks",
+    "/etroute Maggona > Payagala South | Maggona → Payagala South · direct · 160 blocks",
+    "/etroute LK · C205 > Hatton | LK · C205 → Hatton · direct · 231 blocks",
+    "/etroute Hatton > LK · C205 | Hatton → LK · C205 · direct · 231 blocks",
+    "/etroute Ախթալա > AM · C31 | Ախթալա → AM · C31 · direct · 416 blocks",
+    "/etroute AM · C31 > Ախթալա | AM · C31 → Ախթալա · direct · 416 blocks"
+  ],
+  "fields": [],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 367,
+  "sections": {
+    "n8000261_8000261_8000270": {
+      "route": "fallback mean=31.4 max=56.6 blocks",
+      "length": 138,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000235_8000235_8000252": {
+      "mappedTrials": [
+        "bridge length=207.6 matched=173 native=173 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=96.7 matched=72 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=8.6 max=16.6 blocks",
+      "length": 229,
+      "tunnel": 0,
+      "trestle": 173,
+      "hosts": 42,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000241_8000241_8000242": {
+      "mappedTrials": [
+        "bridge length=55.0 matched=5 native=5 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=28.7 matched=10 native=10 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=55.0 matched=5 native=5 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=28.7 matched=11 native=11 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=4.5 max=19.6 blocks",
+      "length": 229,
+      "tunnel": 0,
+      "trestle": 16,
+      "hosts": 4,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001874_8001874_8001877": {
+      "mappedTrials": [
+        "tunnel length=30.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=20.4 max=40.0 blocks",
+      "length": 339,
+      "tunnel": 235,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 6,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001767_8001767_8001768": {
+      "mappedTrials": [
+        "tunnel length=8.3 matched=8 native=0 deep=0 peak=0.2 roof=8 rejected=False",
+        "tunnel length=84.7 matched=91 native=0 deep=0 peak=6.5 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=5.0 max=15.7 blocks",
+      "length": 333,
+      "tunnel": 0,
+      "trestle": 20,
+      "hosts": 28,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001898_8001898_8001872": {
+      "mappedTrials": [
+        "tunnel length=41.0 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=41.0 matched=32 native=21 deep=21 peak=14.7 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=15.7 max=37.8 blocks",
+      "length": 213,
+      "tunnel": 50,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002039_8002039_8001828": {
+      "route": "corridor 20 mean=17.2 max=23.2 blocks",
+      "length": 96,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002223_8002223_8002055": {
+      "mappedTrials": [
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=17 native=10 deep=10 peak=10.3 roof=8 rejected=False"
+      ],
+      "route": "ridge recovery width=5 lead=16 mean=11.1 max=19.2 blocks",
+      "length": 145,
+      "tunnel": 21,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 4,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000841_8000841_8000941": {
+      "mappedTrials": [
+        "tunnel length=32.8 matched=33 native=0 deep=0 peak=4.4 roof=8 rejected=False",
+        "tunnel length=32.8 matched=29 native=20 deep=20 peak=9.7 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=5.6 max=11.1 blocks",
+      "length": 361,
+      "tunnel": 20,
+      "trestle": 0,
+      "hosts": 12,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "HK · C9",
+      "to": "HK · C10",
+      "projectedGuideLength": 305.28,
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        3.42,
+        8.78,
+        12.4
+      ]
+    },
+    {
+      "from": "落馬洲 Lok Ma Chau",
+      "to": "HK · C23",
+      "projectedGuideLength": 328.26,
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        10.27,
+        16.39,
+        16.69
+      ]
+    },
+    {
+      "from": "Hall's Creek",
+      "to": "Rinadeena",
+      "projectedGuideLength": 278.07,
+      "nodes": 10,
+      "median_p95_max_blocks": [
+        34.29,
+        52.17,
+        55.97
+      ]
+    },
+    {
+      "from": "Ախթալա",
+      "to": "AM · C31",
+      "projectedGuideLength": 363.02,
+      "nodes": 29,
+      "median_p95_max_blocks": [
+        6.6,
+        9.64,
+        9.93
+      ]
+    },
+    {
+      "from": "EC · C84",
+      "to": "EC · C85",
+      "projectedGuideLength": 393.23,
+      "nodes": 27,
+      "median_p95_max_blocks": [
+        4.37,
+        12.47,
+        16.08
+      ]
+    },
+    {
+      "from": "Payagala South",
+      "to": "Maggona",
+      "projectedGuideLength": 196.31,
+      "nodes": 7,
+      "median_p95_max_blocks": [
+        16.24,
+        20.02,
+        20.7
+      ]
+    },
+    {
+      "from": "Gangoda",
+      "to": "Ihalakotte",
+      "projectedGuideLength": 218.33,
+      "nodes": 17,
+      "median_p95_max_blocks": [
+        12.12,
+        35.38,
+        36.42
+      ]
+    },
+    {
+      "from": "Balana",
+      "to": "Kadugannawa",
+      "projectedGuideLength": 446.0,
+      "nodes": 27,
+      "median_p95_max_blocks": [
+        16.45,
+        35.28,
+        38.04
+      ]
+    },
+    {
+      "from": "LK · C205",
+      "to": "Hatton",
+      "projectedGuideLength": 254.56,
+      "nodes": 17,
+      "median_p95_max_blocks": [
+        12.68,
+        18.34,
+        19.11
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {},
+  "seed": 825293,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1",
+    "Mountain s8000270_8000270 surveyed 136, grading at 131, floor 110",
+    "Mountain s8000261_8000261 surveyed 121, grading at 129, floor 110",
+    "Mountain s8000235_8000235 surveyed 111, grading at 114, floor 111",
+    "Viaduct support plan: 622 fitted samples promoted to native trestle",
+    "Mountain s8000241_8000241 surveyed 111, grading at 114, floor 110",
+    "Viaduct support plan: 0 fitted samples promoted to native trestle",
+    "Mountain s8001874_8001874 surveyed 158, grading at 150, floor 110",
+    "Mountain s8001877_8001877 surveyed 165, grading at 157, floor 110",
+    "Mountain s8001767_8001767 surveyed 271, grading at 270, floor 111",
+    "Mountain s8001898_8001898 surveyed 127, grading at 131, floor 110",
+    "Mountain s8001872_8001872 surveyed 133, grading at 134, floor 110",
+    "Mountain s8002055_8002055 surveyed 243, grading at 240, floor 111"
+  ]
+}

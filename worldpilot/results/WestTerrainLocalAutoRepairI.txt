@@ -1,0 +1,4 @@
+27.12.2026 21:46:05 [Notification] [EarthTransport] s8001767_8001767 Placed
+27.12.2026 21:46:13 [Notification] [EarthTransport] s8001768_8001768 Placed
+27.12.2026 21:46:14 [Notification] [EarthTransport] Checking l8001767_8001767_8001768 at 1021997,1027167
+27.12.2026 21:48:16 [Notification] [EarthTransport] Demand failed EC · C84 – EC · C85 station portal unavailable

@@ -1,0 +1,210 @@
+{
+  "revision": "8eb80f87ba5f1dc322e7e89fd0e1e0282c34b242d446655f9f253006a0226944",
+  "scope": "selected",
+  "restart": false,
+  "placed": 2680,
+  "railNodes": 67035,
+  "componentSizes": [
+    1247,
+    4,
+    3
+  ],
+  "selectedLinks": 14,
+  "directionalPasses": 0,
+  "directionalTests": 0,
+  "asymmetricEdges": 0,
+  "missingBlocks": null,
+  "runways": null,
+  "offsetSamples": 909,
+  "offsetBlocks": {
+    "median": 20.66,
+    "p95": 103.29,
+    "maximum": 129.32
+  },
+  "failures": [],
+  "brokenGeometry": [],
+  "links": [
+    {
+      "id": "L1207",
+      "a": "Papiernia",
+      "b": "Papiernia · J",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 18.0,
+        "p95": 34.08,
+        "maximum": 35.81
+      }
+    },
+    {
+      "id": "L1223",
+      "a": "Sokółka",
+      "b": "PL · 50",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 5.05,
+        "p95": 14.56,
+        "maximum": 15.52
+      }
+    },
+    {
+      "id": "L1232",
+      "a": "Białystok",
+      "b": "PL · C1",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 5.68,
+        "p95": 22.65,
+        "maximum": 28.01
+      }
+    },
+    {
+      "id": "L1242",
+      "a": "PL · 37",
+      "b": "Białystok",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 21.99,
+        "p95": 57.46,
+        "maximum": 58.22
+      }
+    },
+    {
+      "id": "L1254",
+      "a": "PL · 49",
+      "b": "PL · 50",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 14.0,
+        "p95": 25.73,
+        "maximum": 26.29
+      }
+    },
+    {
+      "id": "L1255",
+      "a": "PL · 50",
+      "b": "Bufałowo",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 32.22,
+        "p95": 65.07,
+        "maximum": 68.1
+      }
+    },
+    {
+      "id": "L2293",
+      "a": "Białystok Starosielce",
+      "b": "Białystok Zielone Wzgórza",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 101.33,
+        "p95": 128.92,
+        "maximum": 129.32
+      }
+    },
+    {
+      "id": "L2592",
+      "a": "Białystok Zielone Wzgórza",
+      "b": "Białystok",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 40.6,
+        "p95": 90.73,
+        "maximum": 93.16
+      }
+    },
+    {
+      "id": "L2593",
+      "a": "Białystok Zielone Wzgórza",
+      "b": "Białystok Nowe Miasto",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 26.21,
+        "p95": 67.98,
+        "maximum": 72.74
+      }
+    },
+    {
+      "id": "L3762",
+      "a": "Klepacze",
+      "b": "Białystok Zielone Wzgórza",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 21.63,
+        "p95": 30.24,
+        "maximum": 31.2
+      }
+    },
+    {
+      "id": "L4746",
+      "a": "Bufałowo",
+      "b": "PL · C5496",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 18.33,
+        "p95": 24.37,
+        "maximum": 24.61
+      }
+    },
+    {
+      "id": "L5255",
+      "a": "PL · C1",
+      "b": "Białystok Fabryczny",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 6.81,
+        "p95": 10.73,
+        "maximum": 10.83
+      }
+    },
+    {
+      "id": "L5256",
+      "a": "PL · C3",
+      "b": "Papiernia",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 32.67,
+        "p95": 51.4,
+        "maximum": 52.0
+      }
+    },
+    {
+      "id": "L5257",
+      "a": "PL · C4",
+      "b": "PL · C3",
+      "connected": true,
+      "forward": null,
+      "back": null,
+      "offset": {
+        "median": 19.88,
+        "p95": 44.96,
+        "maximum": 45.58
+      }
+    }
+  ]
+}

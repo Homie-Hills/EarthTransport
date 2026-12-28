@@ -1,0 +1,7178 @@
+{
+  "europe": {
+    "components": 139,
+    "sites": 23433,
+    "links": 24194,
+    "tagged": 14339,
+    "cutEdges": 6230,
+    "taggedCutEdges": 3375
+  },
+  "international": {
+    "components": 24,
+    "sites": 2275,
+    "links": 2261,
+    "tagged": 819,
+    "cutEdges": 1870,
+    "taggedCutEdges": 649
+  },
+  "internationalCutEdgesWithSpans": [
+    {
+      "index": 24194,
+      "region": "US-DE",
+      "stations": [
+        "Claymont",
+        "Marcus Hook"
+      ]
+    },
+    {
+      "index": 24195,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C1",
+        "Claymont"
+      ]
+    },
+    {
+      "index": 24198,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C3",
+        "US-DE · C4"
+      ]
+    },
+    {
+      "index": 24199,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C4",
+        "US-DE · C5"
+      ]
+    },
+    {
+      "index": 24200,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C5",
+        "US-DE · C6"
+      ]
+    },
+    {
+      "index": 24201,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C6",
+        "US-DE · C7"
+      ]
+    },
+    {
+      "index": 24202,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C7",
+        "US-DE · C8"
+      ]
+    },
+    {
+      "index": 24212,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C18",
+        "Historic Milford Railroad Station"
+      ]
+    },
+    {
+      "index": 24219,
+      "region": "US-DE",
+      "stations": [
+        "Wilmington · J4",
+        "Amtrak Wilmington Shops"
+      ]
+    },
+    {
+      "index": 24221,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C27",
+        "US-DE · C26"
+      ]
+    },
+    {
+      "index": 24227,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C33",
+        "US-DE · C32"
+      ]
+    },
+    {
+      "index": 24228,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C34",
+        "US-DE · C33"
+      ]
+    },
+    {
+      "index": 24232,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C38",
+        "US-DE · C37"
+      ]
+    },
+    {
+      "index": 24235,
+      "region": "US-DE",
+      "stations": [
+        "US-DE · C41",
+        "US-DE · C40"
+      ]
+    },
+    {
+      "index": 24247,
+      "region": "BW",
+      "stations": [
+        "BW · C0",
+        "Ramatlabama"
+      ]
+    },
+    {
+      "index": 24264,
+      "region": "BW",
+      "stations": [
+        "Ramotswa",
+        "BW · C16"
+      ]
+    },
+    {
+      "index": 24265,
+      "region": "BW",
+      "stations": [
+        "BW · C18",
+        "Ramotswa"
+      ]
+    },
+    {
+      "index": 24267,
+      "region": "BW",
+      "stations": [
+        "BW · C20",
+        "BW · C19"
+      ]
+    },
+    {
+      "index": 24268,
+      "region": "BW",
+      "stations": [
+        "BW · C21",
+        "BW · C20"
+      ]
+    },
+    {
+      "index": 24269,
+      "region": "BW",
+      "stations": [
+        "Gaborone",
+        "BW · C21"
+      ]
+    },
+    {
+      "index": 24271,
+      "region": "BW",
+      "stations": [
+        "BW · C24",
+        "BW · C23"
+      ]
+    },
+    {
+      "index": 24277,
+      "region": "BW",
+      "stations": [
+        "BW · C29",
+        "Gaborone"
+      ]
+    },
+    {
+      "index": 24278,
+      "region": "BW",
+      "stations": [
+        "BW · C31",
+        "Pilane"
+      ]
+    },
+    {
+      "index": 24283,
+      "region": "BW",
+      "stations": [
+        "BW · C36",
+        "BW · C35"
+      ]
+    },
+    {
+      "index": 24298,
+      "region": "BW",
+      "stations": [
+        "Dikabeya Siding",
+        "BW · C50"
+      ]
+    },
+    {
+      "index": 24299,
+      "region": "BW",
+      "stations": [
+        "BW · C52",
+        "Palapye"
+      ]
+    },
+    {
+      "index": 24302,
+      "region": "BW",
+      "stations": [
+        "BW · C54",
+        "BW · C55"
+      ]
+    },
+    {
+      "index": 24312,
+      "region": "BW",
+      "stations": [
+        "BW · C64",
+        "BW · C65"
+      ]
+    },
+    {
+      "index": 24319,
+      "region": "BW",
+      "stations": [
+        "BW · C71",
+        "BW · C72"
+      ]
+    },
+    {
+      "index": 24323,
+      "region": "BW",
+      "stations": [
+        "BW · C76",
+        "Mahalapye"
+      ]
+    },
+    {
+      "index": 24327,
+      "region": "BW",
+      "stations": [
+        "BW · C80",
+        "BW · C79"
+      ]
+    },
+    {
+      "index": 24328,
+      "region": "BW",
+      "stations": [
+        "BW · C81",
+        "BW · C80"
+      ]
+    },
+    {
+      "index": 24331,
+      "region": "BW",
+      "stations": [
+        "Francistown",
+        "Francistown West · J1"
+      ]
+    },
+    {
+      "index": 24344,
+      "region": "BW",
+      "stations": [
+        "BW · C96",
+        "BW · C97"
+      ]
+    },
+    {
+      "index": 24355,
+      "region": "BW",
+      "stations": [
+        "BW · C107",
+        "BW · C108"
+      ]
+    },
+    {
+      "index": 24374,
+      "region": "BW",
+      "stations": [
+        "BW · C126",
+        "BW · C127"
+      ]
+    },
+    {
+      "index": 24377,
+      "region": "BW",
+      "stations": [
+        "BW · C129",
+        "Francistown West"
+      ]
+    },
+    {
+      "index": 24386,
+      "region": "BW",
+      "stations": [
+        "BW · C138",
+        "BW · C139"
+      ]
+    },
+    {
+      "index": 24388,
+      "region": "BW",
+      "stations": [
+        "BW · C141",
+        "Selebi-Phikwe"
+      ]
+    },
+    {
+      "index": 24389,
+      "region": "BW",
+      "stations": [
+        "BW · C142",
+        "BW · C141"
+      ]
+    },
+    {
+      "index": 24390,
+      "region": "BW",
+      "stations": [
+        "BW · C143",
+        "BW · C142"
+      ]
+    },
+    {
+      "index": 24401,
+      "region": "BW",
+      "stations": [
+        "BW · C154",
+        "Serule"
+      ]
+    },
+    {
+      "index": 24402,
+      "region": "BW",
+      "stations": [
+        "BW · C155",
+        "BW · C154"
+      ]
+    },
+    {
+      "index": 24406,
+      "region": "BW",
+      "stations": [
+        "BW · C159",
+        "BW · C158"
+      ]
+    },
+    {
+      "index": 24407,
+      "region": "BW",
+      "stations": [
+        "BW · C160",
+        "BW · C159"
+      ]
+    },
+    {
+      "index": 24409,
+      "region": "BW",
+      "stations": [
+        "BW · C162",
+        "BW · C161"
+      ]
+    },
+    {
+      "index": 24411,
+      "region": "BW",
+      "stations": [
+        "BW · C164",
+        "BW · C163"
+      ]
+    },
+    {
+      "index": 24412,
+      "region": "BW",
+      "stations": [
+        "BW · C165",
+        "BW · C164"
+      ]
+    },
+    {
+      "index": 24413,
+      "region": "BW",
+      "stations": [
+        "BW · C166",
+        "BW · C165"
+      ]
+    },
+    {
+      "index": 24414,
+      "region": "BW",
+      "stations": [
+        "BW · C167",
+        "BW · C166"
+      ]
+    },
+    {
+      "index": 24415,
+      "region": "BW",
+      "stations": [
+        "BW · C168",
+        "BW · C167"
+      ]
+    },
+    {
+      "index": 24416,
+      "region": "BW",
+      "stations": [
+        "BW · C169",
+        "BW · C168"
+      ]
+    },
+    {
+      "index": 24418,
+      "region": "HK",
+      "stations": [
+        "花園道 Garden Road",
+        "金鐘 Admiralty"
+      ]
+    },
+    {
+      "index": 24419,
+      "region": "HK",
+      "stations": [
+        "香港西九龍 Hong Kong West Kowloon",
+        "柯士甸 Austin"
+      ]
+    },
+    {
+      "index": 24420,
+      "region": "HK",
+      "stations": [
+        "柯士甸 Austin",
+        "紅磡 Hung Hom"
+      ]
+    },
+    {
+      "index": 24421,
+      "region": "HK",
+      "stations": [
+        "HK · C3",
+        "柯士甸 Austin"
+      ]
+    },
+    {
+      "index": 24422,
+      "region": "HK",
+      "stations": [
+        "美孚 Mei Foo",
+        "HK · C3"
+      ]
+    },
+    {
+      "index": 24423,
+      "region": "HK",
+      "stations": [
+        "何文田 Ho Man Tin",
+        "紅磡 Hung Hom"
+      ]
+    },
+    {
+      "index": 24424,
+      "region": "HK",
+      "stations": [
+        "紅磡 Hung Hom",
+        "會展 Exhibition Centre"
+      ]
+    },
+    {
+      "index": 24425,
+      "region": "HK",
+      "stations": [
+        "何文田 Ho Man Tin",
+        "土瓜灣 To Kwa Wan"
+      ]
+    },
+    {
+      "index": 24426,
+      "region": "HK",
+      "stations": [
+        "宋皇臺 Sung Wong Toi",
+        "土瓜灣 To Kwa Wan"
+      ]
+    },
+    {
+      "index": 24427,
+      "region": "HK",
+      "stations": [
+        "元朗 Yuen Long",
+        "HK · C9"
+      ]
+    },
+    {
+      "index": 24428,
+      "region": "HK",
+      "stations": [
+        "HK · C9",
+        "HK · C10"
+      ]
+    },
+    {
+      "index": 24429,
+      "region": "HK",
+      "stations": [
+        "HK · C10",
+        "HK · C11"
+      ]
+    },
+    {
+      "index": 24430,
+      "region": "HK",
+      "stations": [
+        "HK · C11",
+        "美孚 Mei Foo"
+      ]
+    },
+    {
+      "index": 24431,
+      "region": "HK",
+      "stations": [
+        "宋皇臺 Sung Wong Toi",
+        "啟德 Kai Tak"
+      ]
+    },
+    {
+      "index": 24432,
+      "region": "HK",
+      "stations": [
+        "HK · C14",
+        "啟德 Kai Tak"
+      ]
+    },
+    {
+      "index": 24433,
+      "region": "HK",
+      "stations": [
+        "HK · C15",
+        "HK · C14"
+      ]
+    },
+    {
+      "index": 24434,
+      "region": "HK",
+      "stations": [
+        "火炭貨場 Fo Tan Freight Terminal",
+        "HK · C15"
+      ]
+    },
+    {
+      "index": 24435,
+      "region": "HK",
+      "stations": [
+        "HK · C17",
+        "火炭貨場 Fo Tan Freight Terminal"
+      ]
+    },
+    {
+      "index": 24436,
+      "region": "HK",
+      "stations": [
+        "HK · C18",
+        "HK · C17"
+      ]
+    },
+    {
+      "index": 24437,
+      "region": "HK",
+      "stations": [
+        "HK · C19",
+        "HK · C18"
+      ]
+    },
+    {
+      "index": 24438,
+      "region": "HK",
+      "stations": [
+        "HK · C20",
+        "HK · C19"
+      ]
+    },
+    {
+      "index": 24439,
+      "region": "HK",
+      "stations": [
+        "HK · C21",
+        "HK · C20"
+      ]
+    },
+    {
+      "index": 24440,
+      "region": "HK",
+      "stations": [
+        "HK · C22",
+        "HK · C21"
+      ]
+    },
+    {
+      "index": 24441,
+      "region": "HK",
+      "stations": [
+        "HK · C23",
+        "HK · C22"
+      ]
+    },
+    {
+      "index": 24442,
+      "region": "HK",
+      "stations": [
+        "落馬洲 Lok Ma Chau",
+        "HK · C23"
+      ]
+    },
+    {
+      "index": 24443,
+      "region": "HK",
+      "stations": [
+        "金鐘 Admiralty",
+        "會展 Exhibition Centre"
+      ]
+    },
+    {
+      "index": 24445,
+      "region": "AU-TAS",
+      "stations": [
+        "Vermont",
+        "East Tamar Junction"
+      ]
+    },
+    {
+      "index": 24448,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C3",
+        "AU-TAS · C4"
+      ]
+    },
+    {
+      "index": 24452,
+      "region": "AU-TAS",
+      "stations": [
+        "Montrose",
+        "Tasmanian Transport Museum"
+      ]
+    },
+    {
+      "index": 24454,
+      "region": "AU-TAS",
+      "stations": [
+        "East Tamar Junction Rail Yard",
+        "St Leonards"
+      ]
+    },
+    {
+      "index": 24460,
+      "region": "AU-TAS",
+      "stations": [
+        "Hall's Creek",
+        "Lynchford"
+      ]
+    },
+    {
+      "index": 24464,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C19",
+        "Lower Landing"
+      ]
+    },
+    {
+      "index": 24465,
+      "region": "AU-TAS",
+      "stations": [
+        "Queenstown",
+        "Lynchford"
+      ]
+    },
+    {
+      "index": 24469,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C25",
+        "Don Junction"
+      ]
+    },
+    {
+      "index": 24470,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C26",
+        "AU-TAS · C25"
+      ]
+    },
+    {
+      "index": 24471,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C27",
+        "AU-TAS · C26"
+      ]
+    },
+    {
+      "index": 24472,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C28",
+        "AU-TAS · C27"
+      ]
+    },
+    {
+      "index": 24475,
+      "region": "AU-TAS",
+      "stations": [
+        "Penguin Miniature Railway Station",
+        "AU-TAS · C30"
+      ]
+    },
+    {
+      "index": 24498,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C53",
+        "AU-TAS · C54"
+      ]
+    },
+    {
+      "index": 24501,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C56",
+        "AU-TAS · C57"
+      ]
+    },
+    {
+      "index": 24504,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C59",
+        "AU-TAS · C60"
+      ]
+    },
+    {
+      "index": 24505,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C60",
+        "AU-TAS · C61"
+      ]
+    },
+    {
+      "index": 24512,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C68",
+        "AU-TAS · C67"
+      ]
+    },
+    {
+      "index": 24513,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C69",
+        "AU-TAS · C68"
+      ]
+    },
+    {
+      "index": 24516,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C72",
+        "AU-TAS · C71"
+      ]
+    },
+    {
+      "index": 24522,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C77",
+        "AU-TAS · C78"
+      ]
+    },
+    {
+      "index": 24524,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C79",
+        "AU-TAS · C80"
+      ]
+    },
+    {
+      "index": 24533,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C89",
+        "AU-TAS · C88"
+      ]
+    },
+    {
+      "index": 24534,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C90",
+        "AU-TAS · C89"
+      ]
+    },
+    {
+      "index": 24538,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C94",
+        "AU-TAS · C93"
+      ]
+    },
+    {
+      "index": 24542,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C98",
+        "AU-TAS · C97"
+      ]
+    },
+    {
+      "index": 24545,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C101",
+        "AU-TAS · C100"
+      ]
+    },
+    {
+      "index": 24553,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C109",
+        "AU-TAS · C108"
+      ]
+    },
+    {
+      "index": 24557,
+      "region": "AU-TAS",
+      "stations": [
+        "Railton Rail Yard",
+        "AU-TAS · C112"
+      ]
+    },
+    {
+      "index": 24559,
+      "region": "AU-TAS",
+      "stations": [
+        "Dubbill Barrill",
+        "AU-TAS · C114"
+      ]
+    },
+    {
+      "index": 24560,
+      "region": "AU-TAS",
+      "stations": [
+        "Lower Landing",
+        "AU-TAS · C116"
+      ]
+    },
+    {
+      "index": 24561,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C116",
+        "Dubbill Barrill"
+      ]
+    },
+    {
+      "index": 24563,
+      "region": "AU-TAS",
+      "stations": [
+        "Conara",
+        "AU-TAS · C119"
+      ]
+    },
+    {
+      "index": 24566,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C121",
+        "AU-TAS · C122"
+      ]
+    },
+    {
+      "index": 24571,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C126",
+        "AU-TAS · C127"
+      ]
+    },
+    {
+      "index": 24572,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C127",
+        "AU-TAS · C128"
+      ]
+    },
+    {
+      "index": 24575,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C130",
+        "AU-TAS · C131"
+      ]
+    },
+    {
+      "index": 24577,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C132",
+        "AU-TAS · C133"
+      ]
+    },
+    {
+      "index": 24578,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C133",
+        "AU-TAS · C134"
+      ]
+    },
+    {
+      "index": 24584,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C140",
+        "AU-TAS · C139"
+      ]
+    },
+    {
+      "index": 24591,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C146",
+        "AU-TAS · C147"
+      ]
+    },
+    {
+      "index": 24595,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C150",
+        "AU-TAS · C151"
+      ]
+    },
+    {
+      "index": 24596,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C151",
+        "AU-TAS · C152"
+      ]
+    },
+    {
+      "index": 24608,
+      "region": "AU-TAS",
+      "stations": [
+        "Brighton",
+        "AU-TAS · C163"
+      ]
+    },
+    {
+      "index": 24611,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C167",
+        "AU-TAS · C166"
+      ]
+    },
+    {
+      "index": 24613,
+      "region": "AU-TAS",
+      "stations": [
+        "South Burnie",
+        "AU-TAS · C168"
+      ]
+    },
+    {
+      "index": 24622,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C178",
+        "AU-TAS · C177"
+      ]
+    },
+    {
+      "index": 24626,
+      "region": "AU-TAS",
+      "stations": [
+        "AU-TAS · C181",
+        "Devonport Rail Yard"
+      ]
+    },
+    {
+      "index": 24627,
+      "region": "UY",
+      "stations": [
+        "km 496",
+        "Laureles"
+      ]
+    },
+    {
+      "index": 24630,
+      "region": "UY",
+      "stations": [
+        "Canelones",
+        "Juanicó"
+      ]
+    },
+    {
+      "index": 24631,
+      "region": "UY",
+      "stations": [
+        "Juanicó",
+        "UY · C4"
+      ]
+    },
+    {
+      "index": 24634,
+      "region": "UY",
+      "stations": [
+        "25 de Agosto",
+        "UY · C7"
+      ]
+    },
+    {
+      "index": 24637,
+      "region": "UY",
+      "stations": [
+        "Independencia",
+        "UY · C9"
+      ]
+    },
+    {
+      "index": 24638,
+      "region": "UY",
+      "stations": [
+        "Progreso",
+        "18 de Mayo"
+      ]
+    },
+    {
+      "index": 24641,
+      "region": "UY",
+      "stations": [
+        "km 539",
+        "Paso Ataques"
+      ]
+    },
+    {
+      "index": 24654,
+      "region": "UY",
+      "stations": [
+        "UY · C26",
+        "UY · C27"
+      ]
+    },
+    {
+      "index": 24657,
+      "region": "UY",
+      "stations": [
+        "UY · C30",
+        "UY · C29"
+      ]
+    },
+    {
+      "index": 24658,
+      "region": "UY",
+      "stations": [
+        "UY · C30",
+        "UY · C31"
+      ]
+    },
+    {
+      "index": 24661,
+      "region": "UY",
+      "stations": [
+        "Bañado de Rocha",
+        "km 457"
+      ]
+    },
+    {
+      "index": 24662,
+      "region": "UY",
+      "stations": [
+        "UY · C35",
+        "km 457"
+      ]
+    },
+    {
+      "index": 24663,
+      "region": "UY",
+      "stations": [
+        "UY · C35",
+        "UY · C36"
+      ]
+    },
+    {
+      "index": 24664,
+      "region": "UY",
+      "stations": [
+        "Tacuarembó",
+        "UY · C36"
+      ]
+    },
+    {
+      "index": 24666,
+      "region": "UY",
+      "stations": [
+        "Bañado de Rocha",
+        "UY · C38"
+      ]
+    },
+    {
+      "index": 24680,
+      "region": "UY",
+      "stations": [
+        "Rivera",
+        "UY · C52"
+      ]
+    },
+    {
+      "index": 24683,
+      "region": "UY",
+      "stations": [
+        "UY · C55",
+        "UY · C56"
+      ]
+    },
+    {
+      "index": 24684,
+      "region": "UY",
+      "stations": [
+        "UY · C56",
+        "UY · C57"
+      ]
+    },
+    {
+      "index": 24700,
+      "region": "UY",
+      "stations": [
+        "km 487",
+        "km 484"
+      ]
+    },
+    {
+      "index": 24701,
+      "region": "UY",
+      "stations": [
+        "km 484",
+        "Paso del Cerro"
+      ]
+    },
+    {
+      "index": 24705,
+      "region": "UY",
+      "stations": [
+        "Paso Molino",
+        "Yatay"
+      ]
+    },
+    {
+      "index": 24706,
+      "region": "UY",
+      "stations": [
+        "Yatay",
+        "Carnelli"
+      ]
+    },
+    {
+      "index": 24709,
+      "region": "UY",
+      "stations": [
+        "Sayago",
+        "Peñarol"
+      ]
+    },
+    {
+      "index": 24710,
+      "region": "UY",
+      "stations": [
+        "Colón",
+        "Sayago"
+      ]
+    },
+    {
+      "index": 24712,
+      "region": "UY",
+      "stations": [
+        "La Paz",
+        "Terminal Colón"
+      ]
+    },
+    {
+      "index": 24713,
+      "region": "UY",
+      "stations": [
+        "Las Piedras",
+        "La Paz"
+      ]
+    },
+    {
+      "index": 24714,
+      "region": "UY",
+      "stations": [
+        "18 de Mayo",
+        "Las Piedras"
+      ]
+    },
+    {
+      "index": 24715,
+      "region": "UY",
+      "stations": [
+        "Brigadas Civiles de Rivera",
+        "km 508"
+      ]
+    },
+    {
+      "index": 24718,
+      "region": "UY",
+      "stations": [
+        "UY · C90",
+        "Paso Tranqueras"
+      ]
+    },
+    {
+      "index": 24753,
+      "region": "UY",
+      "stations": [
+        "UY · C126",
+        "UY · C125"
+      ]
+    },
+    {
+      "index": 24754,
+      "region": "UY",
+      "stations": [
+        "UY · C126",
+        "UY · C127"
+      ]
+    },
+    {
+      "index": 24755,
+      "region": "UY",
+      "stations": [
+        "UY · C127",
+        "UY · C128"
+      ]
+    },
+    {
+      "index": 24756,
+      "region": "UY",
+      "stations": [
+        "UY · C129",
+        "UY · C128"
+      ]
+    },
+    {
+      "index": 24757,
+      "region": "UY",
+      "stations": [
+        "UY · C130",
+        "UY · C129"
+      ]
+    },
+    {
+      "index": 24760,
+      "region": "UY",
+      "stations": [
+        "UY · C132",
+        "Cantera Queguay"
+      ]
+    },
+    {
+      "index": 24762,
+      "region": "UY",
+      "stations": [
+        "UY · C135",
+        "UY · C134"
+      ]
+    },
+    {
+      "index": 24764,
+      "region": "UY",
+      "stations": [
+        "UY · C137",
+        "UY · C136"
+      ]
+    },
+    {
+      "index": 24766,
+      "region": "UY",
+      "stations": [
+        "UY · C139",
+        "UY · C138"
+      ]
+    },
+    {
+      "index": 24767,
+      "region": "UY",
+      "stations": [
+        "UY · C140",
+        "UY · C139"
+      ]
+    },
+    {
+      "index": 24769,
+      "region": "UY",
+      "stations": [
+        "UY · C142",
+        "UY · C141"
+      ]
+    },
+    {
+      "index": 24770,
+      "region": "UY",
+      "stations": [
+        "UY · C143",
+        "UY · C142"
+      ]
+    },
+    {
+      "index": 24771,
+      "region": "UY",
+      "stations": [
+        "UY · C144",
+        "UY · C143"
+      ]
+    },
+    {
+      "index": 24772,
+      "region": "UY",
+      "stations": [
+        "UY · C145",
+        "UY · C144"
+      ]
+    },
+    {
+      "index": 24775,
+      "region": "UY",
+      "stations": [
+        "UY · C148",
+        "UY · C147"
+      ]
+    },
+    {
+      "index": 24778,
+      "region": "UY",
+      "stations": [
+        "UY · C151",
+        "UY · C150"
+      ]
+    },
+    {
+      "index": 24780,
+      "region": "UY",
+      "stations": [
+        "Salto",
+        "UY · C152"
+      ]
+    },
+    {
+      "index": 24782,
+      "region": "UY",
+      "stations": [
+        "UY · C154",
+        "UY · C155"
+      ]
+    },
+    {
+      "index": 24790,
+      "region": "UY",
+      "stations": [
+        "UY · C162",
+        "UY · C163"
+      ]
+    },
+    {
+      "index": 24792,
+      "region": "UY",
+      "stations": [
+        "UY · C165",
+        "Durazno"
+      ]
+    },
+    {
+      "index": 24793,
+      "region": "UY",
+      "stations": [
+        "UY · C165",
+        "UY · C166"
+      ]
+    },
+    {
+      "index": 24794,
+      "region": "UY",
+      "stations": [
+        "UY · C167",
+        "UY · C166"
+      ]
+    },
+    {
+      "index": 24796,
+      "region": "UY",
+      "stations": [
+        "UY · C169",
+        "UY · C168"
+      ]
+    },
+    {
+      "index": 24797,
+      "region": "UY",
+      "stations": [
+        "UY · C170",
+        "UY · C169"
+      ]
+    },
+    {
+      "index": 24798,
+      "region": "UY",
+      "stations": [
+        "UY · C171",
+        "UY · C170"
+      ]
+    },
+    {
+      "index": 24805,
+      "region": "UY",
+      "stations": [
+        "UY · C178",
+        "UY · C177"
+      ]
+    },
+    {
+      "index": 24806,
+      "region": "UY",
+      "stations": [
+        "UY · C179",
+        "UY · C178"
+      ]
+    },
+    {
+      "index": 24807,
+      "region": "UY",
+      "stations": [
+        "UY · C180",
+        "UY · C179"
+      ]
+    },
+    {
+      "index": 24808,
+      "region": "UY",
+      "stations": [
+        "UY · C181",
+        "UY · C180"
+      ]
+    },
+    {
+      "index": 24812,
+      "region": "UY",
+      "stations": [
+        "Verdún",
+        "Minas"
+      ]
+    },
+    {
+      "index": 24814,
+      "region": "UY",
+      "stations": [
+        "UY · C187",
+        "UY · C186"
+      ]
+    },
+    {
+      "index": 24819,
+      "region": "UY",
+      "stations": [
+        "UY · C192",
+        "UY · C191"
+      ]
+    },
+    {
+      "index": 24822,
+      "region": "UY",
+      "stations": [
+        "UY · C194",
+        "UY · C195"
+      ]
+    },
+    {
+      "index": 24823,
+      "region": "UY",
+      "stations": [
+        "UY · C195",
+        "UY · C196"
+      ]
+    },
+    {
+      "index": 24827,
+      "region": "UY",
+      "stations": [
+        "UY · C200",
+        "UY · C199"
+      ]
+    },
+    {
+      "index": 24828,
+      "region": "UY",
+      "stations": [
+        "UY · C201",
+        "UY · C200"
+      ]
+    },
+    {
+      "index": 24829,
+      "region": "UY",
+      "stations": [
+        "UY · C201",
+        "UY · C202"
+      ]
+    },
+    {
+      "index": 24830,
+      "region": "UY",
+      "stations": [
+        "UY · C203",
+        "UY · C202"
+      ]
+    },
+    {
+      "index": 24833,
+      "region": "UY",
+      "stations": [
+        "UY · C205",
+        "UY · C206"
+      ]
+    },
+    {
+      "index": 24840,
+      "region": "UY",
+      "stations": [
+        "UY · C213",
+        "UY · C212"
+      ]
+    },
+    {
+      "index": 24856,
+      "region": "UY",
+      "stations": [
+        "UY · C229",
+        "Nico Pérez"
+      ]
+    },
+    {
+      "index": 24884,
+      "region": "UY",
+      "stations": [
+        "UY · C256",
+        "UY · C257"
+      ]
+    },
+    {
+      "index": 24885,
+      "region": "UY",
+      "stations": [
+        "UY · C257",
+        "UY · C258"
+      ]
+    },
+    {
+      "index": 24887,
+      "region": "UY",
+      "stations": [
+        "UY · C260",
+        "UY · C259"
+      ]
+    },
+    {
+      "index": 24889,
+      "region": "UY",
+      "stations": [
+        "San Ramón",
+        "UY · C262"
+      ]
+    },
+    {
+      "index": 24896,
+      "region": "UY",
+      "stations": [
+        "UY · C268",
+        "UY · C269"
+      ]
+    },
+    {
+      "index": 24897,
+      "region": "UY",
+      "stations": [
+        "UY · C269",
+        "UY · C270"
+      ]
+    },
+    {
+      "index": 24901,
+      "region": "UY",
+      "stations": [
+        "UY · C273",
+        "UY · C274"
+      ]
+    },
+    {
+      "index": 24906,
+      "region": "UY",
+      "stations": [
+        "UY · C278",
+        "UY · C279"
+      ]
+    },
+    {
+      "index": 24907,
+      "region": "UY",
+      "stations": [
+        "UY · C279",
+        "UY · C280"
+      ]
+    },
+    {
+      "index": 24921,
+      "region": "UY",
+      "stations": [
+        "UY · C293",
+        "Florida"
+      ]
+    },
+    {
+      "index": 24925,
+      "region": "UY",
+      "stations": [
+        "UY · C297",
+        "UY · C298"
+      ]
+    },
+    {
+      "index": 24926,
+      "region": "UY",
+      "stations": [
+        "UY · C298",
+        "UY · C299"
+      ]
+    },
+    {
+      "index": 24927,
+      "region": "UY",
+      "stations": [
+        "UY · C299",
+        "Guichón"
+      ]
+    },
+    {
+      "index": 24941,
+      "region": "UY",
+      "stations": [
+        "Guichón",
+        "UY · C314"
+      ]
+    },
+    {
+      "index": 24942,
+      "region": "UY",
+      "stations": [
+        "UY · C314",
+        "UY · C315"
+      ]
+    },
+    {
+      "index": 24943,
+      "region": "UY",
+      "stations": [
+        "UY · C315",
+        "UY · C316"
+      ]
+    },
+    {
+      "index": 24944,
+      "region": "UY",
+      "stations": [
+        "UY · C316",
+        "Piñera"
+      ]
+    },
+    {
+      "index": 24949,
+      "region": "UY",
+      "stations": [
+        "Florida",
+        "Piedra Alta"
+      ]
+    },
+    {
+      "index": 24950,
+      "region": "UY",
+      "stations": [
+        "UY · C323",
+        "25 de Mayo"
+      ]
+    },
+    {
+      "index": 24951,
+      "region": "UY",
+      "stations": [
+        "UY · C323",
+        "UY · C324"
+      ]
+    },
+    {
+      "index": 24953,
+      "region": "UY",
+      "stations": [
+        "UY · C325",
+        "Florida"
+      ]
+    },
+    {
+      "index": 24954,
+      "region": "UY",
+      "stations": [
+        "Peñarol",
+        "Manga"
+      ]
+    },
+    {
+      "index": 24956,
+      "region": "UY",
+      "stations": [
+        "UY · C328",
+        "Toledo"
+      ]
+    },
+    {
+      "index": 24974,
+      "region": "UY",
+      "stations": [
+        "Piñera",
+        "UY · C347"
+      ]
+    },
+    {
+      "index": 24987,
+      "region": "UY",
+      "stations": [
+        "UY · C359",
+        "UY · C360"
+      ]
+    },
+    {
+      "index": 24991,
+      "region": "UY",
+      "stations": [
+        "UY · C364",
+        "José Pedro Varela"
+      ]
+    },
+    {
+      "index": 24994,
+      "region": "UY",
+      "stations": [
+        "UY · C367",
+        "UY · C366"
+      ]
+    },
+    {
+      "index": 24997,
+      "region": "UY",
+      "stations": [
+        "UY · C369",
+        "Treinta y Tres"
+      ]
+    },
+    {
+      "index": 24998,
+      "region": "UY",
+      "stations": [
+        "Toledo",
+        "UY · C371"
+      ]
+    },
+    {
+      "index": 24999,
+      "region": "UY",
+      "stations": [
+        "UY · C371",
+        "Suárez"
+      ]
+    },
+    {
+      "index": 25000,
+      "region": "UY",
+      "stations": [
+        "Pando",
+        "Olmos"
+      ]
+    },
+    {
+      "index": 25001,
+      "region": "UY",
+      "stations": [
+        "Suárez",
+        "Pando"
+      ]
+    },
+    {
+      "index": 25002,
+      "region": "UY",
+      "stations": [
+        "Olmos",
+        "Sudriers"
+      ]
+    },
+    {
+      "index": 25005,
+      "region": "AM",
+      "stations": [
+        "Արաքս",
+        "AM · C2"
+      ]
+    },
+    {
+      "index": 25006,
+      "region": "AM",
+      "stations": [
+        "AM · C2",
+        "Արմավիր"
+      ]
+    },
+    {
+      "index": 25009,
+      "region": "AM",
+      "stations": [
+        "Աղին",
+        "Ջրափի կառամատույց"
+      ]
+    },
+    {
+      "index": 25011,
+      "region": "AM",
+      "stations": [
+        "Անի",
+        "AM · C8"
+      ]
+    },
+    {
+      "index": 25013,
+      "region": "AM",
+      "stations": [
+        "AM · C9",
+        "AM · C10"
+      ]
+    },
+    {
+      "index": 25014,
+      "region": "AM",
+      "stations": [
+        "AM · C10",
+        "Գետափ"
+      ]
+    },
+    {
+      "index": 25015,
+      "region": "AM",
+      "stations": [
+        "Արագած",
+        "AM · C12"
+      ]
+    },
+    {
+      "index": 25019,
+      "region": "AM",
+      "stations": [
+        "Գետափ",
+        "AM · C15"
+      ]
+    },
+    {
+      "index": 25022,
+      "region": "AM",
+      "stations": [
+        "AM · C19",
+        "Գյումրի"
+      ]
+    },
+    {
+      "index": 25023,
+      "region": "AM",
+      "stations": [
+        "AM · C20",
+        "AM · C19"
+      ]
+    },
+    {
+      "index": 25025,
+      "region": "AM",
+      "stations": [
+        "Գյումրի",
+        "AM · C22"
+      ]
+    },
+    {
+      "index": 25027,
+      "region": "AM",
+      "stations": [
+        "AM · C23",
+        "AM · C24"
+      ]
+    },
+    {
+      "index": 25028,
+      "region": "AM",
+      "stations": [
+        "AM · C24",
+        "AM · C25"
+      ]
+    },
+    {
+      "index": 25035,
+      "region": "AM",
+      "stations": [
+        "Ախթալա",
+        "AM · C31"
+      ]
+    },
+    {
+      "index": 25040,
+      "region": "AM",
+      "stations": [
+        "Արտաշատ",
+        "Յուվա"
+      ]
+    },
+    {
+      "index": 25043,
+      "region": "AM",
+      "stations": [
+        "Ալավերդի",
+        "AM · C39"
+      ]
+    },
+    {
+      "index": 25044,
+      "region": "AM",
+      "stations": [
+        "Հաղպատ",
+        "AM · C41"
+      ]
+    },
+    {
+      "index": 25045,
+      "region": "AM",
+      "stations": [
+        "AM · C41",
+        "AM · C42"
+      ]
+    },
+    {
+      "index": 25046,
+      "region": "AM",
+      "stations": [
+        "AM · C42",
+        "Ախթալա"
+      ]
+    },
+    {
+      "index": 25047,
+      "region": "AM",
+      "stations": [
+        "Շահալի",
+        "AM · C44"
+      ]
+    },
+    {
+      "index": 25050,
+      "region": "AM",
+      "stations": [
+        "AM · C47",
+        "AM · C46"
+      ]
+    },
+    {
+      "index": 25051,
+      "region": "AM",
+      "stations": [
+        "Թումանյան",
+        "AM · C47"
+      ]
+    },
+    {
+      "index": 25052,
+      "region": "AM",
+      "stations": [
+        "AM · C49",
+        "Փամբակ"
+      ]
+    },
+    {
+      "index": 25053,
+      "region": "AM",
+      "stations": [
+        "Վանաձոր",
+        "AM · C49"
+      ]
+    },
+    {
+      "index": 25056,
+      "region": "AM",
+      "stations": [
+        "Նալբանդ",
+        "AM · C53"
+      ]
+    },
+    {
+      "index": 25057,
+      "region": "AM",
+      "stations": [
+        "AM · C53",
+        "Սպիտակ"
+      ]
+    },
+    {
+      "index": 25063,
+      "region": "AM",
+      "stations": [
+        "Նուռնուս",
+        "AM · C59"
+      ]
+    },
+    {
+      "index": 25066,
+      "region": "AM",
+      "stations": [
+        "Ծաղկունք",
+        "AM · C63"
+      ]
+    },
+    {
+      "index": 25071,
+      "region": "AM",
+      "stations": [
+        "Քանաքեռ",
+        "AM · C68"
+      ]
+    },
+    {
+      "index": 25072,
+      "region": "AM",
+      "stations": [
+        "AM · C68",
+        "AM · C69"
+      ]
+    },
+    {
+      "index": 25073,
+      "region": "AM",
+      "stations": [
+        "AM · C69",
+        "Աբովյան"
+      ]
+    },
+    {
+      "index": 25074,
+      "region": "AM",
+      "stations": [
+        "51 կմ",
+        "Աբովյան"
+      ]
+    },
+    {
+      "index": 25076,
+      "region": "AM",
+      "stations": [
+        "AM · C73",
+        "AM · C72"
+      ]
+    },
+    {
+      "index": 25077,
+      "region": "AM",
+      "stations": [
+        "Դրախտիկ",
+        "AM · C73"
+      ]
+    },
+    {
+      "index": 25078,
+      "region": "AM",
+      "stations": [
+        "Շորժա",
+        "AM · C75"
+      ]
+    },
+    {
+      "index": 25080,
+      "region": "AM",
+      "stations": [
+        "AM · C76",
+        "Արտանիշ"
+      ]
+    },
+    {
+      "index": 25081,
+      "region": "AM",
+      "stations": [
+        "Հրազդան",
+        "Քախսի"
+      ]
+    },
+    {
+      "index": 25082,
+      "region": "AM",
+      "stations": [
+        "Հրազդան",
+        "Հրազդան · J2"
+      ]
+    },
+    {
+      "index": 25083,
+      "region": "AM",
+      "stations": [
+        "AM · C80",
+        "Թումանյան"
+      ]
+    },
+    {
+      "index": 25084,
+      "region": "AM",
+      "stations": [
+        "AM · C81",
+        "AM · C80"
+      ]
+    },
+    {
+      "index": 25085,
+      "region": "AM",
+      "stations": [
+        "AM · C82",
+        "AM · C81"
+      ]
+    },
+    {
+      "index": 25086,
+      "region": "AM",
+      "stations": [
+        "Քոբայր",
+        "AM · C82"
+      ]
+    },
+    {
+      "index": 25087,
+      "region": "AM",
+      "stations": [
+        "Սանահին",
+        "Քոբայր"
+      ]
+    },
+    {
+      "index": 25089,
+      "region": "AM",
+      "stations": [
+        "Նորագավիթ",
+        "Երևան"
+      ]
+    },
+    {
+      "index": 25090,
+      "region": "AM",
+      "stations": [
+        "Սովետական",
+        "Արտաշար"
+      ]
+    },
+    {
+      "index": 25091,
+      "region": "AM",
+      "stations": [
+        "Մրգաշատ",
+        "Սովետական"
+      ]
+    },
+    {
+      "index": 25092,
+      "region": "AM",
+      "stations": [
+        "AM · C89",
+        "Ղալթախչի"
+      ]
+    },
+    {
+      "index": 25093,
+      "region": "AM",
+      "stations": [
+        "Ջաջուռ",
+        "AM · C89"
+      ]
+    },
+    {
+      "index": 25094,
+      "region": "AM",
+      "stations": [
+        "AM · C91",
+        "Ալավերդի"
+      ]
+    },
+    {
+      "index": 25095,
+      "region": "AM",
+      "stations": [
+        "Սանահին",
+        "AM · C91"
+      ]
+    },
+    {
+      "index": 25098,
+      "region": "AM",
+      "stations": [
+        "Այգավան",
+        "Ավշար կառամատույց"
+      ]
+    },
+    {
+      "index": 25100,
+      "region": "AM",
+      "stations": [
+        "Մխչյան",
+        "Դալար կառամատույց"
+      ]
+    },
+    {
+      "index": 25101,
+      "region": "AM",
+      "stations": [
+        "AM · C98",
+        "Մխչյան"
+      ]
+    },
+    {
+      "index": 25103,
+      "region": "AM",
+      "stations": [
+        "Սիս",
+        "Մասիս"
+      ]
+    },
+    {
+      "index": 25105,
+      "region": "AM",
+      "stations": [
+        "Էջմիածին",
+        "Հայկաշեն"
+      ]
+    },
+    {
+      "index": 25107,
+      "region": "AM",
+      "stations": [
+        "AM · C103",
+        "Էջմիածին"
+      ]
+    },
+    {
+      "index": 25108,
+      "region": "AM",
+      "stations": [
+        "Արմավիր · J1",
+        "Մրգաշատ"
+      ]
+    },
+    {
+      "index": 25110,
+      "region": "AM",
+      "stations": [
+        "Քարակերտ",
+        "AM · C106"
+      ]
+    },
+    {
+      "index": 25116,
+      "region": "AM",
+      "stations": [
+        "AM · C112",
+        "Պռոշյան"
+      ]
+    },
+    {
+      "index": 25117,
+      "region": "AM",
+      "stations": [
+        "Սպանդարյան",
+        "AM · C114"
+      ]
+    },
+    {
+      "index": 25118,
+      "region": "AM",
+      "stations": [
+        "AM · C114",
+        "AM · C115"
+      ]
+    },
+    {
+      "index": 25119,
+      "region": "AM",
+      "stations": [
+        "AM · C115",
+        "AM · C116"
+      ]
+    },
+    {
+      "index": 25121,
+      "region": "AM",
+      "stations": [
+        "Պռոշյան",
+        "AM · C118"
+      ]
+    },
+    {
+      "index": 25124,
+      "region": "AM",
+      "stations": [
+        "AM · C120",
+        "Եղվարդ"
+      ]
+    },
+    {
+      "index": 25125,
+      "region": "AM",
+      "stations": [
+        "Եղվարդ",
+        "AM · C122"
+      ]
+    },
+    {
+      "index": 25126,
+      "region": "AM",
+      "stations": [
+        "AM · C122",
+        "AM · C123"
+      ]
+    },
+    {
+      "index": 25128,
+      "region": "AM",
+      "stations": [
+        "Նոր Հաճն",
+        "AM · C125"
+      ]
+    },
+    {
+      "index": 25129,
+      "region": "AM",
+      "stations": [
+        "AM · C125",
+        "51 կմ"
+      ]
+    },
+    {
+      "index": 25130,
+      "region": "AM",
+      "stations": [
+        "Դդմաշեն",
+        "AM · C127"
+      ]
+    },
+    {
+      "index": 25138,
+      "region": "AM",
+      "stations": [
+        "Ծովագյուղ",
+        "AM · C134"
+      ]
+    },
+    {
+      "index": 25139,
+      "region": "AM",
+      "stations": [
+        "Արևիկ",
+        "Ծիծեռնակ"
+      ]
+    },
+    {
+      "index": 25140,
+      "region": "AM",
+      "stations": [
+        "Ծիծեռնակ",
+        "AM · C137"
+      ]
+    },
+    {
+      "index": 25141,
+      "region": "AM",
+      "stations": [
+        "AM · C137",
+        "Զեփյուռ"
+      ]
+    },
+    {
+      "index": 25143,
+      "region": "AM",
+      "stations": [
+        "Զեփյուռ",
+        "AM · C139"
+      ]
+    },
+    {
+      "index": 25144,
+      "region": "AM",
+      "stations": [
+        "Արտանիշ",
+        "AM · C141"
+      ]
+    },
+    {
+      "index": 25145,
+      "region": "AM",
+      "stations": [
+        "AM · C141",
+        "AM · C142"
+      ]
+    },
+    {
+      "index": 25146,
+      "region": "AM",
+      "stations": [
+        "AM · C142",
+        "AM · C143"
+      ]
+    },
+    {
+      "index": 25147,
+      "region": "AM",
+      "stations": [
+        "AM · C143",
+        "Արեգ"
+      ]
+    },
+    {
+      "index": 25148,
+      "region": "AM",
+      "stations": [
+        "Արեգ",
+        "AM · C145"
+      ]
+    },
+    {
+      "index": 25149,
+      "region": "AM",
+      "stations": [
+        "AM · C145",
+        "AM · C146"
+      ]
+    },
+    {
+      "index": 25150,
+      "region": "AM",
+      "stations": [
+        "AM · C146",
+        "AM · C147"
+      ]
+    },
+    {
+      "index": 25151,
+      "region": "AM",
+      "stations": [
+        "AM · C147",
+        "AM · C148"
+      ]
+    },
+    {
+      "index": 25152,
+      "region": "AM",
+      "stations": [
+        "AM · C148",
+        "AM · C149"
+      ]
+    },
+    {
+      "index": 25154,
+      "region": "AM",
+      "stations": [
+        "AM · C150",
+        "Վարդենիս"
+      ]
+    },
+    {
+      "index": 25156,
+      "region": "AM",
+      "stations": [
+        "AM · C152",
+        "AM · C153"
+      ]
+    },
+    {
+      "index": 25159,
+      "region": "AM",
+      "stations": [
+        "Կաքավաձոր",
+        "AM · C156"
+      ]
+    },
+    {
+      "index": 25162,
+      "region": "AM",
+      "stations": [
+        "9-րդ կիլոմետր",
+        "AM · C159"
+      ]
+    },
+    {
+      "index": 25165,
+      "region": "AM",
+      "stations": [
+        "AM · C162",
+        "Ախթամար"
+      ]
+    },
+    {
+      "index": 25166,
+      "region": "AM",
+      "stations": [
+        "AM · C162",
+        "Ծովագյուղ"
+      ]
+    },
+    {
+      "index": 25172,
+      "region": "AM",
+      "stations": [
+        "AM · C169",
+        "Վանաձոր"
+      ]
+    },
+    {
+      "index": 25174,
+      "region": "AM",
+      "stations": [
+        "Արջուտ",
+        "AM · C170"
+      ]
+    },
+    {
+      "index": 25175,
+      "region": "AM",
+      "stations": [
+        "Մարալիկ",
+        "AM · C172"
+      ]
+    },
+    {
+      "index": 25177,
+      "region": "AM",
+      "stations": [
+        "Բայանդուր",
+        "AM · C174"
+      ]
+    },
+    {
+      "index": 25181,
+      "region": "AM",
+      "stations": [
+        "AM · C178",
+        "Արջուտ"
+      ]
+    },
+    {
+      "index": 25182,
+      "region": "AM",
+      "stations": [
+        "AM · C179",
+        "AM · C178"
+      ]
+    },
+    {
+      "index": 25183,
+      "region": "AM",
+      "stations": [
+        "Սպիտակ",
+        "AM · C179"
+      ]
+    },
+    {
+      "index": 25185,
+      "region": "AM",
+      "stations": [
+        "AM · C181",
+        "Բագրավան կառամատույց"
+      ]
+    },
+    {
+      "index": 25193,
+      "region": "AM",
+      "stations": [
+        "Արմավիր · J1",
+        "Մեծամոր"
+      ]
+    },
+    {
+      "index": 25206,
+      "region": "AM",
+      "stations": [
+        "Շիրակավան կառամատույց",
+        "Իսահակյան կառամատույց"
+      ]
+    },
+    {
+      "index": 25207,
+      "region": "PA",
+      "stations": [
+        "Estación de Pasajeros del Atlántico",
+        "PA · C0"
+      ]
+    },
+    {
+      "index": 25208,
+      "region": "PA",
+      "stations": [
+        "Terminal Intermodal del Atlántico",
+        "PA · C0"
+      ]
+    },
+    {
+      "index": 25211,
+      "region": "PA",
+      "stations": [
+        "PA · C3",
+        "PA · C4"
+      ]
+    },
+    {
+      "index": 25214,
+      "region": "PA",
+      "stations": [
+        "PA · C6",
+        "PA · C7"
+      ]
+    },
+    {
+      "index": 25221,
+      "region": "PA",
+      "stations": [
+        "PA · C13",
+        "PA · C14"
+      ]
+    },
+    {
+      "index": 25223,
+      "region": "PA",
+      "stations": [
+        "PA · C15",
+        "PA · C16"
+      ]
+    },
+    {
+      "index": 25227,
+      "region": "PA",
+      "stations": [
+        "PA · C19",
+        "Estación de Pasajeros de Corozal"
+      ]
+    },
+    {
+      "index": 25230,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C0",
+        "Portsmouth Junction"
+      ]
+    },
+    {
+      "index": 25231,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C1",
+        "US-RI · C0"
+      ]
+    },
+    {
+      "index": 25232,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C1",
+        "Hummocks"
+      ]
+    },
+    {
+      "index": 25235,
+      "region": "US-RI",
+      "stations": [
+        "Amtrak Providence Maintenance of Way Base",
+        "Providence"
+      ]
+    },
+    {
+      "index": 25236,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C6",
+        "Providence"
+      ]
+    },
+    {
+      "index": 25239,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C8",
+        "T. F. Green Airport"
+      ]
+    },
+    {
+      "index": 25240,
+      "region": "US-RI",
+      "stations": [
+        "Kingston",
+        "US-RI · C10"
+      ]
+    },
+    {
+      "index": 25242,
+      "region": "US-RI",
+      "stations": [
+        "Wickford Junction",
+        "US-RI · C11"
+      ]
+    },
+    {
+      "index": 25243,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C13",
+        "Kingston"
+      ]
+    },
+    {
+      "index": 25244,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C14",
+        "US-RI · C13"
+      ]
+    },
+    {
+      "index": 25245,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C15",
+        "US-RI · C14"
+      ]
+    },
+    {
+      "index": 25247,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C17",
+        "US-RI · C16"
+      ]
+    },
+    {
+      "index": 25248,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C17",
+        "US-RI · C18"
+      ]
+    },
+    {
+      "index": 25251,
+      "region": "US-RI",
+      "stations": [
+        "T. F. Green Airport",
+        "US-RI · C21"
+      ]
+    },
+    {
+      "index": 25252,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C21",
+        "US-RI · C22"
+      ]
+    },
+    {
+      "index": 25253,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C22",
+        "T. F. Green Airport · J2"
+      ]
+    },
+    {
+      "index": 25255,
+      "region": "US-RI",
+      "stations": [
+        "Woonsocket Depot. Polar Express Train Station",
+        "US-RI · C25"
+      ]
+    },
+    {
+      "index": 25256,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C25",
+        "US-RI · C26"
+      ]
+    },
+    {
+      "index": 25259,
+      "region": "US-RI",
+      "stations": [
+        "US-RI · C28",
+        "Pawtucket/Central Falls · J1"
+      ]
+    },
+    {
+      "index": 25264,
+      "region": "US-RI",
+      "stations": [
+        "Pawtucket/Central Falls · J1",
+        "South Attleboro"
+      ]
+    },
+    {
+      "index": 25266,
+      "region": "SZ",
+      "stations": [
+        "Phuzamoya",
+        "SZ · C0"
+      ]
+    },
+    {
+      "index": 25269,
+      "region": "SZ",
+      "stations": [
+        "SZ · C3",
+        "SZ · C2"
+      ]
+    },
+    {
+      "index": 25275,
+      "region": "SZ",
+      "stations": [
+        "SZ · C9",
+        "SZ · C8"
+      ]
+    },
+    {
+      "index": 25276,
+      "region": "SZ",
+      "stations": [
+        "SZ · C10",
+        "SZ · C9"
+      ]
+    },
+    {
+      "index": 25277,
+      "region": "SZ",
+      "stations": [
+        "SZ · C11",
+        "SZ · C10"
+      ]
+    },
+    {
+      "index": 25278,
+      "region": "SZ",
+      "stations": [
+        "SZ · C12",
+        "SZ · C11"
+      ]
+    },
+    {
+      "index": 25281,
+      "region": "SZ",
+      "stations": [
+        "Phuzamoya",
+        "SZ · C15"
+      ]
+    },
+    {
+      "index": 25282,
+      "region": "SZ",
+      "stations": [
+        "SZ · C15",
+        "SZ · C16"
+      ]
+    },
+    {
+      "index": 25283,
+      "region": "SZ",
+      "stations": [
+        "SZ · C16",
+        "SZ · C17"
+      ]
+    },
+    {
+      "index": 25287,
+      "region": "SZ",
+      "stations": [
+        "SZ · C20",
+        "SZ · C21"
+      ]
+    },
+    {
+      "index": 25295,
+      "region": "SZ",
+      "stations": [
+        "SZ · C29",
+        "SZ · C28"
+      ]
+    },
+    {
+      "index": 25301,
+      "region": "SZ",
+      "stations": [
+        "SZ · C35",
+        "SZ · C34"
+      ]
+    },
+    {
+      "index": 25303,
+      "region": "SZ",
+      "stations": [
+        "Sidvokodvo Coal Terminal",
+        "SZ · C36"
+      ]
+    },
+    {
+      "index": 25305,
+      "region": "SZ",
+      "stations": [
+        "Hlane",
+        "SZ · C39"
+      ]
+    },
+    {
+      "index": 25309,
+      "region": "SZ",
+      "stations": [
+        "Mlawula",
+        "SZ · C43"
+      ]
+    },
+    {
+      "index": 25316,
+      "region": "SZ",
+      "stations": [
+        "SZ · C49",
+        "SZ · C50"
+      ]
+    },
+    {
+      "index": 25317,
+      "region": "SZ",
+      "stations": [
+        "SZ · C50",
+        "SZ · C51"
+      ]
+    },
+    {
+      "index": 25320,
+      "region": "SZ",
+      "stations": [
+        "SZ · C54",
+        "Nsoko"
+      ]
+    },
+    {
+      "index": 25326,
+      "region": "SZ",
+      "stations": [
+        "SZ · C60",
+        "Lusoti Station"
+      ]
+    },
+    {
+      "index": 25333,
+      "region": "TN",
+      "stations": [
+        "الحرايرية",
+        "الزهور 2"
+      ]
+    },
+    {
+      "index": 25334,
+      "region": "TN",
+      "stations": [
+        "النجاح",
+        "السيدة المنوبية"
+      ]
+    },
+    {
+      "index": 25335,
+      "region": "TN",
+      "stations": [
+        "الطيران-الزهور 1",
+        "النجاح"
+      ]
+    },
+    {
+      "index": 25336,
+      "region": "TN",
+      "stations": [
+        "بوقطفة-سيدي حسين",
+        "الحرايرية"
+      ]
+    },
+    {
+      "index": 25344,
+      "region": "TN",
+      "stations": [
+        "بوحجر",
+        "لمطة"
+      ]
+    },
+    {
+      "index": 25348,
+      "region": "TN",
+      "stations": [
+        "مطار المنستير",
+        "TN · C16"
+      ]
+    },
+    {
+      "index": 25353,
+      "region": "TN",
+      "stations": [
+        "الساحلين",
+        "الساحلين سبخة"
+      ]
+    },
+    {
+      "index": 25354,
+      "region": "TN",
+      "stations": [
+        "سوسة المنطقة الصناعية سيدي عبد الحميد",
+        "الساحلين"
+      ]
+    },
+    {
+      "index": 25375,
+      "region": "TN",
+      "stations": [
+        "Tozeur",
+        "TN · C42"
+      ]
+    },
+    {
+      "index": 25381,
+      "region": "TN",
+      "stations": [
+        "TN · C49",
+        "TN · C48"
+      ]
+    },
+    {
+      "index": 25385,
+      "region": "TN",
+      "stations": [
+        "TN · C53",
+        "TN · C52"
+      ]
+    },
+    {
+      "index": 25409,
+      "region": "TN",
+      "stations": [
+        "مساكن · J2",
+        "TN · C76"
+      ]
+    },
+    {
+      "index": 25478,
+      "region": "TN",
+      "stations": [
+        "الفرينة",
+        "خنيس - بنبلة"
+      ]
+    },
+    {
+      "index": 25498,
+      "region": "TN",
+      "stations": [
+        "العوينات",
+        "TN · C166"
+      ]
+    },
+    {
+      "index": 25499,
+      "region": "TN",
+      "stations": [
+        "TN · C166",
+        "TN · C167"
+      ]
+    },
+    {
+      "index": 25500,
+      "region": "TN",
+      "stations": [
+        "TN · C167",
+        "غنوش"
+      ]
+    },
+    {
+      "index": 25518,
+      "region": "TN",
+      "stations": [
+        "سبيطلة",
+        "TN · C186"
+      ]
+    },
+    {
+      "index": 25520,
+      "region": "TN",
+      "stations": [
+        "TN · C187",
+        "TN · C188"
+      ]
+    },
+    {
+      "index": 25521,
+      "region": "TN",
+      "stations": [
+        "TN · C188",
+        "TN · C189"
+      ]
+    },
+    {
+      "index": 25523,
+      "region": "TN",
+      "stations": [
+        "TN · C190",
+        "Jelma"
+      ]
+    },
+    {
+      "index": 25524,
+      "region": "TN",
+      "stations": [
+        "TN · C192",
+        "سبيطلة"
+      ]
+    },
+    {
+      "index": 25530,
+      "region": "TN",
+      "stations": [
+        "TN · C198",
+        "TN · C197"
+      ]
+    },
+    {
+      "index": 25533,
+      "region": "TN",
+      "stations": [
+        "TN · C201",
+        "TN · C200"
+      ]
+    },
+    {
+      "index": 25534,
+      "region": "TN",
+      "stations": [
+        "TN · C201",
+        "Beja Marchandises"
+      ]
+    },
+    {
+      "index": 25566,
+      "region": "TN",
+      "stations": [
+        "بئر بورقبة",
+        "الحمامات"
+      ]
+    },
+    {
+      "index": 25606,
+      "region": "TN",
+      "stations": [
+        "TN · C273",
+        "TN · C274"
+      ]
+    },
+    {
+      "index": 25650,
+      "region": "TN",
+      "stations": [
+        "TN · C318",
+        "سيدي إسماعيل"
+      ]
+    },
+    {
+      "index": 25652,
+      "region": "TN",
+      "stations": [
+        "TN · C320",
+        "TN · C319"
+      ]
+    },
+    {
+      "index": 25654,
+      "region": "TN",
+      "stations": [
+        "TN · C322",
+        "بوسالم"
+      ]
+    },
+    {
+      "index": 25655,
+      "region": "TN",
+      "stations": [
+        "بن بشير",
+        "TN · C322"
+      ]
+    },
+    {
+      "index": 25657,
+      "region": "TN",
+      "stations": [
+        "TN · C324",
+        "محطة جندوبة"
+      ]
+    },
+    {
+      "index": 25666,
+      "region": "TN",
+      "stations": [
+        "وادي الزرقاء",
+        "TN · C334"
+      ]
+    },
+    {
+      "index": 25669,
+      "region": "TN",
+      "stations": [
+        "TN · C336",
+        "TN · C337"
+      ]
+    },
+    {
+      "index": 25672,
+      "region": "TN",
+      "stations": [
+        "TN · C340",
+        "TN · C339"
+      ]
+    },
+    {
+      "index": 25673,
+      "region": "TN",
+      "stations": [
+        "TN · C341",
+        "TN · C340"
+      ]
+    },
+    {
+      "index": 25676,
+      "region": "TN",
+      "stations": [
+        "TN · C344",
+        "TN · C343"
+      ]
+    },
+    {
+      "index": 25678,
+      "region": "TN",
+      "stations": [
+        "TN · C346",
+        "طبربة"
+      ]
+    },
+    {
+      "index": 25679,
+      "region": "TN",
+      "stations": [
+        "TN · C347",
+        "TN · C346"
+      ]
+    },
+    {
+      "index": 25684,
+      "region": "TN",
+      "stations": [
+        "TN · C351",
+        "وادي مليز"
+      ]
+    },
+    {
+      "index": 25685,
+      "region": "TN",
+      "stations": [
+        "وادي مليز",
+        "TN · C353"
+      ]
+    },
+    {
+      "index": 25688,
+      "region": "TN",
+      "stations": [
+        "TN · C355",
+        "TN · C356"
+      ]
+    },
+    {
+      "index": 25690,
+      "region": "TN",
+      "stations": [
+        "TN · C358",
+        "مجاز الباب"
+      ]
+    },
+    {
+      "index": 25691,
+      "region": "TN",
+      "stations": [
+        "TN · C358",
+        "TN · C359"
+      ]
+    },
+    {
+      "index": 25693,
+      "region": "TN",
+      "stations": [
+        "TN · C360",
+        "TN · C361"
+      ]
+    },
+    {
+      "index": 25694,
+      "region": "TN",
+      "stations": [
+        "TN · C361",
+        "برج التومي"
+      ]
+    },
+    {
+      "index": 25695,
+      "region": "TN",
+      "stations": [
+        "تاجروين",
+        "TN · C363"
+      ]
+    },
+    {
+      "index": 25700,
+      "region": "TN",
+      "stations": [
+        "TN · C367",
+        "TN · C368"
+      ]
+    },
+    {
+      "index": 25714,
+      "region": "TN",
+      "stations": [
+        "TN · C381",
+        "Mdhilla"
+      ]
+    },
+    {
+      "index": 25718,
+      "region": "TN",
+      "stations": [
+        "TN · C385",
+        "TN · C386"
+      ]
+    },
+    {
+      "index": 25780,
+      "region": "TN",
+      "stations": [
+        "TN · C447",
+        "TN · C448"
+      ]
+    },
+    {
+      "index": 25784,
+      "region": "TN",
+      "stations": [
+        "TN · C452",
+        "TN · C451"
+      ]
+    },
+    {
+      "index": 25786,
+      "region": "TN",
+      "stations": [
+        "TN · C454",
+        "TN · C453"
+      ]
+    },
+    {
+      "index": 25789,
+      "region": "TN",
+      "stations": [
+        "الزعفران",
+        "TN · C456"
+      ]
+    },
+    {
+      "index": 25790,
+      "region": "TN",
+      "stations": [
+        "TN · C458",
+        "ماطر"
+      ]
+    },
+    {
+      "index": 25791,
+      "region": "TN",
+      "stations": [
+        "TN · C459",
+        "TN · C458"
+      ]
+    },
+    {
+      "index": 25808,
+      "region": "TN",
+      "stations": [
+        "TN · C476",
+        "تينجة"
+      ]
+    },
+    {
+      "index": 25809,
+      "region": "TN",
+      "stations": [
+        "TN · C476",
+        "TN · C477"
+      ]
+    },
+    {
+      "index": 25816,
+      "region": "TN",
+      "stations": [
+        "المصيدة",
+        "بنزرت"
+      ]
+    },
+    {
+      "index": 25817,
+      "region": "TN",
+      "stations": [
+        "Nabeul Marchandise",
+        "محطة نابل"
+      ]
+    },
+    {
+      "index": 25819,
+      "region": "TN",
+      "stations": [
+        "Jedeida",
+        "حي الرياض"
+      ]
+    },
+    {
+      "index": 25823,
+      "region": "TN",
+      "stations": [
+        "السيدة المنوبية",
+        "تونس"
+      ]
+    },
+    {
+      "index": 25835,
+      "region": "TN",
+      "stations": [
+        "المرازقة",
+        "Nabeul Marchandise"
+      ]
+    },
+    {
+      "index": 25837,
+      "region": "TN",
+      "stations": [
+        "TN · C505",
+        "عمر الخيام"
+      ]
+    },
+    {
+      "index": 25838,
+      "region": "TN",
+      "stations": [
+        "الحمامات",
+        "TN · C505"
+      ]
+    },
+    {
+      "index": 25850,
+      "region": "TN",
+      "stations": [
+        "Sidi Nsir",
+        "TN · C518"
+      ]
+    },
+    {
+      "index": 25856,
+      "region": "TN",
+      "stations": [
+        "Mastouta",
+        "مستوتة"
+      ]
+    },
+    {
+      "index": 25859,
+      "region": "EC",
+      "stations": [
+        "EC · C0",
+        "Otavalo"
+      ]
+    },
+    {
+      "index": 25865,
+      "region": "EC",
+      "stations": [
+        "Ibarra",
+        "EC · C5"
+      ]
+    },
+    {
+      "index": 25867,
+      "region": "EC",
+      "stations": [
+        "EC · C8",
+        "EC · C7"
+      ]
+    },
+    {
+      "index": 25869,
+      "region": "EC",
+      "stations": [
+        "Chimbacalle",
+        "EC · C10"
+      ]
+    },
+    {
+      "index": 25871,
+      "region": "EC",
+      "stations": [
+        "EC · C11",
+        "EC · C12"
+      ]
+    },
+    {
+      "index": 25872,
+      "region": "EC",
+      "stations": [
+        "EC · C12",
+        "EC · C13"
+      ]
+    },
+    {
+      "index": 25875,
+      "region": "EC",
+      "stations": [
+        "Latacunga",
+        "EC · C16"
+      ]
+    },
+    {
+      "index": 25880,
+      "region": "EC",
+      "stations": [
+        "EC · C21",
+        "EC · C20"
+      ]
+    },
+    {
+      "index": 25881,
+      "region": "EC",
+      "stations": [
+        "EC · C22",
+        "EC · C21"
+      ]
+    },
+    {
+      "index": 25882,
+      "region": "EC",
+      "stations": [
+        "EC · C23",
+        "EC · C22"
+      ]
+    },
+    {
+      "index": 25885,
+      "region": "EC",
+      "stations": [
+        "EC · C26",
+        "Alausí"
+      ]
+    },
+    {
+      "index": 25887,
+      "region": "EC",
+      "stations": [
+        "EC · C28",
+        "Alausí"
+      ]
+    },
+    {
+      "index": 25889,
+      "region": "EC",
+      "stations": [
+        "EC · C29",
+        "EC · C30"
+      ]
+    },
+    {
+      "index": 25890,
+      "region": "EC",
+      "stations": [
+        "EC · C30",
+        "EC · C31"
+      ]
+    },
+    {
+      "index": 25891,
+      "region": "EC",
+      "stations": [
+        "EC · C32",
+        "EC · C31"
+      ]
+    },
+    {
+      "index": 25892,
+      "region": "EC",
+      "stations": [
+        "EC · C32",
+        "EC · C33"
+      ]
+    },
+    {
+      "index": 25896,
+      "region": "EC",
+      "stations": [
+        "EC · C37",
+        "EC · C36"
+      ]
+    },
+    {
+      "index": 25897,
+      "region": "EC",
+      "stations": [
+        "Guamote",
+        "EC · C37"
+      ]
+    },
+    {
+      "index": 25902,
+      "region": "EC",
+      "stations": [
+        "Ambato",
+        "EC · C43"
+      ]
+    },
+    {
+      "index": 25909,
+      "region": "EC",
+      "stations": [
+        "EC · C50",
+        "EC · C49"
+      ]
+    },
+    {
+      "index": 25910,
+      "region": "EC",
+      "stations": [
+        "San Miguel de Salcedo",
+        "EC · C50"
+      ]
+    },
+    {
+      "index": 25911,
+      "region": "EC",
+      "stations": [
+        "EC · C52",
+        "Guamote"
+      ]
+    },
+    {
+      "index": 25913,
+      "region": "EC",
+      "stations": [
+        "Mancheno",
+        "EC · C53"
+      ]
+    },
+    {
+      "index": 25926,
+      "region": "EC",
+      "stations": [
+        "Olimpo",
+        "EC · C67"
+      ]
+    },
+    {
+      "index": 25927,
+      "region": "EC",
+      "stations": [
+        "EC · C67",
+        "Huigra"
+      ]
+    },
+    {
+      "index": 25928,
+      "region": "EC",
+      "stations": [
+        "EC · C69",
+        "Olimpo"
+      ]
+    },
+    {
+      "index": 25929,
+      "region": "EC",
+      "stations": [
+        "EC · C70",
+        "EC · C69"
+      ]
+    },
+    {
+      "index": 25930,
+      "region": "EC",
+      "stations": [
+        "EC · C71",
+        "EC · C70"
+      ]
+    },
+    {
+      "index": 25931,
+      "region": "EC",
+      "stations": [
+        "EC · C72",
+        "EC · C71"
+      ]
+    },
+    {
+      "index": 25933,
+      "region": "EC",
+      "stations": [
+        "EC · C74",
+        "EC · C73"
+      ]
+    },
+    {
+      "index": 25934,
+      "region": "EC",
+      "stations": [
+        "Bucay",
+        "EC · C74"
+      ]
+    },
+    {
+      "index": 25937,
+      "region": "EC",
+      "stations": [
+        "EC · C77",
+        "Machachi"
+      ]
+    },
+    {
+      "index": 25938,
+      "region": "EC",
+      "stations": [
+        "EC · C79",
+        "Hoja Blanca"
+      ]
+    },
+    {
+      "index": 25940,
+      "region": "EC",
+      "stations": [
+        "EC · C81",
+        "Hoja Blanca"
+      ]
+    },
+    {
+      "index": 25941,
+      "region": "EC",
+      "stations": [
+        "Salinas",
+        "EC · C81"
+      ]
+    },
+    {
+      "index": 25942,
+      "region": "EC",
+      "stations": [
+        "EC · C83",
+        "Huigra"
+      ]
+    },
+    {
+      "index": 25943,
+      "region": "EC",
+      "stations": [
+        "EC · C83",
+        "EC · C84"
+      ]
+    },
+    {
+      "index": 25944,
+      "region": "EC",
+      "stations": [
+        "EC · C84",
+        "EC · C85"
+      ]
+    },
+    {
+      "index": 25950,
+      "region": "EC",
+      "stations": [
+        "EC · C90",
+        "EC · C91"
+      ]
+    },
+    {
+      "index": 25951,
+      "region": "EC",
+      "stations": [
+        "EC · C91",
+        "Yaguachi"
+      ]
+    },
+    {
+      "index": 25954,
+      "region": "EC",
+      "stations": [
+        "EC · C94",
+        "EC · C95"
+      ]
+    },
+    {
+      "index": 25964,
+      "region": "EC",
+      "stations": [
+        "EC · C104",
+        "EC · C105"
+      ]
+    },
+    {
+      "index": 25971,
+      "region": "EC",
+      "stations": [
+        "EC · C111",
+        "EC · C112"
+      ]
+    },
+    {
+      "index": 25976,
+      "region": "EC",
+      "stations": [
+        "Milagro",
+        "EC · C116"
+      ]
+    },
+    {
+      "index": 25977,
+      "region": "EC",
+      "stations": [
+        "Naranjito",
+        "EC · C118"
+      ]
+    },
+    {
+      "index": 25983,
+      "region": "LK",
+      "stations": [
+        "Wellawatta",
+        "Dehiwala"
+      ]
+    },
+    {
+      "index": 25996,
+      "region": "LK",
+      "stations": [
+        "Railway Station, Mannar",
+        "LK · C14"
+      ]
+    },
+    {
+      "index": 25997,
+      "region": "LK",
+      "stations": [
+        "LK · C14",
+        "LK · C15"
+      ]
+    },
+    {
+      "index": 26000,
+      "region": "LK",
+      "stations": [
+        "Cotta Road",
+        "Narahenpita"
+      ]
+    },
+    {
+      "index": 26002,
+      "region": "LK",
+      "stations": [
+        "Narahenpita",
+        "Kirulapona"
+      ]
+    },
+    {
+      "index": 26006,
+      "region": "LK",
+      "stations": [
+        "Kosgama",
+        "Puwakpitiya"
+      ]
+    },
+    {
+      "index": 26007,
+      "region": "LK",
+      "stations": [
+        "Kadugoda",
+        "Waga"
+      ]
+    },
+    {
+      "index": 26008,
+      "region": "LK",
+      "stations": [
+        "Waga",
+        "Morakele"
+      ]
+    },
+    {
+      "index": 26010,
+      "region": "LK",
+      "stations": [
+        "Liyanwala",
+        "Padukka"
+      ]
+    },
+    {
+      "index": 26011,
+      "region": "LK",
+      "stations": [
+        "Padukka",
+        "Angampitya"
+      ]
+    },
+    {
+      "index": 26016,
+      "region": "LK",
+      "stations": [
+        "Bangadeniya",
+        "Manuwangama"
+      ]
+    },
+    {
+      "index": 26017,
+      "region": "LK",
+      "stations": [
+        "Kiriyankalli",
+        "Battulu Oya"
+      ]
+    },
+    {
+      "index": 26021,
+      "region": "LK",
+      "stations": [
+        "Nelumpokuna",
+        "Kudawewa"
+      ]
+    },
+    {
+      "index": 26025,
+      "region": "LK",
+      "stations": [
+        "Madurankuli",
+        "LK · C42"
+      ]
+    },
+    {
+      "index": 26027,
+      "region": "LK",
+      "stations": [
+        "Battulu Oya",
+        "LK · C44"
+      ]
+    },
+    {
+      "index": 26028,
+      "region": "LK",
+      "stations": [
+        "Pinwatta",
+        "Wadduwa"
+      ]
+    },
+    {
+      "index": 26031,
+      "region": "LK",
+      "stations": [
+        "Katukurunda",
+        "Payagala North"
+      ]
+    },
+    {
+      "index": 26032,
+      "region": "LK",
+      "stations": [
+        "Induruwa",
+        "Maha Induruwa"
+      ]
+    },
+    {
+      "index": 26033,
+      "region": "LK",
+      "stations": [
+        "Bentota",
+        "Induruwa"
+      ]
+    },
+    {
+      "index": 26034,
+      "region": "LK",
+      "stations": [
+        "Maha Induruwa",
+        "Kosgoda"
+      ]
+    },
+    {
+      "index": 26035,
+      "region": "LK",
+      "stations": [
+        "Payagala South",
+        "Maggona"
+      ]
+    },
+    {
+      "index": 26036,
+      "region": "LK",
+      "stations": [
+        "Maggona",
+        "Beruwala"
+      ]
+    },
+    {
+      "index": 26039,
+      "region": "LK",
+      "stations": [
+        "Beruwala",
+        "Hettimulla"
+      ]
+    },
+    {
+      "index": 26040,
+      "region": "LK",
+      "stations": [
+        "Payagala North",
+        "Payagala South"
+      ]
+    },
+    {
+      "index": 26042,
+      "region": "LK",
+      "stations": [
+        "Madampagama",
+        "Akurala"
+      ]
+    },
+    {
+      "index": 26047,
+      "region": "LK",
+      "stations": [
+        "Katugoda",
+        "Unawatuna"
+      ]
+    },
+    {
+      "index": 26049,
+      "region": "LK",
+      "stations": [
+        "LK · C66",
+        "Talpe"
+      ]
+    },
+    {
+      "index": 26052,
+      "region": "LK",
+      "stations": [
+        "Polgahawela Junction",
+        "Panaliya"
+      ]
+    },
+    {
+      "index": 26056,
+      "region": "LK",
+      "stations": [
+        "Wilwatta",
+        "Botale"
+      ]
+    },
+    {
+      "index": 26060,
+      "region": "LK",
+      "stations": [
+        "Hiriyala",
+        "Ganewatte"
+      ]
+    },
+    {
+      "index": 26061,
+      "region": "LK",
+      "stations": [
+        "Nagollagama",
+        "Hiriyala"
+      ]
+    },
+    {
+      "index": 26064,
+      "region": "LK",
+      "stations": [
+        "LK · C82",
+        "LK · C81"
+      ]
+    },
+    {
+      "index": 26065,
+      "region": "LK",
+      "stations": [
+        "Galgamuwa",
+        "LK · C82"
+      ]
+    },
+    {
+      "index": 26067,
+      "region": "LK",
+      "stations": [
+        "Wellawa",
+        "Muttetugala"
+      ]
+    },
+    {
+      "index": 26068,
+      "region": "LK",
+      "stations": [
+        "Anuradhapura New Town",
+        "Srawasthipura"
+      ]
+    },
+    {
+      "index": 26069,
+      "region": "LK",
+      "stations": [
+        "Srawasthipura",
+        "LK · C87"
+      ]
+    },
+    {
+      "index": 26071,
+      "region": "LK",
+      "stations": [
+        "Kurunegala",
+        "Nailiya"
+      ]
+    },
+    {
+      "index": 26080,
+      "region": "LK",
+      "stations": [
+        "Thambuttegama",
+        "LK · C98"
+      ]
+    },
+    {
+      "index": 26081,
+      "region": "LK",
+      "stations": [
+        "LK · C98",
+        "Senarathgama"
+      ]
+    },
+    {
+      "index": 26089,
+      "region": "LK",
+      "stations": [
+        "Parasangaswewa Railway Station",
+        "LK · C107"
+      ]
+    },
+    {
+      "index": 26090,
+      "region": "LK",
+      "stations": [
+        "LK · C107",
+        "Saliyapura"
+      ]
+    },
+    {
+      "index": 26115,
+      "region": "LK",
+      "stations": [
+        "LK · C133",
+        "LK · C132"
+      ]
+    },
+    {
+      "index": 26119,
+      "region": "LK",
+      "stations": [
+        "LK · C137",
+        "Habarana"
+      ]
+    },
+    {
+      "index": 26124,
+      "region": "LK",
+      "stations": [
+        "LK · C142",
+        "Galoya Junction Railway Station"
+      ]
+    },
+    {
+      "index": 26127,
+      "region": "LK",
+      "stations": [
+        "LK · C145",
+        "LK · C144"
+      ]
+    },
+    {
+      "index": 26130,
+      "region": "LK",
+      "stations": [
+        "Kantale",
+        "Agbopura"
+      ]
+    },
+    {
+      "index": 26138,
+      "region": "LK",
+      "stations": [
+        "Polonnaruwa",
+        "Gallella"
+      ]
+    },
+    {
+      "index": 26139,
+      "region": "LK",
+      "stations": [
+        "LK · C157",
+        "Polonnaruwa"
+      ]
+    },
+    {
+      "index": 26140,
+      "region": "LK",
+      "stations": [
+        "Parakum Uyana",
+        "LK · C157"
+      ]
+    },
+    {
+      "index": 26147,
+      "region": "LK",
+      "stations": [
+        "LK · C165",
+        "Valaichchenai"
+      ]
+    },
+    {
+      "index": 26151,
+      "region": "LK",
+      "stations": [
+        "Pattam Paha",
+        "Wattegama"
+      ]
+    },
+    {
+      "index": 26152,
+      "region": "LK",
+      "stations": [
+        "Gangoda",
+        "Ihalakotte"
+      ]
+    },
+    {
+      "index": 26157,
+      "region": "LK",
+      "stations": [
+        "Balana",
+        "Kadugannawa"
+      ]
+    },
+    {
+      "index": 26158,
+      "region": "LK",
+      "stations": [
+        "Matale",
+        "Elwala"
+      ]
+    },
+    {
+      "index": 26160,
+      "region": "LK",
+      "stations": [
+        "Kadugannawa",
+        "Pilimatalawa"
+      ]
+    },
+    {
+      "index": 26161,
+      "region": "LK",
+      "stations": [
+        "Katugastota",
+        "Palle Talawinna"
+      ]
+    },
+    {
+      "index": 26162,
+      "region": "LK",
+      "stations": [
+        "Katugastota",
+        "Mawilmada"
+      ]
+    },
+    {
+      "index": 26164,
+      "region": "LK",
+      "stations": [
+        "Peradeniya Jct.",
+        "Koshinna"
+      ]
+    },
+    {
+      "index": 26166,
+      "region": "LK",
+      "stations": [
+        "Ulapane",
+        "Pallegama"
+      ]
+    },
+    {
+      "index": 26167,
+      "region": "LK",
+      "stations": [
+        "Galboda",
+        "Penrose"
+      ]
+    },
+    {
+      "index": 26168,
+      "region": "LK",
+      "stations": [
+        "LK · C186",
+        "Galboda"
+      ]
+    },
+    {
+      "index": 26171,
+      "region": "LK",
+      "stations": [
+        "Rozelle",
+        "Hatton"
+      ]
+    },
+    {
+      "index": 26173,
+      "region": "LK",
+      "stations": [
+        "Hightenford",
+        "Inguru Oya"
+      ]
+    },
+    {
+      "index": 26175,
+      "region": "LK",
+      "stations": [
+        "LK · C193",
+        "Ohiya"
+      ]
+    },
+    {
+      "index": 26176,
+      "region": "LK",
+      "stations": [
+        "Pattipola",
+        "LK · C193"
+      ]
+    },
+    {
+      "index": 26177,
+      "region": "LK",
+      "stations": [
+        "Ohiya",
+        "LK · C195"
+      ]
+    },
+    {
+      "index": 26179,
+      "region": "LK",
+      "stations": [
+        "Idalgashinna",
+        "Glenanore Railway Station"
+      ]
+    },
+    {
+      "index": 26180,
+      "region": "LK",
+      "stations": [
+        "Hali-Ela",
+        "Uduwara"
+      ]
+    },
+    {
+      "index": 26183,
+      "region": "LK",
+      "stations": [
+        "LK · C201",
+        "Demodera"
+      ]
+    },
+    {
+      "index": 26185,
+      "region": "LK",
+      "stations": [
+        "Demodera",
+        "LK · C203"
+      ]
+    },
+    {
+      "index": 26186,
+      "region": "LK",
+      "stations": [
+        "Ella Railway Station",
+        "LK · C203"
+      ]
+    },
+    {
+      "index": 26187,
+      "region": "LK",
+      "stations": [
+        "Kotagala",
+        "LK · C205"
+      ]
+    },
+    {
+      "index": 26188,
+      "region": "LK",
+      "stations": [
+        "LK · C205",
+        "Hatton"
+      ]
+    },
+    {
+      "index": 26190,
+      "region": "LK",
+      "stations": [
+        "LK · C207",
+        "Talawakele"
+      ]
+    },
+    {
+      "index": 26192,
+      "region": "LK",
+      "stations": [
+        "LK · C209",
+        "Peradeniya Jct."
+      ]
+    },
+    {
+      "index": 26193,
+      "region": "LK",
+      "stations": [
+        "Weherahena",
+        "Kekanadura"
+      ]
+    },
+    {
+      "index": 26194,
+      "region": "LK",
+      "stations": [
+        "Railway Station Matara",
+        "Weherahena"
+      ]
+    },
+    {
+      "index": 26198,
+      "region": "LK",
+      "stations": [
+        "LK · C215",
+        "LK · C216"
+      ]
+    },
+    {
+      "index": 26200,
+      "region": "LK",
+      "stations": [
+        "LK · C217",
+        "LK · C218"
+      ]
+    },
+    {
+      "index": 26203,
+      "region": "LK",
+      "stations": [
+        "Kokkuvil",
+        "Jaffna"
+      ]
+    },
+    {
+      "index": 26206,
+      "region": "LK",
+      "stations": [
+        "Secretariat",
+        "Colombo Fort"
+      ]
+    },
+    {
+      "index": 26207,
+      "region": "LK",
+      "stations": [
+        "Colombo Fort",
+        "Maradana"
+      ]
+    },
+    {
+      "index": 26209,
+      "region": "LK",
+      "stations": [
+        "Talpe",
+        "Habaraduwa"
+      ]
+    },
+    {
+      "index": 26210,
+      "region": "LK",
+      "stations": [
+        "Midigama",
+        "Kumbalgama"
+      ]
+    },
+    {
+      "index": 26212,
+      "region": "LK",
+      "stations": [
+        "Ahangama",
+        "Midigama"
+      ]
+    },
+    {
+      "index": 26213,
+      "region": "LK",
+      "stations": [
+        "Thampalakamam",
+        "Mullipotana"
+      ]
+    },
+    {
+      "index": 26216,
+      "region": "LK",
+      "stations": [
+        "LK · C233",
+        "LK · C234"
+      ]
+    },
+    {
+      "index": 26223,
+      "region": "LK",
+      "stations": [
+        "Pinnawala",
+        "Angampitya"
+      ]
+    },
+    {
+      "index": 26225,
+      "region": "LK",
+      "stations": [
+        "Kelaniya",
+        "Dematagoda"
+      ]
+    },
+    {
+      "index": 26231,
+      "region": "LK",
+      "stations": [
+        "LK · C248",
+        "Chettikulam Station"
+      ]
+    },
+    {
+      "index": 26233,
+      "region": "LK",
+      "stations": [
+        "Egoda Uyana",
+        "Panadura"
+      ]
+    },
+    {
+      "index": 26238,
+      "region": "LK",
+      "stations": [
+        "Balapitiya",
+        "Andadola"
+      ]
+    },
+    {
+      "index": 26246,
+      "region": "LK",
+      "stations": [
+        "Hettimulla",
+        "Aluthgama"
+      ]
+    },
+    {
+      "index": 26248,
+      "region": "LK",
+      "stations": [
+        "Nawalapitiya",
+        "Hightenford"
+      ]
+    },
+    {
+      "index": 26249,
+      "region": "LK",
+      "stations": [
+        "Kalawewa",
+        "LK · C267"
+      ]
+    },
+    {
+      "index": 26254,
+      "region": "LK",
+      "stations": [
+        "LK · C271",
+        "LK · C272"
+      ]
+    },
+    {
+      "index": 26260,
+      "region": "LK",
+      "stations": [
+        "Viralmurippuwa",
+        "Madegama"
+      ]
+    },
+    {
+      "index": 26267,
+      "region": "LK",
+      "stations": [
+        "LK · C284",
+        "Puliyankulam"
+      ]
+    },
+    {
+      "index": 26269,
+      "region": "LK",
+      "stations": [
+        "Mirissa",
+        "Kamburugamuwa"
+      ]
+    },
+    {
+      "index": 26277,
+      "region": "LK",
+      "stations": [
+        "Radella",
+        "Nanu Oya"
+      ]
+    },
+    {
+      "index": 26286,
+      "region": "LK",
+      "stations": [
+        "Peradeniya Jct.",
+        "Sarasavi Uyana"
+      ]
+    },
+    {
+      "index": 26289,
+      "region": "LK",
+      "stations": [
+        "Weligama",
+        "Polwathumodara"
+      ]
+    },
+    {
+      "index": 26292,
+      "region": "LK",
+      "stations": [
+        "Great Western",
+        "Radella"
+      ]
+    },
+    {
+      "index": 26293,
+      "region": "LK",
+      "stations": [
+        "Yatagama",
+        "Rambukkana"
+      ]
+    },
+    {
+      "index": 26296,
+      "region": "LK",
+      "stations": [
+        "Welikanda",
+        "Aselapura"
+      ]
+    },
+    {
+      "index": 26297,
+      "region": "LK",
+      "stations": [
+        "Sevanapitiya",
+        "Welikanda"
+      ]
+    },
+    {
+      "index": 26305,
+      "region": "LK",
+      "stations": [
+        "Watagoda",
+        "Talawakele"
+      ]
+    },
+    {
+      "index": 26307,
+      "region": "LK",
+      "stations": [
+        "Ambepussa",
+        "Yaththalgoda"
+      ]
+    },
+    {
+      "index": 26313,
+      "region": "LK",
+      "stations": [
+        "Beliatte",
+        "LK · C331"
+      ]
+    },
+    {
+      "index": 26314,
+      "region": "LK",
+      "stations": [
+        "LK · C331",
+        "LK · C332"
+      ]
+    },
+    {
+      "index": 26315,
+      "region": "LK",
+      "stations": [
+        "Wewrukannala",
+        "LK · C332"
+      ]
+    },
+    {
+      "index": 26316,
+      "region": "LK",
+      "stations": [
+        "Ambalangoda",
+        "Madampagama"
+      ]
+    },
+    {
+      "index": 26320,
+      "region": "LK",
+      "stations": [
+        "Galle",
+        "Katugoda"
+      ]
+    },
+    {
+      "index": 26327,
+      "region": "LK",
+      "stations": [
+        "Uda Talawinna",
+        "Meegammana"
+      ]
+    },
+    {
+      "index": 26328,
+      "region": "LK",
+      "stations": [
+        "Angulana",
+        "Lunawa"
+      ]
+    },
+    {
+      "index": 26331,
+      "region": "LK",
+      "stations": [
+        "Bambalapitiya",
+        "Wellawatta"
+      ]
+    },
+    {
+      "index": 26336,
+      "region": "LK",
+      "stations": [
+        "Bambaranda",
+        "Wewrukannala"
+      ]
+    },
+    {
+      "index": 26337,
+      "region": "LK",
+      "stations": [
+        "Kekanadura",
+        "Bambaranda"
+      ]
+    },
+    {
+      "index": 26340,
+      "region": "LK",
+      "stations": [
+        "Ganemulla",
+        "Yagoda"
+      ]
+    },
+    {
+      "index": 26341,
+      "region": "LK",
+      "stations": [
+        "Yagoda",
+        "Gampaha"
+      ]
+    },
+    {
+      "index": 26349,
+      "region": "LK",
+      "stations": [
+        "Megalegoda",
+        "Bemmulla"
+      ]
+    },
+    {
+      "index": 26350,
+      "region": "LK",
+      "stations": [
+        "Bemmulla",
+        "Daraluwa"
+      ]
+    },
+    {
+      "index": 26351,
+      "region": "LK",
+      "stations": [
+        "Bemmulla",
+        "Magalegoda"
+      ]
+    },
+    {
+      "index": 26352,
+      "region": "LK",
+      "stations": [
+        "Gampaha",
+        "Daraluwa"
+      ]
+    },
+    {
+      "index": 26355,
+      "region": "LK",
+      "stations": [
+        "Seeduwa",
+        "Alawathupitiya"
+      ]
+    },
+    {
+      "index": 26356,
+      "region": "LK",
+      "stations": [
+        "Kudahakapola",
+        "Tudella"
+      ]
+    },
+    {
+      "index": 26357,
+      "region": "LK",
+      "stations": [
+        "Tudella",
+        "Ja ela"
+      ]
+    },
+    {
+      "index": 26365,
+      "region": "LK",
+      "stations": [
+        "Kumarakanda",
+        "Dodanduwa"
+      ]
+    },
+    {
+      "index": 26367,
+      "region": "LK",
+      "stations": [
+        "Boossa",
+        "Gintota"
+      ]
+    },
+    {
+      "index": 26368,
+      "region": "LK",
+      "stations": [
+        "Secretariat",
+        "Kompannavidiya"
+      ]
+    },
+    {
+      "index": 26369,
+      "region": "LK",
+      "stations": [
+        "Kompannavidiya",
+        "Kollupitiya"
+      ]
+    },
+    {
+      "index": 26370,
+      "region": "LK",
+      "stations": [
+        "Piyadigama",
+        "Richmond Hill"
+      ]
+    },
+    {
+      "index": 26373,
+      "region": "LK",
+      "stations": [
+        "Hikkaduwa",
+        "Thiranagama"
+      ]
+    },
+    {
+      "index": 26374,
+      "region": "LK",
+      "stations": [
+        "Seenigama",
+        "Hikkaduwa"
+      ]
+    },
+    {
+      "index": 26375,
+      "region": "LK",
+      "stations": [
+        "Richmond Hill",
+        "Galle"
+      ]
+    },
+    {
+      "index": 26378,
+      "region": "LK",
+      "stations": [
+        "Kalutara North",
+        "Kalutara South"
+      ]
+    },
+    {
+      "index": 26379,
+      "region": "LK",
+      "stations": [
+        "Aluthgama",
+        "Bentota"
+      ]
+    },
+    {
+      "index": 26384,
+      "region": "LK",
+      "stations": [
+        "LK · C402",
+        "Manampitiya"
+      ]
+    },
+    {
+      "index": 26385,
+      "region": "LK",
+      "stations": [
+        "Gallella",
+        "LK · C402"
+      ]
+    },
+    {
+      "index": 26388,
+      "region": "LK",
+      "stations": [
+        "Diyatalawa",
+        "LK · C406"
+      ]
+    },
+    {
+      "index": 26390,
+      "region": "LK",
+      "stations": [
+        "Diyatalawa",
+        "LK · C408"
+      ]
+    },
+    {
+      "index": 26391,
+      "region": "LK",
+      "stations": [
+        "Bandarawela",
+        "LK · C408"
+      ]
+    },
+    {
+      "index": 26392,
+      "region": "LK",
+      "stations": [
+        "Bandarawela",
+        "Kinigama"
+      ]
+    },
+    {
+      "index": 26393,
+      "region": "LK",
+      "stations": [
+        "Heel-Oya",
+        "Kinigama"
+      ]
+    },
+    {
+      "index": 26400,
+      "region": "LK",
+      "stations": [
+        "Bothalapitiya",
+        "Weligalla"
+      ]
+    },
+    {
+      "index": 26401,
+      "region": "LK",
+      "stations": [
+        "Rideethenna",
+        "Punani"
+      ]
+    },
+    {
+      "index": 26403,
+      "region": "LK",
+      "stations": [
+        "Negombo",
+        "Kurana"
+      ]
+    },
+    {
+      "index": 26404,
+      "region": "LK",
+      "stations": [
+        "Waikkala",
+        "Kochchikade"
+      ]
+    },
+    {
+      "index": 26413,
+      "region": "LK",
+      "stations": [
+        "Walgama",
+        "Matara"
+      ]
+    },
+    {
+      "index": 26414,
+      "region": "LK",
+      "stations": [
+        "Hingurakgoda",
+        "Hathamuna"
+      ]
+    },
+    {
+      "index": 26415,
+      "region": "LK",
+      "stations": [
+        "LK · C433",
+        "Hingurakgoda"
+      ]
+    },
+    {
+      "index": 26417,
+      "region": "LK",
+      "stations": [
+        "Kathaluwa",
+        "Ahangama"
+      ]
+    },
+    {
+      "index": 26423,
+      "region": "LK",
+      "stations": [
+        "Gampola",
+        "Kahatapitiya"
+      ]
+    },
+    {
+      "index": 26424,
+      "region": "LK",
+      "stations": [
+        "Gampola",
+        "Wallahagoda"
+      ]
+    },
+    {
+      "index": 26425,
+      "region": "LK",
+      "stations": [
+        "Aselapura",
+        "Rideethenna"
+      ]
+    },
+    {
+      "index": 26426,
+      "region": "LK",
+      "stations": [
+        "Ella",
+        "Kithalella"
+      ]
+    },
+    {
+      "index": 26427,
+      "region": "LK",
+      "stations": [
+        "Kithalella",
+        "Heeloya"
+      ]
+    },
+    {
+      "index": 26437,
+      "region": "LK",
+      "stations": [
+        "Koggala",
+        "Kathaluwa"
+      ]
+    },
+    {
+      "index": 26439,
+      "region": "LK",
+      "stations": [
+        "Anuradhapura School",
+        "Anuradhapura New Town"
+      ]
+    },
+    {
+      "index": 26440,
+      "region": "LK",
+      "stations": [
+        "LK · C458",
+        "Minneriya"
+      ]
+    },
+    {
+      "index": 26442,
+      "region": "LK",
+      "stations": [
+        "Galoya Junction",
+        "LK · C459"
+      ]
+    },
+    {
+      "index": 26446,
+      "region": "LK",
+      "stations": [
+        "Jayanthipura",
+        "Laksha Uyana"
+      ]
+    },
+    {
+      "index": 26448,
+      "region": "LK",
+      "stations": [
+        "Hathamuna",
+        "Jayanthipura"
+      ]
+    },
+    {
+      "index": 26449,
+      "region": "LK",
+      "stations": [
+        "Anuradhapura",
+        "Anuradhapura School"
+      ]
+    },
+    {
+      "index": 26452,
+      "region": "LK",
+      "stations": [
+        "Rajawatta",
+        "Randles Hill"
+      ]
+    }
+  ],
+  "revision": "auto1-cf2d51f5e8e76712d74ce299a8a0fc676d3cee8ebbf39c8914ae36fe71a4ed11",
+  "exits": 52910,
+  "details": [
+    {
+      "hub": "LV/n7799405223",
+      "regions": {
+        "CZ": 3462,
+        "DE": 11554,
+        "EE": 275,
+        "LT": 442,
+        "LV": 471,
+        "PL": 5332,
+        "SK": 1168
+      },
+      "sites": 22704,
+      "links": 23595,
+      "cutEdges": 5660,
+      "tagged": 14132,
+      "taggedCutEdges": 3172,
+      "european": true
+    },
+    {
+      "hub": "TN/n4024305577",
+      "regions": {
+        "TN": 522
+      },
+      "sites": 522,
+      "links": 527,
+      "cutEdges": 218,
+      "tagged": 213,
+      "taggedCutEdges": 66,
+      "european": false
+    },
+    {
+      "hub": "UY/n10775047659",
+      "regions": {
+        "UY": 376
+      },
+      "sites": 376,
+      "links": 376,
+      "cutEdges": 318,
+      "tagged": 113,
+      "taggedCutEdges": 103,
+      "european": false
+    },
+    {
+      "hub": "LK/n1140291390",
+      "regions": {
+        "LK": 341
+      },
+      "sites": 341,
+      "links": 340,
+      "cutEdges": 340,
+      "tagged": 100,
+      "taggedCutEdges": 100,
+      "european": false
+    },
+    {
+      "hub": "AM/n10778863051",
+      "regions": {
+        "AM": 204
+      },
+      "sites": 204,
+      "links": 203,
+      "cutEdges": 203,
+      "tagged": 99,
+      "taggedCutEdges": 99,
+      "european": false
+    },
+    {
+      "hub": "BW/n11292694674",
+      "regions": {
+        "BW": 172
+      },
+      "sites": 172,
+      "links": 171,
+      "cutEdges": 171,
+      "tagged": 38,
+      "taggedCutEdges": 38,
+      "european": false
+    },
+    {
+      "hub": "AU-TAS/w208232681",
+      "regions": {
+        "AU-TAS": 170
+      },
+      "sites": 170,
+      "links": 169,
+      "cutEdges": 169,
+      "tagged": 40,
+      "taggedCutEdges": 40,
+      "european": false
+    },
+    {
+      "hub": "EC/n1625183253",
+      "regions": {
+        "EC": 110
+      },
+      "sites": 110,
+      "links": 109,
+      "cutEdges": 109,
+      "tagged": 39,
+      "taggedCutEdges": 39,
+      "european": false
+    },
+    {
+      "hub": "LK/n10046923330",
+      "regions": {
+        "LK": 102
+      },
+      "sites": 102,
+      "links": 101,
+      "cutEdges": 101,
+      "tagged": 48,
+      "taggedCutEdges": 48,
+      "european": false
+    },
+    {
+      "hub": "SZ/n11133533211",
+      "regions": {
+        "SZ": 67
+      },
+      "sites": 67,
+      "links": 66,
+      "cutEdges": 66,
+      "tagged": 19,
+      "taggedCutEdges": 19,
+      "european": false
+    },
+    {
+      "hub": "US-DE/n7021114141",
+      "regions": {
+        "US-DE": 45
+      },
+      "sites": 45,
+      "links": 46,
+      "cutEdges": 26,
+      "tagged": 22,
+      "taggedCutEdges": 9,
+      "european": false
+    },
+    {
+      "hub": "HK/n6610744414",
+      "regions": {
+        "HK": 27
+      },
+      "sites": 27,
+      "links": 26,
+      "cutEdges": 26,
+      "tagged": 26,
+      "taggedCutEdges": 26,
+      "european": false
+    },
+    {
+      "hub": "PA/n11511140209",
+      "regions": {
+        "PA": 24
+      },
+      "sites": 24,
+      "links": 23,
+      "cutEdges": 23,
+      "tagged": 7,
+      "taggedCutEdges": 7,
+      "european": false
+    },
+    {
+      "hub": "US-RI/n3280065972",
+      "regions": {
+        "US-RI": 24
+      },
+      "sites": 24,
+      "links": 24,
+      "cutEdges": 20,
+      "tagged": 13,
+      "taggedCutEdges": 13,
+      "european": false
+    },
+    {
+      "hub": "SK/n9648125359",
+      "regions": {
+        "SK": 22
+      },
+      "sites": 22,
+      "links": 21,
+      "cutEdges": 21,
+      "tagged": 10,
+      "taggedCutEdges": 10,
+      "european": true
+    },
+    {
+      "hub": "PL/n289639432",
+      "regions": {
+        "PL": 21
+      },
+      "sites": 21,
+      "links": 20,
+      "cutEdges": 20,
+      "tagged": 3,
+      "taggedCutEdges": 3,
+      "european": true
+    },
+    {
+      "hub": "DE/n13790173558",
+      "regions": {
+        "DE": 20
+      },
+      "sites": 20,
+      "links": 19,
+      "cutEdges": 19,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n3175310454",
+      "regions": {
+        "DE": 20
+      },
+      "sites": 20,
+      "links": 19,
+      "cutEdges": 19,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": true
+    },
+    {
+      "hub": "PL/n10766752768",
+      "regions": {
+        "PL": 19
+      },
+      "sites": 19,
+      "links": 18,
+      "cutEdges": 18,
+      "tagged": 16,
+      "taggedCutEdges": 16,
+      "european": true
+    },
+    {
+      "hub": "PL/n1811191528",
+      "regions": {
+        "PL": 18
+      },
+      "sites": 18,
+      "links": 17,
+      "cutEdges": 17,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": true
+    },
+    {
+      "hub": "LK/n1171391608",
+      "regions": {
+        "LK": 17
+      },
+      "sites": 17,
+      "links": 16,
+      "cutEdges": 16,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": false
+    },
+    {
+      "hub": "PL/n1377238994",
+      "regions": {
+        "PL": 16
+      },
+      "sites": 16,
+      "links": 15,
+      "cutEdges": 15,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "EC/n11967621696",
+      "regions": {
+        "EC": 15
+      },
+      "sites": 15,
+      "links": 14,
+      "cutEdges": 14,
+      "tagged": 6,
+      "taggedCutEdges": 6,
+      "european": false
+    },
+    {
+      "hub": "DE/n27138043",
+      "regions": {
+        "DE": 14
+      },
+      "sites": 14,
+      "links": 13,
+      "cutEdges": 13,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n804890505",
+      "regions": {
+        "DE": 13
+      },
+      "sites": 13,
+      "links": 12,
+      "cutEdges": 12,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n2068943330",
+      "regions": {
+        "DE": 12
+      },
+      "sites": 12,
+      "links": 11,
+      "cutEdges": 11,
+      "tagged": 3,
+      "taggedCutEdges": 3,
+      "european": true
+    },
+    {
+      "hub": "AU-TAS/n2148911067",
+      "regions": {
+        "AU-TAS": 12
+      },
+      "sites": 12,
+      "links": 11,
+      "cutEdges": 11,
+      "tagged": 6,
+      "taggedCutEdges": 6,
+      "european": false
+    },
+    {
+      "hub": "PL/n2722337067",
+      "regions": {
+        "PL": 10
+      },
+      "sites": 10,
+      "links": 9,
+      "cutEdges": 9,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": true
+    },
+    {
+      "hub": "PL/n502872060",
+      "regions": {
+        "PL": 10
+      },
+      "sites": 10,
+      "links": 9,
+      "cutEdges": 9,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "SK/n1829892167",
+      "regions": {
+        "SK": 10
+      },
+      "sites": 10,
+      "links": 9,
+      "cutEdges": 9,
+      "tagged": 8,
+      "taggedCutEdges": 8,
+      "european": true
+    },
+    {
+      "hub": "DE/n267123955",
+      "regions": {
+        "DE": 10
+      },
+      "sites": 10,
+      "links": 9,
+      "cutEdges": 9,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n34666236",
+      "regions": {
+        "DE": 10
+      },
+      "sites": 10,
+      "links": 9,
+      "cutEdges": 9,
+      "tagged": 5,
+      "taggedCutEdges": 5,
+      "european": true
+    },
+    {
+      "hub": "US-RI/n14007521649",
+      "regions": {
+        "US-RI": 10
+      },
+      "sites": 10,
+      "links": 9,
+      "cutEdges": 9,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": false
+    },
+    {
+      "hub": "PL/n2003330350",
+      "regions": {
+        "PL": 9
+      },
+      "sites": 9,
+      "links": 8,
+      "cutEdges": 8,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "SK/n455858525",
+      "regions": {
+        "SK": 9
+      },
+      "sites": 9,
+      "links": 8,
+      "cutEdges": 8,
+      "tagged": 5,
+      "taggedCutEdges": 5,
+      "european": true
+    },
+    {
+      "hub": "DE/n2030708217",
+      "regions": {
+        "DE": 9
+      },
+      "sites": 9,
+      "links": 8,
+      "cutEdges": 8,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n7590477180",
+      "regions": {
+        "DE": 9
+      },
+      "sites": 9,
+      "links": 10,
+      "cutEdges": 2,
+      "tagged": 1,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n14062466714",
+      "regions": {
+        "DE": 9
+      },
+      "sites": 9,
+      "links": 8,
+      "cutEdges": 8,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1471012056",
+      "regions": {
+        "DE": 9
+      },
+      "sites": 9,
+      "links": 8,
+      "cutEdges": 8,
+      "tagged": 5,
+      "taggedCutEdges": 5,
+      "european": true
+    },
+    {
+      "hub": "DE/n441049049",
+      "regions": {
+        "DE": 9
+      },
+      "sites": 9,
+      "links": 8,
+      "cutEdges": 8,
+      "tagged": 8,
+      "taggedCutEdges": 8,
+      "european": true
+    },
+    {
+      "hub": "PL/n57488814",
+      "regions": {
+        "PL": 8
+      },
+      "sites": 8,
+      "links": 7,
+      "cutEdges": 7,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "CZ/n340126107",
+      "regions": {
+        "CZ": 8
+      },
+      "sites": 8,
+      "links": 7,
+      "cutEdges": 7,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n1871614103",
+      "regions": {
+        "DE": 8
+      },
+      "sites": 8,
+      "links": 7,
+      "cutEdges": 7,
+      "tagged": 5,
+      "taggedCutEdges": 5,
+      "european": true
+    },
+    {
+      "hub": "US-DE/n14076671927",
+      "regions": {
+        "US-DE": 8
+      },
+      "sites": 8,
+      "links": 7,
+      "cutEdges": 7,
+      "tagged": 5,
+      "taggedCutEdges": 5,
+      "european": false
+    },
+    {
+      "hub": "LK/n1179884414",
+      "regions": {
+        "LK": 8
+      },
+      "sites": 8,
+      "links": 7,
+      "cutEdges": 7,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": false
+    },
+    {
+      "hub": "LK/n12514925408",
+      "regions": {
+        "LK": 8
+      },
+      "sites": 8,
+      "links": 7,
+      "cutEdges": 7,
+      "tagged": 7,
+      "taggedCutEdges": 7,
+      "european": false
+    },
+    {
+      "hub": "PL/n8349694670",
+      "regions": {
+        "PL": 7
+      },
+      "sites": 7,
+      "links": 6,
+      "cutEdges": 6,
+      "tagged": 3,
+      "taggedCutEdges": 3,
+      "european": true
+    },
+    {
+      "hub": "PL/n1543591021",
+      "regions": {
+        "PL": 7
+      },
+      "sites": 7,
+      "links": 6,
+      "cutEdges": 6,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": true
+    },
+    {
+      "hub": "SK/n11926336367",
+      "regions": {
+        "SK": 7
+      },
+      "sites": 7,
+      "links": 6,
+      "cutEdges": 6,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n11998848482",
+      "regions": {
+        "DE": 7
+      },
+      "sites": 7,
+      "links": 6,
+      "cutEdges": 6,
+      "tagged": 3,
+      "taggedCutEdges": 3,
+      "european": true
+    },
+    {
+      "hub": "DE/n1339571558",
+      "regions": {
+        "DE": 7
+      },
+      "sites": 7,
+      "links": 6,
+      "cutEdges": 6,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": true
+    },
+    {
+      "hub": "DE/n373799454",
+      "regions": {
+        "DE": 7
+      },
+      "sites": 7,
+      "links": 6,
+      "cutEdges": 6,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n69263212",
+      "regions": {
+        "DE": 7
+      },
+      "sites": 7,
+      "links": 6,
+      "cutEdges": 6,
+      "tagged": 3,
+      "taggedCutEdges": 3,
+      "european": true
+    },
+    {
+      "hub": "PL/n13755264509",
+      "regions": {
+        "PL": 6
+      },
+      "sites": 6,
+      "links": 5,
+      "cutEdges": 5,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "PL/n1973406608",
+      "regions": {
+        "PL": 6
+      },
+      "sites": 6,
+      "links": 6,
+      "cutEdges": 3,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "PL/n3318712099",
+      "regions": {
+        "PL": 6
+      },
+      "sites": 6,
+      "links": 5,
+      "cutEdges": 5,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n1663200937",
+      "regions": {
+        "DE": 6
+      },
+      "sites": 6,
+      "links": 5,
+      "cutEdges": 5,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n343683699",
+      "regions": {
+        "DE": 6
+      },
+      "sites": 6,
+      "links": 5,
+      "cutEdges": 5,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": true
+    },
+    {
+      "hub": "DE/n530812080",
+      "regions": {
+        "DE": 6
+      },
+      "sites": 6,
+      "links": 5,
+      "cutEdges": 5,
+      "tagged": 5,
+      "taggedCutEdges": 5,
+      "european": true
+    },
+    {
+      "hub": "DE/n6764700153",
+      "regions": {
+        "DE": 6
+      },
+      "sites": 6,
+      "links": 5,
+      "cutEdges": 5,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1262139064",
+      "regions": {
+        "DE": 6
+      },
+      "sites": 6,
+      "links": 5,
+      "cutEdges": 5,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "PL/n1406352358",
+      "regions": {
+        "PL": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": true
+    },
+    {
+      "hub": "PL/n1909714869",
+      "regions": {
+        "PL": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "PL/n465618871",
+      "regions": {
+        "PL": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "PL/n9725691536",
+      "regions": {
+        "PL": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "CZ/n1325494573",
+      "regions": {
+        "CZ": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "SK/n1913185904",
+      "regions": {
+        "SK": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 3,
+      "taggedCutEdges": 3,
+      "european": true
+    },
+    {
+      "hub": "SK/n14040266908",
+      "regions": {
+        "SK": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": true
+    },
+    {
+      "hub": "DE/n10155827914",
+      "regions": {
+        "DE": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 3,
+      "taggedCutEdges": 3,
+      "european": true
+    },
+    {
+      "hub": "DE/n252416651",
+      "regions": {
+        "DE": 5
+      },
+      "sites": 5,
+      "links": 5,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n286741418",
+      "regions": {
+        "DE": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n1894165224",
+      "regions": {
+        "DE": 5
+      },
+      "sites": 5,
+      "links": 5,
+      "cutEdges": 1,
+      "tagged": 2,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n338177828",
+      "regions": {
+        "DE": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n370758439",
+      "regions": {
+        "DE": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 4,
+      "taggedCutEdges": 4,
+      "european": true
+    },
+    {
+      "hub": "DE/n385315047",
+      "regions": {
+        "DE": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n8394435453",
+      "regions": {
+        "DE": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n9057811409",
+      "regions": {
+        "DE": 5
+      },
+      "sites": 5,
+      "links": 4,
+      "cutEdges": 4,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "LV/n361488465",
+      "regions": {
+        "LV": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "PL/n11099899534",
+      "regions": {
+        "PL": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "PL/n1271332385",
+      "regions": {
+        "PL": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "PL/n13194313164",
+      "regions": {
+        "PL": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "PL/n3594268087",
+      "regions": {
+        "PL": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "PL/n3312803808",
+      "regions": {
+        "PL": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n12119862073",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n1257730831",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n1828827228",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n1309111419",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n13513468487",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n1878510042",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n2197441433",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n259844771",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n267379240",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n3660746222",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n3881310770",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n415265417",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 4,
+      "cutEdges": 0,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n445739863",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n6030527834",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n8096788367",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 3,
+      "taggedCutEdges": 3,
+      "european": true
+    },
+    {
+      "hub": "DE/n9899670105",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n11001472151",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n297667459",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 4,
+      "cutEdges": 0,
+      "tagged": 1,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n3710456906",
+      "regions": {
+        "DE": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "AU-TAS/n13409778358",
+      "regions": {
+        "AU-TAS": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": false
+    },
+    {
+      "hub": "US-RI/n11529339858",
+      "regions": {
+        "US-RI": 4
+      },
+      "sites": 4,
+      "links": 3,
+      "cutEdges": 3,
+      "tagged": 3,
+      "taggedCutEdges": 3,
+      "european": false
+    },
+    {
+      "hub": "LT/n9659279545",
+      "regions": {
+        "LT": 3
+      },
+      "sites": 3,
+      "links": 3,
+      "cutEdges": 0,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "SK/n479821852",
+      "regions": {
+        "SK": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "SK/n9456331905",
+      "regions": {
+        "SK": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n10840207830",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1186584021",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n12176453209",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1281706976",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n13593915793",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1420500583",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1455211115",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n1521692979",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1677792498",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1782784003",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n263480844",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n27401001",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n309448038",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n8491295950",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n571631992",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n4537453747",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n413518774",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n4794032486",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n6142553350",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1608115976",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n9466985194",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "DE/n9057811407",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n1745221431",
+      "regions": {
+        "DE": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": true
+    },
+    {
+      "hub": "LK/w483006833",
+      "regions": {
+        "LK": 3
+      },
+      "sites": 3,
+      "links": 2,
+      "cutEdges": 2,
+      "tagged": 2,
+      "taggedCutEdges": 2,
+      "european": false
+    },
+    {
+      "hub": "PL/n13568188419",
+      "regions": {
+        "PL": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "PL/n2336942089",
+      "regions": {
+        "PL": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "PL/n2848736806",
+      "regions": {
+        "PL": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "PL/n2848736807",
+      "regions": {
+        "PL": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "PL/n353749144",
+      "regions": {
+        "PL": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "CZ/n9853897019",
+      "regions": {
+        "CZ": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "CZ/n3574487297",
+      "regions": {
+        "CZ": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "SK/n10297020467",
+      "regions": {
+        "SK": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "SK/n10797701929",
+      "regions": {
+        "SK": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n12140888378",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1354214607",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n1679559685",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1934035766",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n1950138980",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n267539828",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n3391041125",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n3665580440",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n409544668",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n4374217501",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n5684622517",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n697308075",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n8714915215",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n9385173255",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n9455150723",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n10958146138",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n11718104081",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n1449449953",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n463938317",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n11267831459",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 1,
+      "taggedCutEdges": 1,
+      "european": true
+    },
+    {
+      "hub": "DE/n12212841278",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "DE/n3042855742",
+      "regions": {
+        "DE": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": true
+    },
+    {
+      "hub": "AM/w419019122",
+      "regions": {
+        "AM": 2
+      },
+      "sites": 2,
+      "links": 1,
+      "cutEdges": 1,
+      "tagged": 0,
+      "taggedCutEdges": 0,
+      "european": false
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Earth Transport · International track checks</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1210px;padding:36px 4%;background:#f5f5ef;color:#163936;font:16px/1.45 system-ui,sans-serif}
+header{border-top:4px solid #09685b;padding:1.2em 0}
+small,dt,caption{font-size:12px;font-weight:700;letter-spacing:.09em;color:#426960;text-transform:uppercase}
+h1,h2{font:600 clamp(2em,4.4vw,3.25em)/1.12 Georgia;margin:.21em 0;letter-spacing:-.03em}
+h2{font-size:clamp(1.4em,3vw,2em);line-height:1.24;overflow-wrap:anywhere}
+p,footer{color:#476062;margin:.6em 0}
+main{display:grid;grid-template-columns:minmax(260px,1fr) 2fr;gap:28px;border-top:1px solid #a3bfb4;padding:20px 0}
+select{display:block;width:100%;padding:10px;font:600 16px system-ui;color:#164941;background:white;border:1px solid #9ab2ab;border-radius:4px;margin:6px 0 22px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}dd{margin:0;font-size:25px;font-variant-numeric:tabular-nums}
+nav{display:flex;flex-wrap:wrap;gap:6px 19px;margin:0 0 12px;font-size:14px}label{cursor:pointer;font-weight:650}input{vertical-align:-2px;accent-color:currentColor}
+canvas{display:block;width:100%;background:white;border:1px solid #c3d0ca;border-radius:4px}
+.table{overflow:auto}table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:14px}caption{text-align:left;padding:16px 0}th{color:#40625b}td:first-child,td:last-child{white-space:normal;max-width:285px}td:first-child button{text-align:left}td:last-child{max-width:180px;color:#894125}
+td,th{padding:9px 8px;border-bottom:1px solid #c6d4ce}td:first-child,th:first-child{text-align:left}button{font:inherit;background:none;color:#005b51;text-decoration:underline;text-underline-offset:.2em;border:0;cursor:pointer;padding:0}
+tr.active{background:#d9ece5}footer{padding:16px 0;font-size:13px}a{color:#005b51}
+@media(max-width:780px){main{grid-template-columns:1fr;gap:10px}body{padding-top:16px}dl{margin:12px 0}dd{font-size:22px}}
+</style>
+<header><small>Earth Transport &nbsp; / &nbsp; Earth 1:10 &nbsp; / &nbsp; Server trials</small>
+<h1>Where the tracks went</h1>
+<p id="summary"></p><p>Each plot faces north. Straight lines join interior nodes and omit the platforms. The final letter identifies the trial in the test notes.</p></header>
+<main>
+<section>
+<label for="route"><small>Test section</small></label><select id="route"></select>
+<h2 id="name"></h2>
+<dl id="values"></dl>
+<p id="detail"></p><p id="spans"></p><p id="review" style="font-weight:600;color:#96401b"></p>
+</section>
+<section><nav><label style="color:#455883"><input type="checkbox" id="guide" checked> Mapped guide</label><label style="color:#00705b"><input type="checkbox" id="built" checked> Built track</label><label style="color:#b34c15"><input type="checkbox" id="structure" checked> Mapped structure</label></nav>
+<canvas id="plot" width="1200" height="820" aria-label="Plan view of guide, mapped structures and in-game rail nodes"></canvas></section>
+</main>
+<div class="table"><table><caption>Station-to-station lengths and node offsets in blocks</caption>
+<thead><tr><th>Section</th><th>Guide</th><th>Route</th><th>Median</th><th>95th pct.</th><th>Maximum</th><th>Steam passes</th><th>Review</th></tr></thead><tbody></tbody></table></div>
+<footer>Offsets measure the nearest point on the projected guide for each interior node. Orange marks the mapped tunnel, bridge or viaduct extent. Counts for tunnels and trestles cover the whole built section and do not prove exact alignment. Steam passes count completed legs that visited every segment. Review flags mark a 95th percentile above 50 blocks, a route over 1.5 times the guide length, or a mapped structure type without matching construction anywhere on the line. When the planner classified no samples within the mapped crossings, the line has no span match, even if a structure was built elsewhere. A partial match means only some eligible spans had matching planner samples. Spans shorter than five blocks for bridges or eight for tunnels are excluded from these counts. Fill or a cutting can be a safe fallback.
+<br>Railways © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via Geofabrik · <a href="Automatic.md">Test notes and limitations</a></footer>
+<script>
+const records=__ROUTES__, $=id=>document.getElementById(id),select=$('route'),ctx=$('plot').getContext('2d')
+const tbody=document.querySelector('tbody'),fmt=n=>n==null?'—':n.toLocaleString('en-US',{maximumFractionDigits:1})
+function tag(parent,name,t){const e=document.createElement(name);e.textContent=t;parent.appendChild(e);return e}
+records.forEach((r,i)=>{
+ const title=r.region+'  ·  '+r.start+' → '+r.end+'  ·  '+r.build.slice(-1)
+ tag(select,'option',title).value=i
+ const tr=tag(tbody,'tr',''),button=tag(tag(tr,'td',''),'button',title)
+ button.onclick=()=>{select.value=i;draw();document.querySelector('main').scrollIntoView({block:'start'})}
+ ;[r.guide,r.route,...r.offsets].forEach(n=>tag(tr,'td',fmt(n)))
+ tag(tr,'td',r.passes+' / 2')
+ tag(tr,'td',r.flags.join(' · ')||'—')
+})
+const sectionCount=new Set(records.map(r=>JSON.stringify([r.start,r.end]))).size
+$('summary').textContent=sectionCount+' distinct sections · '+records.length+' observations including repeats · '+records.reduce((sum,r)=>sum+r.passes,0)+' successful one-way steam runs'
+function draw(){
+ const i=select.selectedIndex,r=records[i],line=r.nodes.map(([x,y,z])=>[x,z]),pts=[...r.trace,...line]
+ Array.from(tbody.rows).forEach((tr,j)=>tr.classList.toggle('active',i===j))
+ $('name').textContent=r.start+' → '+r.end;$('values').replaceChildren()
+ for(const [key,v] of [['Guide',fmt(r.guide)],['Route',fmt(r.route)],['95th pct. offset',fmt(r.offsets[1])],['Steam passes',r.passes+' / 2']]){
+ const item=tag($('values'),'div','');tag(item,'dt',key);tag(item,'dd',v)}
+ const kinds=Array.from(new Set(r.checks.map(s=>s.kind)))
+ $('detail').textContent='In trial '+r.build.slice(-1)+' on seed '+r.seed+', the builder recorded '+fmt(r.section)+' blocks, including '+r.tunnel+' in tunnels and '+r.trestle+' on trestles. '+(kinds.length?'The guide includes mapped '+kinds.join(' and ')+' sections.':'')
+ if(r.build==='RailTerrainAutoRepairH') $('detail').textContent+=' Trial H reloaded the failed G save. The native generator rejoined the Hall’s Creek exit without changing the track geometry.'
+ const checked=r.checks.filter(t=>t.classified!=null)
+ $('spans').textContent=checked.length?'Planner samples matched the expected structure on '+checked.filter(t=>t.classified>0).length+' of '+checked.length+' eligible mapped spans.':''
+ $('review').textContent=r.flags.join(' · ')
+ const x=pts.map(p=>p[0]),z=pts.map(p=>p[1]),xmin=Math.min(...x),xmax=Math.max(...x),zmin=Math.min(...z),zmax=Math.max(...z)
+ const ratio=Math.min(1040/(xmax-xmin||1),620/(zmax-zmin||1)),X=x=>600+(x-(xmin+xmax)/2)*ratio,Y=z=>390+(z-(zmin+zmax)/2)*ratio
+ const p=ctx
+ p.fillStyle='#fff';p.fillRect(0,0,1200,820);p.lineCap='round';p.lineJoin='round'
+ function path(points,clr,w,dashes=[]){
+  p.beginPath();points.forEach(([x,z],j)=>j?p.lineTo(X(x),Y(z)):p.moveTo(X(x),Y(z)))
+  p.strokeStyle=clr;p.lineWidth=w;p.setLineDash(dashes);p.stroke();p.setLineDash([])
+ }
+ const grid=[10,20,50,100,200,500].find(n=>n*ratio>=95)||1000
+ p.strokeStyle='#e9eee9';p.lineWidth=2;p.beginPath()
+ for(let x=Math.floor(xmin/grid)*grid-10*grid;x<=xmax+10*grid;x+=grid){p.moveTo(X(x),0);p.lineTo(X(x),820)}
+ for(let z=Math.floor(zmin/grid)*grid-10*grid;z<=zmax+10*grid;z+=grid){p.moveTo(0,Y(z));p.lineTo(1200,Y(z))}
+ p.stroke()
+ if($('structure').checked)for(const [k,s] of r.spans)path(s,'#df7a36ab',19)
+ if($('guide').checked)path(r.trace,'#455883',6,[13,10])
+ if($('built').checked){
+  path(line,'#006654',8)
+  for(const [x,z] of line){p.beginPath();p.arc(X(x),Y(z),6,0,Math.PI*2);p.fillStyle='white';p.fill();p.lineWidth=3;p.stroke()}
+ }
+ p.fillStyle=p.strokeStyle='#163936';p.lineWidth=4;p.font='24px system-ui'
+ p.beginPath();p.moveTo(45,757);p.lineTo(45,769);p.lineTo(45+ratio*grid,769);p.lineTo(45+ratio*grid,757);p.stroke()
+ p.fillText(grid+' blocks',45,800);p.fillText('↑ N',1101,54)
+}
+document.querySelectorAll('input,select').forEach(el=>el.onchange=draw)
+const opening=records.findIndex(r=>r.start==="Hall's Creek"&&r.build.endsWith('RepairJ'))
+if(opening>=0)select.selectedIndex=opening
+draw()
+</script></html>

@@ -1,0 +1,194 @@
+{
+  "profile": "WestTerrainLocalAutoRepairJ",
+  "finalBuild": true,
+  "testedZipSHA256": "0c70b726afd3f94d353f7ff2a8b3f4e2c8a6fad779196e74a63b52811a2671d1",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "EC · C84 > EC · C85",
+    "EC · C79 > Hoja Blanca",
+    "元朗 Yuen Long > HK · C9",
+    "VHHH",
+    "Hall's Creek > Rinadeena",
+    "Mettlach > Besseringen (Saar)"
+  ],
+  "scale": 10,
+  "status": "0 pending, 16 placed, 0 unsuccessful this session.",
+  "routes": [
+    "/etroute EC · C84 > EC · C85 | EC · C84 → EC · C85 · direct · 381 blocks",
+    "/etroute EC · C85 > EC · C84 | EC · C85 → EC · C84 · direct · 381 blocks",
+    "/etroute EC · C79 > Hoja Blanca | EC · C79 → Hoja Blanca · direct · 211 blocks",
+    "/etroute Hoja Blanca > EC · C79 | Hoja Blanca → EC · C79 · direct · 211 blocks",
+    "/etroute 元朗 Yuen Long > HK · C9 | 元朗 Yuen Long → HK · C9 · direct · 286 blocks",
+    "/etroute HK · C9 > 元朗 Yuen Long | HK · C9 → 元朗 Yuen Long · direct · 286 blocks",
+    "/etroute Hall's Creek > Rinadeena | Hall's Creek → Rinadeena · direct · 245 blocks",
+    "/etroute Rinadeena > Hall's Creek | Rinadeena → Hall's Creek · direct · 245 blocks",
+    "/etroute Mettlach > Besseringen (Saar) | Mettlach → Besseringen (Saar) · direct · 241 blocks",
+    "/etroute Besseringen (Saar) > Mettlach | Besseringen (Saar) → Mettlach · direct · 241 blocks"
+  ],
+  "fields": [
+    "/etfind VHHH | Hong Kong International Airport VHHH (HK, large_airport, Placed) /earth tp 22.311814 113.924701"
+  ],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 190,
+  "sections": {
+    "l8001767_8001767_8001768": {
+      "mappedTrials": [
+        "tunnel length=8.3 matched=9 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=84.7 matched=94 native=0 deep=0 peak=4.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=11.1 max=35.8 blocks",
+      "length": 335,
+      "tunnel": 0,
+      "trestle": 32,
+      "hosts": 43,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001764_8001764_8001684": {
+      "mappedTrials": [
+        "tunnel length=12.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=19.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=12.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=31.6 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "tunnel length=9.8 matched=13 native=0 deep=0 peak=1.1 roof=8 rejected=False",
+        "tunnel length=23.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=7.6 max=19.6 blocks",
+      "length": 164,
+      "tunnel": 0,
+      "trestle": 36,
+      "hosts": 10,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000231_8000231_8000241": {
+      "mappedTrials": [
+        "bridge length=136.7 matched=105 native=88 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=158.0 matched=168 native=157 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=25.5 max=48.7 blocks",
+      "length": 232,
+      "tunnel": 0,
+      "trestle": 204,
+      "hosts": 40,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000261_8000261_8000270": {
+      "route": "fallback mean=28.1 max=56.4 blocks",
+      "length": 149,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n4012695_4012695_4013999": {
+      "mappedTrials": [
+        "tunnel length=119.8 matched=121 native=72 deep=50 peak=9.2 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=3.5 max=8.9 blocks",
+      "length": 145,
+      "tunnel": 72,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 6,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "Mettlach",
+      "to": "Besseringen (Saar)",
+      "projectedGuideLength": 227.47,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        2.56,
+        7.98,
+        8.41
+      ]
+    },
+    {
+      "from": "元朗 Yuen Long",
+      "to": "HK · C9",
+      "projectedGuideLength": 305.28,
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        30.38,
+        47.75,
+        48.31
+      ]
+    },
+    {
+      "from": "Hall's Creek",
+      "to": "Rinadeena",
+      "projectedGuideLength": 278.07,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        29.13,
+        53.03,
+        55.65
+      ]
+    },
+    {
+      "from": "EC · C79",
+      "to": "Hoja Blanca",
+      "projectedGuideLength": 309.6,
+      "nodes": 13,
+      "median_p95_max_blocks": [
+        9.09,
+        12.9,
+        15.18
+      ]
+    },
+    {
+      "from": "EC · C84",
+      "to": "EC · C85",
+      "projectedGuideLength": 393.23,
+      "nodes": 27,
+      "median_p95_max_blocks": [
+        5.0,
+        31.21,
+        34.9
+      ]
+    }
+  ],
+  "VHHH": {
+    "Key": "1237,294",
+    "State": 3,
+    "Reason": "Höhe 124, Bahn 125 m, abtragen ≤ 10, aufschütten ≤ 11 (Höhen 113…134, 10–90 %: 118…130)",
+    "X": 3169012,
+    "Z": 753595,
+    "Length": 125
+  },
+  "controlLines": {
+    "Mettlach": {
+      "sameNodes": true,
+      "sameTrace": true
+    }
+  },
+  "seed": 715191,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1",
+    "Mountain s8001767_8001767 surveyed 271, grading at 270, floor 111",
+    "Mountain s8001764_8001764 surveyed 316, grading at 311, floor 111",
+    "Mountain s8001684_8001684 surveyed 304, grading at 305, floor 111",
+    "Mountain s8000231_8000231 surveyed 111, grading at 114, floor 110",
+    "Mountain s8000241_8000241 surveyed 111, grading at 114, floor 110",
+    "Viaduct support plan: 690 fitted samples promoted to native trestle",
+    "VHHH coastal survey: native approval for 125 blocks [48, 173) at Y=124.",
+    "Mountain s8000261_8000261 surveyed 121, grading at 128, floor 110",
+    "Mountain s8000270_8000270 surveyed 136, grading at 130, floor 111"
+  ]
+}

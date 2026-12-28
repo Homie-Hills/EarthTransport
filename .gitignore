@@ -1,0 +1,16 @@
+.work/
+dist/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.vcdbs*
+*.dll
+*.pdb
+*.osm.pbf
+*.zip
+!worldpilot/dist/
+worldpilot/dist/*
+!worldpilot/dist/earthtransport_0.11.20-stops.zip

@@ -1,0 +1,62 @@
+{
+  "profile": "WestWorldHK",
+  "finalBuild": true,
+  "testedZipSHA256": "f52efdd87a18a49a143cf10baa997c2beada8104c9b8f9b7b5fa839f28fe8aa8",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "VHHH",
+    "元朗 Yuen Long > HK · C9"
+  ],
+  "scale": 10,
+  "status": "0 pending, 3 placed, 1 unsuccessful this session. VHHH Rejected",
+  "routes": [
+    "/etroute 元朗 Yuen Long > HK · C9 | 元朗 Yuen Long → HK · C9 · direct · 286 blocks",
+    "/etroute HK · C9 > 元朗 Yuen Long | HK · C9 → 元朗 Yuen Long · direct · 286 blocks"
+  ],
+  "fields": [
+    "/etfind VHHH | Hong Kong International Airport VHHH (HK, large_airport, Rejected) /earth tp 22.311840 113.914862"
+  ],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 42,
+  "sections": {
+    "l8000231_8000231_8000241": {
+      "mappedTrials": [
+        "bridge length=136.7 matched=105 native=0 deep=0 peak=1.0 roof=8 rejected=False",
+        "bridge length=158.0 matched=58 native=0 deep=0 peak=0.7 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=25.5 max=48.7 blocks",
+      "length": 232,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "元朗 Yuen Long",
+      "to": "HK · C9",
+      "projectedGuideLength": 305.28,
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        30.38,
+        47.75,
+        48.31
+      ]
+    }
+  ],
+  "VHHH": {
+    "Key": "1237,294",
+    "State": 2,
+    "Reason": "kein ausreichend flacher Abschnitt (Höhe 120, Höhen 109…134, 10–90 %: 111…127; 420 Querschnitte: 9 mit zu viel Wasser (820 Wassersäulen), 124 zu uneben)",
+    "X": 3168902,
+    "Z": 753595,
+    "Length": 380
+  }
+}

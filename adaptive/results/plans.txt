@@ -1,0 +1,14 @@
+Airfields 1:100: 436/1771 clear, 1335 deferred (no fit within 180 blocks), 367 shifted (median 105.0, p95 172.0, max 180.0 blocks), 1771 at native minimum, 95 without measured length.
+1:100 Earth geometry, 249 sections with mapped structures, 1335 airfields deferred
+100 sites=3542 links=4042 gap=124 runways=436 unavailable=EVRA,EPWA,LKPR,LZPP,EDDB
+Airfields 1:50: 1545/1771 clear, 226 deferred (no fit within 360 blocks), 1244 shifted (median 109.0, p95 300.0, max 359.9 blocks), 1745 at native minimum, 95 without measured length.
+1:50 Earth geometry, 601 sections with mapped structures, 226 airfields deferred
+50 sites=6727 links=7278 gap=125 runways=1545 unavailable=LKPR,EDDB
+Airfields 1:25: 1771/1771 clear, 0 deferred (no fit within 720 blocks), 1041 shifted (median 33.1, p95 193.9, max 633.2 blocks), 1512 at native minimum, 95 without measured length.
+1:25 Earth geometry, 1501 sections with mapped structures, 0 airfields deferred
+25 sites=13700 links=14313 gap=124 runways=1771 unavailable=
+1:10 Earth geometry, 4699 sections with mapped structures, 0 airfields deferred
+10 sites=23433 links=24194 gap=134 runways=1771 unavailable=
+Airfields 1:5: 1771/1771 clear, 0 deferred (no fit within 3600 blocks), 273 shifted (median 0.0, p95 93.4, max 552.7 blocks), 103 at native minimum, 95 without measured length.
+1:5 Earth geometry, 8724 sections with mapped structures, 0 airfields deferred
+5 sites=23433 links=24194 gap=268 runways=1771 unavailable=

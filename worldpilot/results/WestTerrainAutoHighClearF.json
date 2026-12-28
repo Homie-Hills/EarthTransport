@@ -1,0 +1,109 @@
+{
+  "profile": "WestTerrainAutoHighClearF",
+  "finalBuild": true,
+  "testedZipSHA256": "47289e4208c24b8c2c45906fd9c7a45508b155de60d06273ae7ccfec0c79d54c",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "Matstapha Coal Terminal > SZ · C46",
+    "FDMS",
+    "VCBI",
+    "Katunayake > Katunayake South - EPZ",
+    "IPZ - Katunayake South > Liyanagemulla"
+  ],
+  "scale": 10,
+  "status": "0 pending, 11 placed, 0 unsuccessful this session.",
+  "routes": [
+    "/etroute Matstapha Coal Terminal > SZ · C46 | Matstapha Coal Terminal → SZ · C46 · direct · 244 blocks",
+    "/etroute SZ · C46 > Matstapha Coal Terminal | SZ · C46 → Matstapha Coal Terminal · direct · 244 blocks",
+    "/etroute Katunayake > Katunayake South - EPZ | Katunayake → Katunayake South - EPZ · direct · 245 blocks",
+    "/etroute Katunayake South - EPZ > Katunayake | Katunayake South - EPZ → Katunayake · direct · 245 blocks",
+    "/etroute IPZ - Katunayake South > Liyanagemulla | IPZ - Katunayake South → Liyanagemulla · direct · 245 blocks",
+    "/etroute Liyanagemulla > IPZ - Katunayake South | Liyanagemulla → IPZ - Katunayake South · direct · 245 blocks"
+  ],
+  "fields": [
+    "/etfind FDMS | Matsapha International Airport FDMS (SZ, medium_airport, Placed) /earth tp -26.518011 31.307604",
+    "/etfind VCBI | Bandaranaike International Colombo Airport VCBI (LK, large_airport, Placed) /earth tp 7.194082 79.884128"
+  ],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 111,
+  "sections": {
+    "l8001087_8001087_8001133": {
+      "route": "fallback mean=55.7 max=87.8 blocks",
+      "length": 193,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002021_8002021_8002083": {
+      "route": "corridor 10 mean=73.7 max=113.9 blocks",
+      "length": 149,
+      "tunnel": 0,
+      "trestle": 79,
+      "hosts": 22,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002001_8002001_8002078": {
+      "route": "corridor 10 mean=95.4 max=143.4 blocks",
+      "length": 149,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "Matstapha Coal Terminal",
+      "to": "SZ · C46",
+      "projectedGuideLength": 304.69,
+      "nodes": 15,
+      "median_p95_max_blocks": [
+        67.88,
+        84.64,
+        85.77
+      ]
+    },
+    {
+      "from": "IPZ - Katunayake South",
+      "to": "Liyanagemulla",
+      "projectedGuideLength": 124.35,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        95.64,
+        137.37,
+        138.91
+      ]
+    },
+    {
+      "from": "Katunayake",
+      "to": "Katunayake South - EPZ",
+      "projectedGuideLength": 106.06,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        69.22,
+        104.87,
+        108.48
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {},
+  "seed": 715191,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1",
+    "Mountain s8001087_8001087 surveyed 171, grading at 169, floor 111",
+    "Mountain s8001133_8001133 surveyed 166, grading at 169, floor 111"
+  ]
+}

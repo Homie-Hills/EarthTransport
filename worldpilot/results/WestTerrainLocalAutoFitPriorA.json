@@ -1,0 +1,287 @@
+{
+  "profile": "WestTerrainLocalAutoFitPriorA",
+  "finalBuild": true,
+  "testedZipSHA256": "258a99b398bcc09383e65fcb12d6ac85474a1dbf853732fe997605da9faaa302",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "PA · C13 > PA · C14",
+    "AU-TAS · C146 > AU-TAS · C147",
+    "UY · C369 > Treinta y Tres",
+    "LK · C205 > Hatton",
+    "LK · C165 > Valaichchenai",
+    "Gangoda > Ihalakotte",
+    "Bambaranda > Wewrukannala",
+    "Pattipola > LK · C193",
+    "TN · C385 > TN · C386",
+    "UY · C181 > UY · C180"
+  ],
+  "scale": 10,
+  "status": "0 pending, 27 placed, 3 unsuccessful this session. LK · C205 – Hatton Failed / Gangoda Rejected / Gangoda – Ihalakotte station unavailable",
+  "routes": [
+    "/etroute PA · C13 > PA · C14 | PA · C13 → PA · C14 · direct · 459 blocks",
+    "/etroute PA · C14 > PA · C13 | PA · C14 → PA · C13 · direct · 459 blocks",
+    "/etroute AU-TAS · C146 > AU-TAS · C147 | AU-TAS · C146 → AU-TAS · C147 · direct · 291 blocks",
+    "/etroute AU-TAS · C147 > AU-TAS · C146 | AU-TAS · C147 → AU-TAS · C146 · direct · 291 blocks",
+    "/etroute UY · C369 > Treinta y Tres | UY · C369 → Treinta y Tres · direct · 368 blocks",
+    "/etroute Treinta y Tres > UY · C369 | Treinta y Tres → UY · C369 · direct · 368 blocks",
+    "/etroute LK · C205 > Hatton | Both endpoints must be built first.",
+    "/etroute Hatton > LK · C205 | Both endpoints must be built first.",
+    "/etroute LK · C165 > Valaichchenai | LK · C165 → Valaichchenai · direct · 460 blocks",
+    "/etroute Valaichchenai > LK · C165 | Valaichchenai → LK · C165 · direct · 460 blocks",
+    "/etroute Gangoda > Ihalakotte | Both endpoints must be built first.",
+    "/etroute Ihalakotte > Gangoda | Both endpoints must be built first.",
+    "/etroute Bambaranda > Wewrukannala | Bambaranda → Wewrukannala · direct · 433 blocks",
+    "/etroute Wewrukannala > Bambaranda | Wewrukannala → Bambaranda · direct · 433 blocks",
+    "/etroute Pattipola > LK · C193 | Pattipola → LK · C193 · direct · 268 blocks",
+    "/etroute LK · C193 > Pattipola | LK · C193 → Pattipola · direct · 268 blocks",
+    "/etroute TN · C385 > TN · C386 | TN · C385 → TN · C386 · direct · 347 blocks",
+    "/etroute TN · C386 > TN · C385 | TN · C386 → TN · C385 · direct · 347 blocks",
+    "/etroute UY · C181 > UY · C180 | UY · C181 → UY · C180 · direct · 358 blocks",
+    "/etroute UY · C180 > UY · C181 | UY · C180 → UY · C181 · direct · 358 blocks"
+  ],
+  "fields": [],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 389,
+  "sections": {
+    "l8001038_8001038_8001039": {
+      "mappedTrials": [
+        "bridge length=38.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=38.4 matched=39 native=39 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=14.2 max=38.6 blocks",
+      "length": 412,
+      "tunnel": 0,
+      "trestle": 54,
+      "hosts": 45,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000407_8000407_8000408": {
+      "mappedTrials": [
+        "tunnel length=88.7 matched=52 native=0 deep=4 peak=9.1 roof=8 rejected=False",
+        "tunnel length=88.7 matched=57 native=52 deep=52 peak=9.5 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=30.8 max=73.7 blocks",
+      "length": 204,
+      "tunnel": 52,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000813_8000813_8000502": {
+      "mappedTrials": [
+        "bridge length=41.1 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=41.1 matched=40 native=40 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=20.5 max=49.8 blocks",
+      "length": 313,
+      "tunnel": 0,
+      "trestle": 40,
+      "hosts": 11,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002223_8002223_8002055": {
+      "mappedTrials": [
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=57.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True"
+      ]
+    },
+    "l8002214_8002214_8001870": {
+      "mappedTrials": [
+        "bridge length=25.3 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=25.3 matched=25 native=25 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=15.5 max=34.8 blocks",
+      "length": 406,
+      "tunnel": 0,
+      "trestle": 30,
+      "hosts": 10,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8002000_8002000_8002026": {
+      "mappedTrials": [
+        "tunnel length=27.6 matched=7 native=0 deep=0 peak=1.1 roof=8 rejected=False",
+        "bridge length=117.6 matched=151 native=127 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=15.3 max=27.0 blocks",
+      "length": 370,
+      "tunnel": 0,
+      "trestle": 127,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001896_8001896_8002218": {
+      "mappedTrials": [
+        "tunnel length=37.1 matched=36 native=21 deep=21 peak=11.2 roof=8 rejected=False",
+        "tunnel length=37.1 matched=36 native=36 deep=36 peak=12.1 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=5.3 max=13.6 blocks",
+      "length": 214,
+      "tunnel": 36,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001595_8001595_8001596": {
+      "mappedTrials": [
+        "bridge length=20.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=20.7 matched=6 native=6 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=24.1 max=43.5 blocks",
+      "length": 301,
+      "tunnel": 0,
+      "trestle": 6,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000647_8000647_8000646": {
+      "mappedTrials": [
+        "bridge length=76.5 matched=76 native=64 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=13.8 max=21.2 blocks",
+      "length": 311,
+      "tunnel": 0,
+      "trestle": 64,
+      "hosts": 9,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "AU-TAS · C146",
+      "to": "AU-TAS · C147",
+      "projectedGuideLength": 240.68,
+      "nodes": 16,
+      "median_p95_max_blocks": [
+        26.0,
+        66.22,
+        69.87
+      ]
+    },
+    {
+      "from": "UY · C181",
+      "to": "UY · C180",
+      "projectedGuideLength": 350.9,
+      "nodes": 25,
+      "median_p95_max_blocks": [
+        15.74,
+        20.2,
+        20.49
+      ]
+    },
+    {
+      "from": "UY · C369",
+      "to": "Treinta y Tres",
+      "projectedGuideLength": 403.04,
+      "nodes": 25,
+      "median_p95_max_blocks": [
+        18.81,
+        46.83,
+        49.43
+      ]
+    },
+    {
+      "from": "PA · C13",
+      "to": "PA · C14",
+      "projectedGuideLength": 419.92,
+      "nodes": 33,
+      "median_p95_max_blocks": [
+        10.3,
+        35.78,
+        38.4
+      ]
+    },
+    {
+      "from": "TN · C385",
+      "to": "TN · C386",
+      "projectedGuideLength": 349.19,
+      "nodes": 24,
+      "median_p95_max_blocks": [
+        23.6,
+        43.29,
+        43.57
+      ]
+    },
+    {
+      "from": "LK · C165",
+      "to": "Valaichchenai",
+      "projectedGuideLength": 444.7,
+      "nodes": 33,
+      "median_p95_max_blocks": [
+        16.29,
+        33.63,
+        34.74
+      ]
+    },
+    {
+      "from": "Pattipola",
+      "to": "LK · C193",
+      "projectedGuideLength": 335.62,
+      "nodes": 17,
+      "median_p95_max_blocks": [
+        5.88,
+        9.69,
+        10.94
+      ]
+    },
+    {
+      "from": "Bambaranda",
+      "to": "Wewrukannala",
+      "projectedGuideLength": 423.56,
+      "nodes": 30,
+      "median_p95_max_blocks": [
+        17.33,
+        25.2,
+        27.46
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {},
+  "seed": 715191,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1",
+    "Mountain s8000408_8000408 surveyed 148, grading at 150, floor 110",
+    "Mountain s8002055_8002055 surveyed 243, grading at 240, floor 111",
+    "Mountain s8001898_8001898 kept 127, occupied grading envelope",
+    "Mountain s8001872_8001872 surveyed 159, grading at 151, floor 110",
+    "Mountain s8002218_8002218 surveyed 303, grading at 301, floor 110"
+  ]
+}

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baltic atlas · Earth Transport __VERSION__</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none}
+body{margin:0;background:#f6f5ed;color:#193732;font:15px "Segoe UI",sans-serif;display:grid;height:100dvh;grid-template-columns:336px minmax(0,1fr)}
+aside{padding:20px;overflow:auto;overflow-anchor:none;border-right:1px solid #98b4aa}
+h1{font:36px Georgia;margin:6px 0 12px}
+h2{font-size:20px;line-height:1.15;margin:4px 0 10px}
+p{line-height:1.5;margin:8px 0 18px}
+small{font-size:11px;font-weight:bold;letter-spacing:1.7px;color:#52685d;text-transform:uppercase}
+input[type=search],button,select,code{font:inherit;padding:9px 10px;border:1px solid #aabfb6;border-radius:6px;background:#fffefa;color:inherit}
+input[type=search],select,code{width:100%;min-width:0}
+input{accent-color:#17614c}
+button,label{cursor:pointer}
+button:hover{background:#e4ebe1}
+button{font-weight:500}
+select{display:block;padding:6px}
+#depot{margin-bottom:8px;background:#fff8e7;border-color:#c2a374}
+#results{max-height:172px;overflow:auto}
+#results:not(:empty){margin:6px 0}
+#results button{width:100%;text-align:left;font-size:14px;padding:6px 9px}
+#card{border-block:1px solid #b1c6ba;padding:10px 0;margin-top:12px}
+#detail{font-size:14px;margin:6px 0 9px}
+#status{font-size:12px;font-weight:600;color:#174e40}
+#status.skipped{color:#9d441d}
+code{display:block;font:13px Consolas,monospace;user-select:all}
+#copy{margin-top:6px;width:100%}
+#go,#copy,#all{background:#174e40;color:white}
+#rail{border:1px solid #bdcabd;background:#eef0e5;border-radius:9px;margin:12px 0;padding:12px}
+.row{display:flex;gap:6px;margin:6px 0}
+.row button{font-size:14px;padding:6px 11px}
+#go{flex:1}
+#trip{font-size:13px;line-height:1.5;max-height:108px;overflow:auto}
+#filters{margin:12px 0 14px}
+label{font-size:14px;display:flex;align-items:center;gap:8px;padding:4px 0}
+b{margin-left:auto;font-variant-numeric:tabular-nums}
+i{display:inline-block;width:9px;height:9px;background:var(--color);border-radius:50%}
+i.line{height:3px;width:14px;border-radius:2px}
+#note{font-size:13px;color:#51685f}
+main{position:relative;overflow:hidden;background:#d9e9e9}
+canvas{display:block;touch-action:none;width:100%;height:100%;cursor:grab}
+nav,footer,#tip{position:absolute}
+nav{right:12px;top:12px;display:flex;gap:4px}
+nav button{padding:8px 10px;background:#fffefaee}
+footer{bottom:0;left:0;width:100%;background:#f6f5eded;font-size:12px;padding:9px 16px}
+a{color:inherit}
+#tip{background:#123c36;color:white;padding:6px 10px;border-radius:4px;pointer-events:none;font-size:13px}
+@media(max-width:825px){
+ body{grid-template-columns:minmax(0,1fr);grid-template-rows:52dvh 48dvh}
+ main{grid-row:1}
+ aside{padding:12px 16px;border:none}
+ h1{font-size:29px;margin:3px 0 9px}
+ nav{top:8px;right:8px;gap:3px}
+ nav button{font-size:13px;padding:7px}
+ footer{font-size:10px;padding:5px 8px}
+}
+@media(max-width:375px){nav button{font-size:12px;padding:7px 5px}}
+@media(max-width:345px){nav button{padding-inline:3px}}
+@media(min-width:620px) and (max-width:825px) and (max-height:520px){
+ body{grid-template-columns:282px minmax(0,1fr);grid-template-rows:100dvh}
+ main{grid-column:2}
+ nav button{font-size:12px;padding:7px 4px}
+}
+</style>
+<aside><small>Earth Transport __VERSION__ &nbsp; / &nbsp; 1:10</small>
+<h1>Baltic atlas</h1>
+<select id="depot" aria-label="Show a locomotive depot"><option value="">Explore locomotive depots…</option></select>
+<input id="q" type="search" placeholder="Find a station or airport…" aria-label="Search the Baltics">
+<div id="results"></div>
+<div id="card" hidden aria-live="polite"><small id="kind"></small><h2 id="name"></h2>
+<div id="status"></div><p id="detail"></p><code id="cmd"></code><button id="copy">Copy command</button></div>
+<div id="rail"><small>Rail journey</small>
+<div class="row"><select id="from" aria-label="Origin"></select><button id="swap" title="Reverse journey">⇅</button></div>
+<select id="to" aria-label="Destination"></select>
+<div class="row"><button id="go">Trace route</button><button id="clear">Clear</button></div>
+<div id="trip" role="status">Preview a route along mapped tracks.</div>
+</div>
+<div id="filters"></div>
+<p id="note">Blue sections passed lab checks in both directions. Brown lines follow the source map. <span id="depotNote">Gold circles mark working depots. Water towers and coal stages are gameplay additions. Check /etdepots in your world. </span>Drag to pan and scroll to zoom.</p>
+</aside>
+<main><canvas></canvas>
+<nav><button id="EE">Estonia</button><button id="LV">Latvia</button><button id="LT">Lithuania</button><button id="all">All</button><button id="less" aria-label="Zoom out">−</button><button id="more" aria-label="Zoom in">+</button></nav>
+<div id="tip" hidden></div>
+<footer>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL · Geofabrik &nbsp; / &nbsp; <a href="https://ourairports.com/data/">OurAirports</a> &nbsp; / &nbsp; <a href="https://data.gov.lv/dati/dataset/dezlcela-stacijas-un-pieturas-punkti">Latvia Open Data</a></footer>
+</main>
+<script>
+const data=__DATA__,land=__LAND__,$=id=>document.getElementById(id);
+const stations=data.stations, links=data.links,sites=stations.concat(data.airports);
+const can=document.querySelector('canvas'),ctx=can.getContext('2d');
+const groups=['Mapped sections','Tested track','Stations and yards','Airfields','Loops and border sites'];
+const colors=['#a65d44','#146492','#762e33','#166a51','#70775d'];
+const group=t=>t.code?3:/loop|border/.test(t.kind)?4:2;
+const mid=land.PL?56.3:56.8,span=land.PL?7.18:6.05;
+const yards=stations.filter(t=>t.yard), candidates=stations.filter(t=>t.evidence||t.yard);
+const sidebar=document.querySelector('aside');
+let chosen,zoom=1,cx=24.45,cy=mid,W,H,S,drag,route=[];
+function baseScale(){return Math.min(W/4.6,Math.max(30,H-106)/span)}
+const checks=groups.map((g,i)=>{
+ const row=document.createElement('label'),k=i===0?links.length:i===1?links.filter(l=>l.tested).length:sites.filter(t=>group(t)===i).length;
+ row.innerHTML='<input type="checkbox" '+(i<4?'checked':'')+'><i class="'+(i<2?'line':'')+'" style="--color:'+colors[i]+'"></i>'+g+'<b>'+k+'</b>';
+ $('filters').append(row);row.firstChild.onchange=draw;return row.firstChild;
+});
+function aspect(){return .55+.45*Math.min(1,Math.max(0,(zoom-50)/60))}
+function project([x,y]){return [W/2+(x-cx)*S*aspect(),H/2+(cy-y)*S]}
+function path(pts){ctx.beginPath();pts.forEach((p,i)=>ctx[i?'lineTo':'moveTo'](...project(p)))}
+function dot(x,y,r,color,stroke='#fff'){ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fillStyle=color;ctx.fill();ctx.strokeStyle=stroke;ctx.lineWidth=1.3;ctx.stroke()}
+function stroke(pts,c,w){path(pts);ctx.strokeStyle=c;ctx.lineWidth=w;ctx.stroke()}
+const cities=['Tallinn','Rīga Centrālā','Vilnius','Valga','Tartu','Narva','Pärnu','Viljandi','Tapa','Võru','Liepāja','Daugavpils','Rēzekne-2','Ventspils-1','Jelgava','Gulbene','Kaunas','Panevėžys','Klaipėda','Šiauliai','Mažeikiai','Rokiškis','Turmantas','Joniškis'];
+const nick={'Rīga Centrālā':'Rīga','Ventspils-1':'Ventspils','Rēzekne-2':'Rēzekne'};
+if(land.PL)cities.splice(3,0,'Białystok','Suwałki','Augustów');
+function draw(){
+ W=can.clientWidth;H=can.clientHeight;let f=devicePixelRatio;can.width=W*f;can.height=H*f;ctx.scale(f,f);
+ S=baseScale()*zoom;ctx.lineJoin='round';ctx.lineCap='round';
+ for(const tag of Object.keys(land)){
+  ctx.fillStyle={LV:'#f4efdc',EE:'#e9edda',LT:'#f3e8d6',PL:'#edf0e0'}[tag];ctx.strokeStyle='#88a49c';ctx.lineWidth=1.2;
+  for(const poly of land[tag]){path(poly);ctx.fill();ctx.stroke()}
+ }
+ if(checks[0].checked)for(const l of links)stroke(l.trace,colors[0],zoom>3?2.7:1.6);
+ if(checks[1].checked)for(const l of links)if(l.tested)stroke(l.actual,colors[1],zoom>3?3.1:2.2);
+ if(checks[2].checked)for(const t of yards){
+  let d=t.yard;
+  if(zoom<15)continue;
+  for(let [a,b] of d.edges)stroke([d.nodes[a],d.nodes[b]],'#744316',3);
+  for(const line of d.platform)stroke(line,colors[1],3);
+  if(d.Table){
+   let [x,y]=project(d.centre);
+   ctx.beginPath();ctx.ellipse(x,y,13.5*S*aspect()/11133,13.5*S/11133,0,0,2*Math.PI);
+   ctx.fillStyle='#e4cead';ctx.fill();ctx.strokeStyle='#553820';ctx.lineWidth=2;ctx.stroke();
+   const end=d.nodes[6];
+   stroke([end,d.centre.map((v,i)=>2*v-end[i])],'#744316',3);
+  }
+ }
+ if(route.length)for(const {i} of route){const l=links[i],path=l.tested?l.actual:l.trace;stroke(path,'#fff8d8',7);stroke(path,'#df6012',4)}
+ ctx.font='italic 15px Georgia';ctx.textAlign='center';ctx.fillStyle='#55838a';
+ for(let [x,y,t] of [[23.32,57.67,'Gulf of Riga'],[20.15,57.55,'Baltic Sea'],[23.3,59.82,'Gulf of Finland']])ctx.fillText(t,...project([x,y]));
+ ctx.textAlign='start';ctx.lineWidth=1;let labels=[];
+ for(let t of sites){
+  let g=group(t);if(!checks[g].checked)continue;
+  let [x,y]=project(t.build);if(x<-100||y<0||x>W||y>H)continue;
+  let r=(g===3?3.2:g===4?1.7:2.15)+(zoom>3?1.8:0),c=colors[g];
+  if(t.code){ctx.save();ctx.translate(x,y);ctx.rotate(Math.PI/4);ctx.fillStyle=c;ctx.fillRect(-r,-r,2*r,2*r);ctx.strokeStyle='white';ctx.strokeRect(-r,-r,2*r,2*r);ctx.restore()}
+  else dot(x,y,r,c);
+  const index=cities.indexOf(t.name);
+  if(index>=0||zoom>(g===4?15:g===3?4:2.5))labels.push([x,y,nick[t.name]||t.name,index<0?100:index]);
+ }
+ if(zoom<15&&checks[2].checked)for(const t of yards){
+  dot(...project(t.build),5.5,'#e6a034');dot(...project(t.build),2.5,'#744316');
+ }
+ ctx.fillStyle='#203737';ctx.strokeStyle='#fffff4';ctx.lineWidth=3;let seen=[];
+ for(let [x,y,n,index] of labels.sort((a,b)=>a[3]-b[3])){
+  ctx.font=index<3?'bold 16px Georgia':'600 12px Segoe UI';
+  let width=ctx.measureText(n).width;x=x+width+14>W?x-width-7:x+7;y-=6;
+  if(x<0||x+width>W||y<17||y>H-30)continue;
+  if(seen.some(([u,v,w])=>Math.abs(v-y)<16&&u<x+width&&x<u+w))continue;
+  ctx.strokeText(n,x,y);ctx.fillText(n,x,y);seen.push([x,y,width]);
+ }
+ if(zoom>35&&checks[2].checked)for(const t of yards){
+  const d=t.yard;
+  const vertical=d.water[0]===d.coal[0];
+  const items=[[d.water,'Water','#146492'],[d.coal,'Coal','#403932'],[d.control,'Crank','#a65d44'],...d.switches.map(p=>[p,'Switch','#a65d44'])];
+  for(const [pos,title,color] of items){
+   if(!pos)continue;
+   let [x,y]=project(pos);dot(x,y,4,color);if(S<10000)continue;
+   ctx.font='600 13px Segoe UI';ctx.fillStyle=color;ctx.strokeStyle='#fffcef';ctx.lineWidth=4;
+   const service=title==='Water'||title==='Coal';
+   const side=d.control||d.centre;
+   const sign=vertical?Math.sign(side[0]-d.water[0]):Math.sign(d.water[1]-side[1]);
+   let dir=service?(title==='Water'?1:-1):sign;
+   if(title==='Switch'&&pos!==d.switches[2])dir=-sign;
+   const width=ctx.measureText(title).width;
+   let shift=vertical?(dir>0?9:-width-9):-width/2;
+   if(title==='Crank'&&!vertical)shift+=Math.sign(d.water[0]-d.centre[0])*width/2;
+   const off=vertical?4:(dir>0?21:-11);
+   ctx.strokeText(title,x+shift,y+off);ctx.fillText(title,x+shift,y+off);
+  }
+ }
+ ctx.lineWidth=2;
+ if(route.length){for(const k of ['from','to'])dot(...project(stations[+$(k).value].build),6,'#c54f15');return}
+ if(!chosen||!checks[group(chosen)].checked)return;
+ const [x,y]=project(chosen.build);dot(x,y,9,'#ffffff60','#13372e');dot(x,y,4,colors[group(chosen)]);
+}
+const facilityType=t=>t.yard?.type||(t.evidence.table?'Turntable':'Reversing triangle');
+function choose(t,focus){
+ route=[];chosen=t;$('card').hidden=false;$('kind').textContent=[t.country,t.kind.replaceAll('_',' '),t.code].filter(Boolean).join(' · ');$('name').textContent=t.name;
+ $('trip').textContent='Preview a route along mapped tracks.';
+ $('status').textContent='';
+ $('status').classList.toggle('skipped',!t.yard);
+ let dx=Math.round(Math.hypot(...t.coord.map((v,i)=>(v-t.build[i])*11133)));
+ $('detail').textContent=(t.code?t.length+'-block runway · '+(t.axis?'E–W':'N–S')+'. ':'')+(t.placed?'Built in the lab':t.failure?'Lab result '+t.failure:'Planned')+' · '+dx+(dx===1?' block':' blocks')+' from source.';
+ if(t.yard||t.evidence){
+   const e=t.evidence;
+   const origin=!e?'Prototype':e.basis==='mapped'?'Mapped in OSM · '+e.reference.ref+' · '+e.reference.metres+' m from the source station':'Inferred from '+e.branches+' branching nodes and '+(e.sidingMetres/1000).toFixed(1)+' km of sidings';
+   $('status').textContent=facilityType(t)+(t.yard?' · Ready in the lab':' · Skipped in the lab');
+   $('detail').textContent=origin+'. '+(t.yard?
+     'The water tower and coal stage are for gameplay only. '+(t.yard.Table?'Centre the engine and use the crank four times in the same direction.':'Use the three switch stands to turn a short engine.'):
+     'Depot '+e.status+'. The command takes you to the station.');
+ }
+ else if('turn' in t)$('detail').textContent+=t.turn?' Local tracks may let an engine turn around. Clearance untested.':' No local track layout for turning an engine around.';
+ $('cmd').textContent='/earth tp '+t.build.slice().reverse().map(v=>v.toFixed(6)).join(' ');
+ $('copy').textContent='Copy command';$('results').replaceChildren();$('q').value='';
+ if(focus){
+  checks[group(t)].checked=true;
+  if(t.yard)frame([t.build,...t.yard.nodes],true);
+  else{[cx,cy]=t.build;zoom=12}
+ }
+ $('card').scrollIntoView({block:'nearest'});
+ draw();
+}
+const byName=n=>stations.findIndex(t=>t.name===n);
+const adj=stations.map(()=>[]);
+links.forEach(({a,b,trace},i)=>{
+ const cost=trace.slice(1).reduce((s,[x,y],j)=>s+Math.hypot((x-trace[j][0])*.55,y-trace[j][1]),0);
+ adj[a].push({v:b,i,cost});adj[b].push({v:a,i,cost})
+});
+for(let id of ['from','to']){
+ for(const t of stations.filter(t=>group(t)===2).sort((a,b)=>a.name.localeCompare(b.name,'en'))){
+  $(id).add(new Option(t.name+' · '+t.country,byName(t.name)))
+ }
+ $(id).value=byName(id==='from'?'Rīga Centrālā':'Tartu');
+ $(id).onchange=reset;
+}
+function reset(){route=[];chosen=null;$('card').hidden=true;$('trip').textContent='Preview a route along mapped tracks.';draw()}
+function fit(x,y,z){cx=x;cy=y;zoom=z;draw()}
+function frame(points,depot=false){
+ let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity;
+ for(const [x,y] of points){
+  xmin=Math.min(xmin,x);xmax=Math.max(xmax,x);
+  ymin=Math.min(ymin,y);ymax=Math.max(ymax,y);
+ }
+ cx=(xmin+xmax)/2;cy=(ymin+ymax)/2;
+ const w=(W-58)/((xmax-xmin)*(depot?1:.55)),h=Math.max(30,H-132)/(ymax-ymin);
+ const limit=depot?Math.min(1000,60000/baseScale()):36;
+ zoom=Math.max(1,Math.min(limit,w/baseScale(),h/baseScale()));
+}
+function trip(){
+ const src=+$('from').value,dst=+$('to').value;
+ chosen=null;$('card').hidden=true;
+ const from=Array(stations.length),dist=stations.map(()=>Infinity),todo=new Set([src]);dist[src]=0;route=[];
+ while(todo.size){
+  let u;for(const i of todo)if(u===undefined||dist[i]<dist[u])u=i;
+  todo.delete(u);if(u===dst)break;
+  for(const {v,i,cost} of adj[u])if(dist[u]+cost<dist[v]){
+   dist[v]=dist[u]+cost;from[v]={u,i};todo.add(v)
+  }
+ }
+ if(!from[dst]){$('trip').textContent=src===dst?'Choose a different destination.':'These sites are on separate railways.';draw();return}
+ for(let j=dst;j!==src;j=from[j].u)route.unshift(from[j]);
+ const points=route.flatMap(({i})=>links[i].tested?links[i].actual:links[i].trace);
+ points.push(stations[src].build,stations[dst].build);
+ const count=route.filter(({i})=>links[i].tested).length;
+ const tested=data.journeys[stations[src].name+' > '+stations[dst].name];
+ const summary=count+' of '+route.length+' mapped sections tested. ';
+ const stops=[...route.map(p=>stations[p.u]),stations[dst]].filter(t=>group(t)===2).map(t=>t.name).join(' → ');
+ $('trip').textContent=summary+(tested?'Lab directions · '+tested:(count===route.length?'Check /etroute for changes. ':'Includes unverified track. ')+stops);
+ $('trip').scrollTop=0;
+ frame(points);draw();
+}
+$('go').onclick=trip;$('clear').onclick=()=>{reset();fit(24.45,mid,1)};
+$('swap').onclick=()=>{[$('from').value,$('to').value]=[$('to').value,$('from').value];trip()};
+if(land.PL){
+ const btn=document.createElement('button');btn.id='PL';btn.textContent='Poland';$('all').before(btn);
+ $('note').prepend('The Polish pilot covers the corridor to Białystok. ');
+}
+for(const k of Object.keys(land))$(k).onclick=()=>{
+ frame(sites.filter(t=>t.country===k).map(t=>t.build));reset()
+};
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ł','l');
+$('q').oninput=()=>{let q=fold($('q').value.trim());$('results').replaceChildren();if(!q)return;
+ for(let t of sites.filter(t=>fold([t.name,t.code,...(t.aliases||[]),t.code==='EVRA'?'rix':''].join(' ')).includes(q)).slice(0,25)){
+ const b=document.createElement('button');b.textContent=t.name+(t.code?' · '+t.code:'');b.onclick=()=>choose(t,true);$('results').append(b)}
+ if(!$('results').children.length)$('results').textContent='No matching site.'
+};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('cmd').textContent);$('copy').textContent='Copied'}catch{getSelection().selectAllChildren($('cmd'));$('copy').textContent='Press Ctrl+C'}};
+function hit(e){let best=11,near;for(let t of sites){if(!checks[group(t)].checked)continue;let [x,y]=project(t.build),d=Math.hypot(x-e.offsetX,y-e.offsetY);if(d<best){best=d;near=t}}return near}
+can.onpointerdown=e=>{can.setPointerCapture(e.pointerId);drag=[e.offsetX,e.offsetY,cx,cy];$('tip').hidden=true};
+can.onpointermove=e=>{
+ if(drag){cx=drag[2]-(e.offsetX-drag[0])/(S*aspect());cy=drag[3]+(e.offsetY-drag[1])/S;draw();return}
+ let t=hit(e);$('tip').hidden=!t;if(t){$('tip').textContent=t.name;$('tip').style.left=Math.max(0,Math.min(W-$('tip').offsetWidth,e.offsetX+10))+'px';$('tip').style.top=Math.max(0,e.offsetY-32)+'px'}
+};
+can.onpointerup=e=>{if(drag&&Math.hypot(e.offsetX-drag[0],e.offsetY-drag[1])<5){let t=hit(e);if(t)choose(t,!!t.yard)}drag=null};
+can.onpointercancel=()=>drag=null;can.onpointerleave=()=>$('tip').hidden=true;
+function scale(f,x=W/2,y=H/2){let was=zoom,ratio=aspect();zoom=Math.max(1,Math.min(1000,zoom*f));cx+=(x-W/2)*(1/ratio-was/zoom/aspect())/S;cy-=(y-H/2)*(1-was/zoom)/S;draw()}
+can.onwheel=e=>{e.preventDefault();scale(e.deltaY<0?1.35:1/1.35,e.offsetX,e.offsetY)};
+$('more').onclick=()=>scale(1.6);$('less').onclick=()=>scale(1/1.6);$('all').onclick=()=>{reset();fit(24.45,mid,1)};
+if(candidates.length){
+ $('depot').options[0].textContent='Depots · '+yards.length+' ready'+(yards.length<candidates.length?' · '+(candidates.length-yards.length)+' skipped':'');
+ for(const t of [...yards,...candidates.filter(t=>!t.yard)]){
+  const status=t.yard?'Ready':'Skipped';
+  $('depot').add(new Option(t.name+' · '+status+' · '+facilityType(t)+' · '+(t.evidence?.basis||'demo'),t.name));
+ }
+}else $('depot').hidden=$('depotNote').hidden=true;
+$('depot').onchange=()=>{
+ let t=candidates.find(s=>s.name===$('depot').value);if(!t)return;
+ choose(t,true);
+ $('depot').selectedIndex=0;
+};
+window.onresize=draw;draw()
+</script></html>
+
+
+
+

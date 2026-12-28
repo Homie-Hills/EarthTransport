@@ -1,0 +1,16 @@
+{
+  "type": "code",
+  "modid": "earthtransport",
+  "name": "Earth Transport - Baltic transport network",
+  "version": "0.7.1",
+  "side": "Server",
+  "requiredOnClient": false,
+  "description": "Opt-in 1:10 Latvia, Estonia and Lithuania network from OpenStreetMap contributors and OurAirports. Fresh test worlds only.",
+  "dependencies": {
+    "game": "1.22.0", "earth": "2.2.1", "rnrworldgen": "0.42.0", "rustandrailroads":"3.2.0", "vpairfields": "0.2.12"
+  }
+}
+
+
+
+

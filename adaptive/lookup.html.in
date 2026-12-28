@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Earth Transport · Scale lookup</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f3e9;color:#183b3b;font:16px/1.5 system-ui,sans-serif;margin:0}
+main{width:min(100% - 36px,980px);margin:auto;padding:5vh 0}header{display:flex;align-items:center;gap:14px;border-bottom:1px solid #bbc9c1;padding-bottom:16px;margin-bottom:28px}
+b,header,th,label{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}header span{margin-left:auto;text-align:right}
+h1,h2{font:normal clamp(32px,5vw,49px)/1.06 Georgia,serif;margin:10px 0 14px;overflow-wrap:anywhere}h2{font-size:34px}
+p{margin:0 0 20px;color:#4a625d}label{display:block;margin:22px 0 6px}input{width:100%;background:#fffef7;border:1px solid #839e90;border-radius:6px;color:inherit;font:inherit;padding:13px 15px}
+#results{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 32px}button{border:1px solid #b4c6ba;color:inherit;background:none;font:14px system-ui;cursor:pointer;padding:7px 13px;border-radius:4px;text-align:left;overflow-wrap:anywhere}
+button:hover,button.active{background:#19524b;color:white}article{border-top:4px solid #19524b;padding-top:22px}#meta{color:#486759}code{background:#e2ebe2;padding:6px 9px;user-select:all;white-space:normal;display:inline-block;overflow-wrap:anywhere}
+table{width:100%;text-align:left;border-collapse:collapse;margin:18px 0;font-variant-numeric:tabular-nums}td,th{padding:13px 11px 13px 0;border-bottom:1px solid #c7d0c5;vertical-align:top}
+th{color:#506a60}td:first-child{font-weight:700}td:last-child{text-align:right}th:last-child{text-align:right}.warn{color:#9d441e}small,footer{display:block;font-size:14px;color:#506a60}footer{margin-top:35px}a{color:inherit}
+@media(max-width:660px){main{padding:20px 0}th{display:none}tr{display:grid;grid-template-columns:60px 1fr;gap:5px 10px;border-bottom:1px solid #c7d0c5;padding:12px 0}td{padding:0;border:0}td:nth-child(3),td:last-child{grid-column:2;text-align:left}td{overflow-wrap:anywhere}}
+</style>
+<main><header><svg width="41" height="41" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#19524b"/><path stroke="#faf7e9" fill="none" stroke-width="2" d="M17 9 10 36M27 9 34 36M13 14H31M11 20H33M9 27H35M7 34H37"/></svg>Earth Transport<span>Central Europe · 0.11</span></header>
+<h1>Find a site at your world scale</h1>
+<p>Compare planned locations before creating a world. Nearby stops may share a station. Airfields need room for a runway, grading and buildings.</p>
+<label for="q">Station, airfield or airport code</label><input id="q" type="search" autocomplete="off" placeholder="Try Rīga Centrālā, Špičák or EVRA">
+<div id="results"></div>
+<article aria-live="polite"><b id="meta"></b><h2 id="title"></h2><p id="origin"></p><code id="command"></code>
+<table><thead><tr><th>Scale</th><th>Planned site</th><th>Latitude, longitude</th><th>Offset</th></tr></thead><tbody id="rows"></tbody></table>
+<small>Offsets are approximate great-circle distances from the source coordinates. The terrain survey can shift or reject a site. A deferred airport has no safe reservation within the search radius. Use /etfind in the game for the current position.</small></article>
+<footer>Default generator settings · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · <a href="https://ourairports.com/data/">OurAirports</a> · <a href="https://data.gov.lv/dati/dataset/dezlcela-stacijas-un-pieturas-punkti">Latvian public data</a></footer></main>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id), scales=[5,10,25,50,100];
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s.-]/g,'');
+const keys=data.map(([n,c,k])=>[fold(n),fold(k)]);
+function coords([x,y]){return y.toFixed(5)+', '+x.toFixed(5)}
+function km([x,y],[u,v]){const f=Math.PI/180;return 12742*Math.asin(Math.sqrt(Math.sin((v-y)*f/2)**2+Math.cos(y*f)*Math.cos(v*f)*Math.sin((u-x)*f/2)**2))}
+function show(i){
+ const [name,country,code,kind,origin,places]=data[i];
+ $('meta').textContent=[country,kind.replaceAll('_',' '),code].filter(Boolean).join(' · ');
+ $('title').textContent=name;$('origin').textContent='Mapped location · '+coords(origin);
+ $('command').textContent='/etfind '+(code||name);$('rows').replaceChildren();
+ for(const [k,scale] of scales.entries()){
+   let p=places[k],shared=typeof p==='number',host=shared?data[p]:null;
+   if(shared)p=host[5][k];
+   let state=!p?'Deferred':shared?'Shared with '+host[0]:p.length>2?p[2]+'-block runway':'Separate site';
+   const tr=$('rows').insertRow();if(!p)tr.className='warn';
+   for(const text of ['1:'+scale,state,p?coords(p):'—',p?km(origin,p).toFixed(2)+' km':'—'])tr.insertCell().textContent=text;
+ }
+ for(const b of $('results').children)b.classList.toggle('active',b.dataset.id==i)
+}
+function search(){
+ const q=fold($('q').value),out=$('results');out.replaceChildren();
+ const matches=[];
+ if(q){keys.forEach(([name,code],i)=>{if(name.includes(q)||code.includes(q))matches.push([name===q||code===q?0:name.startsWith(q)?1:2,i])});matches.sort((a,b)=>a[0]-b[0])}
+ else for(const s of ['EVRA','Rīga Centrālā','Mettlach','Špičák','Hämerten','Stendal Hauptbahnhof','EYVI'])matches.push([0,keys.findIndex(k=>k.includes(fold(s)))]);
+ for(const [,i] of matches.slice(0,8)){
+   if(i<0)continue;
+   const b=document.createElement('button');b.textContent=data[i][0]+' · '+data[i][1];b.dataset.id=i;b.onclick=()=>show(i);out.append(b)
+ }
+ document.querySelector('article').hidden=!out.children.length;
+ if(out.children.length)show(Number(out.firstChild.dataset.id));else out.textContent='No match. Try a shorter name or an airport code.';
+}
+$('q').oninput=search;search();
+</script></html>

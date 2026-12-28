@@ -1,0 +1,79 @@
+{
+  "timestamp": "2026-12-24T22:28:07.6421557Z",
+  "generation_complete": true,
+  "graph_nodes": 25681,
+  "registered_nodes": 25681,
+  "named": {
+    "Placed": 205,
+    "Skipped": 1
+  },
+  "support": {
+    "Placed": 269
+  },
+  "sections": {
+    "Placed": 457,
+    "Failed": 16,
+    "Skipped": 4
+  },
+  "airports": {
+    "Placed": 46,
+    "Rejected": 8,
+    "Skipped": 5
+  },
+  "main": {
+    "total": 202,
+    "named": 201,
+    "components": [
+      33,
+      19,
+      18,
+      17,
+      14,
+      13,
+      13,
+      10,
+      10,
+      9,
+      9,
+      7,
+      7,
+      5,
+      4,
+      3,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "direct_pairs": 1632,
+    "expected": 40602,
+    "hub_return": 9
+  },
+  "museum": {
+    "total": 4,
+    "named": 4,
+    "components": [
+      2,
+      2
+    ],
+    "direct_pairs": 4,
+    "expected": 12,
+    "hub_return": 2
+  },
+  "checked_links": 433,
+  "reported_gaps": 0,
+  "connected_with_transfers": {
+    "main": 33,
+    "museum": 2
+  },
+  "offsets": {
+    "mean": 17.9,
+    "p95": 79.0,
+    "max": 180.6,
+    "within20": 74.8
+  }
+}

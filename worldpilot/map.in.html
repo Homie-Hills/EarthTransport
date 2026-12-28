@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Earth Transport · Terrain trials</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1150px;padding:4% 4% 32px;color:#192f35;background:#f4f3ed;font:16px/1.5 system-ui}
+header{border-top:4px solid #176756;padding:18px 0 0}small{font-size:.74rem;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:#176756}
+h1,h2,p{margin:.4em 0}h1{font:600 clamp(2.1rem,5vw,3.6rem)/1.1 Georgia;letter-spacing:-.025em}h2{font:600 1.65rem Georgia}p,footer{color:#41585b}
+nav{display:flex;flex-wrap:wrap;gap:12px 26px;margin:22px 0}label{font-weight:650;cursor:pointer;white-space:nowrap}input{width:17px;height:17px;accent-color:currentColor;vertical-align:-2px;margin:0 6px 0 0}
+article{border-top:1px solid #afbfba;padding:23px 0;display:grid;gap:25px;grid-template-columns:1fr 1.6fr;align-items:center}
+canvas{width:100%;display:block;border:1px solid #b7c9c1;background:white;border-radius:6px}b{font-size:1.2em;color:#076756}
+footer{border-top:1px solid #afbfba;padding:18px 0;font-size:.83em}a{color:#176756} @media(max-width:760px){article{grid-template-columns:1fr;gap:10px}}
+</style>
+<header><small>Earth Transport &nbsp; / &nbsp; 1:10 &nbsp; / &nbsp; Seed 715191</small>
+<h1>Where the terrain changed the route</h1>
+<p>Vintage Story server measurements. Toggle a layer to compare placements.</p></header>
+<nav><label style="color:#536579"><input type="checkbox" id="guide" checked>Mapped guide</label>
+<label style="color:#ac4726"><input type="checkbox" id="old" checked>Original</label>
+<label style="color:#006952"><input type="checkbox" id="new" checked>Revised</label></nav>
+<article><div><small>Tasmania · Plan view</small><h2>Hall’s Creek to Rinadeena</h2><p><b>1,121 → 149 blocks</b> between station exits</p>
+<p>Balancing the two station levels reduced a 15-block climb to two. The tip of the original detour was nearly 168 blocks from the guide.</p>
+<p>North is up. The dotted guide runs between station centres. Coloured lines join interior rail nodes and exclude platforms.</p></div><canvas id="tas" width="1200" height="800"></canvas></article>
+<article><div><small>Hong Kong · Rail height</small><h2>Yuen Long viaduct</h2><p><b>0 → 204 trestle blocks</b> along a 232-block section</p>
+<p>Raising both station approaches made room for the deck. The remaining 28 blocks use embankments.</p>
+<p>Dots show individual rail nodes. Height is exaggerated, with game Y on the left and west-to-east distance in blocks below. The map has no elevation guide.</p></div><canvas id="hk" width="1200" height="558"></canvas></article>
+<article><div><small>Hong Kong · Plan view</small><h2>Hong Kong International</h2><p><b>198 × 28 blocks</b> of runway</p>
+<p>The original airport-centre proposal failed. The shorter runway sits near the mapped 07R/25L thresholds. The native generator uses a cardinal heading.</p>
+<p>Blue is water. Higher land is darker. The map shows terrain measured before construction. North is up.</p></div><canvas id="airport" width="1216" height="896"></canvas></article>
+<footer>Rail geometry © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://ourairports.com/data/">OurAirports</a> runway endpoints · Measured in isolated Vintage Story worlds. <a href="Terrain.md">Test notes</a></footer>
+<script>
+const d=__DATA__,colors={old:"#b3431c",new:"#006850",guide:"#445469"},el=id=>document.getElementById(id)
+function ctx(id){const c=el(id),p=c.getContext("2d");p.fillStyle="#fff";p.fillRect(0,0,c.width,c.height);p.font="26px system-ui";p.lineJoin="round";return p}
+function plot(p,key,list,dots=false){
+ if(!el(key).checked)return
+ p.beginPath();list.forEach(([x,y],i)=>i?p.lineTo(x,y):p.moveTo(x,y))
+ p.setLineDash(key==="guide"?[10,8]:[]);p.lineWidth=key==="new"?8:5;p.strokeStyle=colors[key];p.stroke();p.setLineDash([])
+ if(dots)for(const [x,y] of list){p.fillStyle=colors[key];p.beginPath();p.arc(x,y,9,0,2*Math.PI);p.fill()}
+}
+function bar(p,x,y,size,n){p.fillStyle="#193236";p.fillRect(x,y,size,5);p.fillText(n+" blocks",x,y-12)}
+function draw(){
+ let p=ctx("tas"),t=d.tas
+ const lines={guide:t.guide,old:t.old.map(([x,y,z])=>[x,z]),new:t.new.map(([x,y,z])=>[x,z])}
+ const pts=Object.values(lines).flat(),axis=i=>pts.map(q=>q[i]),lo=i=>Math.min(...axis(i)),hi=i=>Math.max(...axis(i))
+ let k=Math.min(1050/(hi(0)-lo(0)),640/(hi(1)-lo(1)))
+ for(const key of ["guide","old","new"])plot(p,key,lines[key].map(([x,z])=>[600+(x-(lo(0)+hi(0))/2)*k,370+(z-(lo(1)+hi(1))/2)*k]))
+ bar(p,30,766,k*50,50)
+ p=ctx("hk");t=d.hk
+ const base=t.old[0][0],end=t.old.at(-1)[0]-base,px=u=>110+u*1020/end,py=h=>455-(h-110)*53
+ for(let y=110;y<=117;y++){p.fillStyle="#e2e9e8";p.fillRect(95,py(y),1064,2);p.fillStyle="#445469";p.fillText(y,25,py(y)+9)}
+ for(let n=0;n<=end;n+=50)p.fillText(n,px(n)-10,515)
+ for(const key of ["old","new"])plot(p,key,t[key].map(([x,y])=>[px(x-base),py(y)]),true)
+ p=ctx("airport");const bytes=atob(d.grid),s=d.site
+ for(let i=0;i<bytes.length;i++){const y=bytes.charCodeAt(i);p.fillStyle=y?"hsl(78 25% "+Math.min(93,91-(y-109)*1.48)+"%)":"#9bcbe0";p.fillRect(i%d.w*2,Math.floor(i/d.w)*2,2,2)}
+ const xy=(lon,lat)=>[1900670.5777777778+lon*4007936/360,1001984-lat*1001936/90]
+ const screen=([x,z])=>[(x-d.x)*2,(z-d.z)*2]
+ plot(p,"guide",s.thresholds.map(v=>screen(xy(...v))))
+ function strip(key,centre,length){if(!el(key).checked)return; const [x,y]=screen(centre);p.strokeStyle=colors[key];p.fillStyle=colors[key]+"33";p.lineWidth=7;p.fillRect(x-length,y-28,length*2,56);p.strokeRect(x-length,y-28,length*2,56)}
+ strip("old",xy(113.914862,22.31184),380);strip("new",[s.x,s.z],s.length);bar(p,32,850,200,100)
+}
+document.querySelectorAll("input").forEach(i=>i.onchange=draw);draw()
+</script></html>

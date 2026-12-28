@@ -1,0 +1,543 @@
+﻿country,ref,name,kind,lon,lat,nearestNamedBlocks,nearestTraceBlocks,compilerReason
+CZ,n21312786,Brno hl.n.,stop,16.6131745,49.1904544,2.52,1.59,same platform as n3325029085
+CZ,n21496199,Brno hl.n.,stop,16.6130691,49.1906045,2.2,0.14,same platform as n3325029085
+CZ,n25674281,Újezd,station,14.4035374,50.0826539,165.35,163.44,no nearby rail
+CZ,n55691863,Petřín,station,14.3967938,50.0819699,169.44,159.98,no nearby rail
+CZ,n214023127,Novosedlice,halt,13.8204437,50.6588707,168.56,155.5,no nearby rail
+CZ,n244130665,Krupka,station,13.8505958,50.678573,122.69,121.44,no nearby rail
+CZ,n288972311,Zlín-Malenovice zastávka,stop,17.599269,49.209801,0.82,0.01,same platform as n3311646189
+CZ,n292941464,Diana,halt,12.8727186,50.2190907,159.42,146.29,no nearby rail
+CZ,n292941512,Stará louka,station,12.877856,50.2199433,194.1,166.82,no nearby rail
+CZ,n300108156,Nebozízek,station,14.3991852,50.0822785,163.34,160.22,no nearby rail
+CZ,n1151615922,Jelení skok,stop,12.8750365,50.2201377,168.48,148.37,no nearby rail
+CZ,n1601695431,Ševčínský důl,station,13.9873241,49.6837081,186.87,171.63,isolated track with no second station
+CZ,n1716856013,Solvayovy lomy,station,14.1486844,49.976459,243.16,133.08,isolated track with no second station
+CZ,n1720969909,Divadelní náměstí,station,12.8830416,50.221707,234.17,178.18,no nearby rail
+CZ,n1720969910,Imperial,station,12.8843197,50.220619,252.17,194.23,no nearby rail
+CZ,n1780777501,Amfiteátr,station,16.6292614,49.1406734,267.34,249.71,no nearby rail
+CZ,n1994269174,Ševčínská štola,station,13.9891099,49.6845686,165.55,149.81,isolated track with no second station
+CZ,n2301811401,Brno hl.n.,stop,16.6130974,49.190569,2.08,0.06,same platform as n3325029085
+CZ,n2301811402,Brno hl.n.,stop,16.6129615,49.1907376,3.38,1.66,same platform as n3325029085
+CZ,n2510725885,Pardubice - Opočinek,stop,15.6693675,50.0305052,1.08,0.0,same platform as n1848593369
+CZ,n2785456340,Židlochovice,stop,16.6171853,49.0330497,288.68,282.28,no nearby rail
+CZ,n2785456341,Židlochovice,stop,16.617298,49.0330414,289.93,283.51,no nearby rail
+CZ,n2895078238,Brno hl.n.,stop,16.6132133,49.1904249,2.72,2.12,same platform as n3325029085
+CZ,n2895078239,Brno hl.n.,stop,16.6129882,49.1907016,3.02,1.18,same platform as n3325029085
+CZ,n3134701691,Děčín,stop,14.2016563,50.7734477,4.03,4.13,same platform as n5062517821
+CZ,n3311646190,Zlín-Malenovice zastávka,stop,17.5992692,49.2097564,1.02,0.49,same platform as n3311646189
+CZ,n3311646191,Zlín-Malenovice zastávka,stop,17.5992784,49.2098428,0.79,0.48,same platform as n3311646189
+CZ,n4331286106,Vláček Union Pacific,halt,16.1657607,49.4742604,774.23,744.46,no nearby rail
+CZ,n4460677238,Haidmühle celnice,stop,13.7923685,48.8285403,23.35,21.11,isolated track with no second station
+CZ,n4460677240,U Břízy,stop,13.7927587,48.8286627,18.94,16.7,isolated track with no second station
+CZ,n5420762045,2,stop,16.1735454,50.1284117,0.89,0.9,same platform as n305100358
+CZ,n5420762058,1a,stop,16.1741555,50.128632,6.49,0.6,same platform as n305100358
+CZ,n7057140833,Židlochovice,station,16.6171983,49.0327854,289.0,281.98,no nearby rail
+CZ,n9071674912,Záboří,station,17.2160179,48.9706063,76.68,71.75,isolated track with no second station
+CZ,n9071687952,Vracov hlavní nádraží,stop,17.2160088,48.9711379,71.61,65.92,same platform as n13815440718
+CZ,n9071687974,Tábořiště,halt,17.2163631,48.9711258,69.76,65.44,isolated track with no second station
+CZ,n9071687984,Vracov hlavní nádraží,stop,17.2157643,48.9710823,73.59,66.96,same platform as n13815440718
+CZ,n9658534568,Hornický skanzen,halt,13.0091194,49.7525162,156.31,9.29,isolated track with no second station
+CZ,n9994845564,Jelení skok,stop,12.8750396,50.2201081,168.73,148.67,no nearby rail
+CZ,n9994845570,Jelení skok,halt,12.8750372,50.2201205,168.61,148.54,no nearby rail
+CZ,n11582563991,Františkova polní dráha,station,16.4367111,49.0808213,98.54,85.31,isolated track with no second station
+CZ,n12936402699,1,stop,16.1737775,50.12852,2.1,0.06,same platform as n305100358
+CZ,n13153971509,Košťany,yard,13.7514964,50.6508312,168.51,165.44,no nearby rail
+CZ,n13168396286,Lom u Mostu (staré nádraží),yard,13.6665724,50.577491,185.59,184.14,no nearby rail
+CZ,n13342536218,Panství Velichov,station,14.1433114,50.6529087,130.35,118.14,isolated track with no second station
+CZ,n13422198839,Prostějov hl.n.,stop,17.1295696,49.4722205,0.78,0.0,same platform as n69225013
+CZ,n13526144682,Kolej 3,stop,12.6384561,49.8022052,4.32,4.32,same platform as n947190571
+CZ,n13526144683,Kolej 4,stop,12.6384466,49.8022483,4.45,4.45,same platform as n947190571
+CZ,n13526144684,Kolej 2,stop,12.638466,49.8021648,4.23,4.23,same platform as n947190571
+CZ,n13526144686,Kolej 1,stop,12.6384754,49.8021139,4.22,4.22,same platform as n947190571
+CZ,n13815440718,Vracov hlavní nádraží,station,17.2158971,48.9710847,72.77,66.7,isolated track with no second station
+CZ,n13931226460,Břasy hl.n.,halt,13.5805671,49.8345553,100.5,100.61,no nearby rail
+CZ,n13931226464,Břasy hl.n.,stop,13.5805708,49.8345522,100.48,100.6,no nearby rail
+CZ,n13931226477,Břasy hl.n.,stop,13.58057,49.8345451,100.41,100.52,no nearby rail
+CZ,n14067522284,Tábořiště,stop,17.2163789,48.9711358,69.58,65.3,same platform as n9071687974
+CZ,n14067522285,Záboří,stop,17.2160509,48.9706063,76.5,71.7,same platform as n9071674912
+CZ,n14103258642,Mladějov v Čechách,stop,15.2260558,50.4810783,2.0,0.0,same platform as n295687741
+CZ,n14266880800,Amfiteátr,stop,16.6292626,49.1406923,267.42,249.63,no nearby rail
+CZ,n14358638786,Pardubice - Opočinek,stop,15.6693653,50.0304705,1.1,0.39,same platform as n1848593369
+CZ,w142503540,Plzenecká železnice,station,13.46519032899248,49.691378189220345,150.04,62.82,isolated track with no second station
+DE,n23703985,Schloss Rüppurr,stop,8.4038329,48.9810109,141.73,110.06,no nearby rail
+DE,n23707296,Dammerstock,stop,8.4036383,48.9847023,100.8,69.81,no nearby rail
+DE,n25033857,Kronenplatz,stop,8.4101045,49.008874,96.97,143.3,no nearby rail
+DE,n25345182,Moltkestraße/Städtisches Klinikum,stop,8.3751103,49.0153943,123.69,195.76,no nearby rail
+DE,n25345184,August-Bebel-Straße,stop,8.3757698,49.0240172,186.59,207.44,no nearby rail
+DE,n25346135,Knielinger Allee/Städtisches Klinikum,stop,8.3754061,49.018767,144.31,227.56,no nearby rail
+DE,n25346136,Kurt-Schumacher-Straße,stop,8.3763231,49.0303043,161.82,149.53,no nearby rail
+DE,n26405805,Rastatter Straße,stop,9.1081437,48.8102885,201.37,140.05,no nearby rail
+DE,n26405931,Landauer Straße,stop,9.1239686,48.814576,135.9,135.91,no nearby rail
+DE,n26405936,Feuerbach Pfostenwäldle,stop,9.1348589,48.8122897,217.88,193.76,no nearby rail
+DE,n26609267,Ettlingen Neuwiesenreben,stop,8.4004252,48.952985,88.17,120.69,no nearby rail
+DE,n26619686,Battstraße,stop,8.4047897,48.9655133,235.45,148.68,no nearby rail
+DE,n26619688,Tulpenstraße,stop,8.4040226,48.971182,250.72,134.78,no nearby rail
+DE,n26619701,Ostendorfplatz,stop,8.406643,48.9759118,203.62,171.54,no nearby rail
+DE,n26632840,Fellbach Lutherkirche,stop,9.2764263,48.8090278,140.34,137.53,no nearby rail
+DE,n26786753,Glockenstraße (Mahle),stop,9.2045002,48.8080962,121.76,92.85,no nearby rail
+DE,n26906574,Rathaus Steglitz,stop,13.3217782,52.4550521,264.53,250.94,no nearby rail
+DE,n27412232,Friedrichstraße,stop,13.3871988,52.5203431,3.0,3.49,same platform as n1930939368
+DE,n27432374,Botanischer Garten,stop,13.3069148,52.447952,159.53,167.28,no nearby rail
+DE,n27466530,Heiligensee,stop,13.229256,52.6247157,310.37,307.47,no nearby rail
+DE,n28782022,Händelstraße,stop,8.3691373,49.0112406,48.92,119.3,no nearby rail
+DE,n28834334,Schlossgartenbahn,stop,8.400878,49.014224,190.22,226.3,no nearby rail
+DE,n29921532,Oberspree,stop,13.5384858,52.4525491,81.04,72.91,no nearby rail
+DE,n30019971,Feuerbachstraße,stop,13.33267,52.4637508,132.69,153.68,no nearby rail
+DE,n30244857,Waidmannslust,stop,13.3212837,52.6063129,323.29,317.17,no nearby rail
+DE,n30244899,Hermsdorf,stop,13.3077471,52.6173738,383.25,381.49,no nearby rail
+DE,n30245009,Wittenau,stop,13.3343741,52.5970726,219.64,210.23,no nearby rail
+DE,n30245020,Frohnau,stop,13.2904226,52.6323629,405.89,328.86,no nearby rail
+DE,n30352420,Teltow Stadt,stop,13.2764144,52.3968248,276.79,276.06,no nearby rail
+DE,n30797877,Wiesbaden Hbf,stop,8.2435587,50.0702627,6.75,8.14,same platform as n258332082
+DE,n30947992,Sossenheim,halt,8.5536044,50.1149359,186.72,128.19,no nearby rail
+DE,n30948008,Sulzbach,halt,8.5280429,50.1299252,151.86,152.55,no nearby rail
+DE,n33775307,Wyhlen,stop,7.6912223,47.5463337,699.21,694.54,same platform as n3351528130
+DE,n33775330,Rheinfelden (Baden),stop,7.7845859,47.5569362,974.89,974.37,same platform as n3232888850
+DE,n33775345,Beuggen,halt,7.8112121,47.5823581,711.81,708.64,isolated track with no second station
+DE,n33775380,Wehr-Brennet,halt,7.9102512,47.5816367,1177.71,1170.79,no nearby rail
+DE,n60480748,Olympiastadion,stop,13.2436148,52.5113152,195.97,122.48,no nearby rail
+DE,n66828113,Scharnhauser Park Kreuzbrunnen,stop,9.2732183,48.7151469,358.08,318.1,no nearby rail
+DE,n66828122,Scharnhauser Park,stop,9.2726097,48.7204462,299.99,264.68,no nearby rail
+DE,n78522462,Pichelsberg,stop,13.2277246,52.5100318,214.79,215.22,no nearby rail
+DE,n90115311,Ardey,halt,7.727171,51.4811705,400.28,94.85,no nearby rail
+DE,n100020256,Waldshut,stop,8.2193612,47.621542,2047.6,2047.95,same platform as n2427074801
+DE,n100020289,Albbruck,station,8.1320364,47.5923515,2439.67,2440.0,isolated track with no second station
+DE,n113591455,Ruit,stop,9.2538157,48.7310117,303.11,303.47,no nearby rail
+DE,n148386976,Talstation MerkurBergbahn,halt,8.2646827,48.7629951,727.41,727.01,no nearby rail
+DE,n148386986,Bergstation MerkurBergbahn,halt,8.2792786,48.765116,623.61,623.23,no nearby rail
+DE,n246854779,Talstation Schwebebahn,halt,13.8164917,51.0535758,460.5,447.82,no nearby rail
+DE,n246854781,Oberloschwitz,halt,13.8198643,51.0543984,491.61,474.08,no nearby rail
+DE,n246863913,Weißer Hirsch,halt,13.8188143,51.0585315,519.96,508.71,no nearby rail
+DE,n246863922,Talstation Standseilbahn,halt,13.8151139,51.0544028,458.49,449.31,no nearby rail
+DE,n248086110,Wuhlheide,stop,13.5534889,52.4690134,9.46,2.59,same platform as n1106283915
+DE,n248847413,Eidelstedt,stop,9.9072743,53.5956585,137.27,1.38,same platform as n5729181346
+DE,n253312429,Lensahn,stop,10.8904586,54.2192759,1579.79,1576.6,no nearby rail
+DE,n253313309,Oldenburg (Holstein),station,10.8826658,54.2839697,2171.04,2168.5,no nearby rail
+DE,n257159910,Rochsburg,halt,12.7592066,50.9455299,640.87,343.79,no nearby rail
+DE,n257159919,Amerika (Sachs),halt,12.7334492,50.9321808,777.83,603.11,no nearby rail
+DE,n257159998,Penig,station,12.6963207,50.934325,471.06,471.06,no nearby rail
+DE,n258332082,Wiesbaden Hbf,stop,8.244014,50.0703738,6.05,7.0,isolated track with no second station
+DE,n262718198,Wutöschingen,station,8.3639574,47.6621771,1733.22,1733.09,no nearby rail
+DE,n262718406,Eggingen,halt,8.3959692,47.693051,1238.13,1238.0,no nearby rail
+DE,n264126680,Jade-Express,halt,8.1915861,53.3282043,202.24,126.41,no nearby rail
+DE,n267571701,Augustusburg Bergstation,halt,13.0989888,50.8164271,167.38,175.61,no nearby rail
+DE,n270196725,Parksiedlung,stop,9.271656,48.7245625,256.17,227.31,no nearby rail
+DE,n270599198,Ruit Zinsholz,stop,9.2619524,48.7263402,278.24,269.64,no nearby rail
+DE,n289045542,Draisinenbahnhof Kranenburg,station,6.0068235,51.7860883,1552.25,1553.6,isolated track with no second station
+DE,n289354773,Großenbrode,stop,11.0806741,54.3662016,4213.28,4209.68,same platform as n6691826962
+DE,n291792620,Bergstation Sommerberg,stop,8.5396043,48.750652,73.81,127.37,no nearby rail
+DE,n292457385,New Lübeck,halt,10.7812917,54.0753695,14.23,17.39,isolated track with no second station
+DE,n300259347,Julius-Leber-Brücke,stop,13.3610584,52.4864469,90.59,81.13,no nearby rail
+DE,n300811113,Königstraße,stop,9.944077,53.54787,119.54,119.6,no nearby rail
+DE,n300814266,Reeperbahn,stop,9.9578448,53.5496712,160.49,132.79,no nearby rail
+DE,n302528636,Rathaus,stop,9.1800029,48.7734788,42.41,74.84,isolated track with no second station
+DE,n305801671,Feuerbachstraße,stop,13.333098,52.4639038,127.9,152.24,no nearby rail
+DE,n305949658,Goßdorf-Kohlmühle,halt,14.00699,50.958687,211.11,164.89,no nearby rail
+DE,n305949755,Lohsdorf,halt,14.0062058,50.9583677,201.74,160.63,no nearby rail
+DE,n309442286,Herten (Baden),stop,7.7401779,47.5496084,1024.21,1005.48,no nearby rail
+DE,n313032305,Bad Säckingen,station,7.9489671,47.555908,1690.74,1680.68,no nearby rail
+DE,n316262000,Fröndenberg-Frömern,halt,7.7359683,51.4992915,423.36,298.18,no nearby rail
+DE,n322799089,Nordbahnhof,stop,13.3875306,52.532639,101.08,136.04,no nearby rail
+DE,n334371619,Zwickau Zentrum,halt,12.4968557,50.7155011,127.51,133.29,isolated track with no second station
+DE,n340180942,Heiligensee,stop,13.2292253,52.6245533,311.0,308.11,no nearby rail
+DE,n343316746,Botanischer Garten,stop,13.3077239,52.4480928,168.56,176.3,no nearby rail
+DE,n373221660,Wiesbaden Hbf,stop,8.2442996,50.0704434,7.66,8.12,same platform as n258332082
+DE,n419817181,Käpt’n Blaubärs Wunderland,halt,9.5938572,47.7113857,410.68,306.06,no nearby rail
+DE,n419817194,Grüne Oase,halt,9.5962435,47.710751,434.15,333.55,no nearby rail
+DE,n422158500,Wiesbaden Hbf,stop,8.244228,50.0703965,6.85,7.41,same platform as n258332082
+DE,n422158511,Wiesbaden Hbf,stop,8.2441108,50.0703974,6.46,7.24,same platform as n258332082
+DE,n422158535,Wiesbaden Hbf,stop,8.2438727,50.0703393,5.79,6.97,same platform as n258332082
+DE,n422158559,Wiesbaden Hbf,stop,8.2433091,50.0702019,8.58,9.94,same platform as n258332082
+DE,n422158571,Wiesbaden Hbf,stop,8.2434219,50.0702294,7.68,9.06,same platform as n258332082
+DE,n422158577,Wiesbaden Hbf,stop,8.2437705,50.0703144,5.88,7.17,same platform as n258332082
+DE,n424406550,Wiesbaden Hbf,stop,8.2436488,50.0702847,6.28,7.65,same platform as n258332082
+DE,n459452671,Parkbahn,halt,9.6280239,54.5762835,1317.52,1284.29,isolated track with no second station
+DE,n459452957,Parkbahn,halt,9.6238455,54.5783021,1297.52,1268.69,same platform as n459452671
+DE,n459453133,Parkbahn,halt,9.6265801,54.5771061,1311.33,1279.7,same platform as n459452671
+DE,n463938531,"EP-Express Station ""Hotels""",station,7.7225568,48.2604435,11.91,11.91,isolated track with no second station
+DE,n463938605,"EP-Express Station ""Spanien""",station,7.7216892,48.2619137,13.19,10.6,isolated track with no second station
+DE,n474368351,Friedrichstraße,stop,13.3858855,52.5202346,12.3,0.87,same platform as n1930939368
+DE,n475874149,Talstation Schlossbergbahn,halt,7.8574147,47.9971585,143.86,137.01,no nearby rail
+DE,n475874150,Bergstation Schlossbergbahn,halt,7.8603249,47.9960767,163.93,127.18,no nearby rail
+DE,n477510663,Gemünd (Eifel),halt,6.5044645,50.5705062,684.61,685.82,no nearby rail
+DE,n477579143,Olef,halt,6.4873065,50.5452553,778.43,738.3,no nearby rail
+DE,n482766485,Göllheim-Dreisen,halt,8.0165907,49.5994332,362.0,361.24,no nearby rail
+DE,n550420796,Schwörstadt,halt,7.8703642,47.5910264,811.89,812.19,no nearby rail
+DE,n575884742,Taläcker Bergstation,station,9.6716716,49.2763488,834.23,833.51,no nearby rail
+DE,n575884758,Talstation,station,9.684201,49.2771176,877.71,875.65,no nearby rail
+DE,n580853483,Zellwald,stop,13.2742319,51.0313957,296.18,296.07,no nearby rail
+DE,n610195914,Teltow Stadt,stop,13.2772921,52.3970956,268.74,268.18,no nearby rail
+DE,n611665527,Altglienicke,stop,13.5577314,52.4067232,185.09,91.99,no nearby rail
+DE,n658912162,Schönow (Uckermark),halt,14.1543994,53.1850676,707.84,454.07,no nearby rail
+DE,n658912163,Casekow,halt,14.2081507,53.2134472,994.5,979.87,no nearby rail
+DE,n658912165,Petershagen (Uckermark),halt,14.2528079,53.2401339,1463.32,1458.4,no nearby rail
+DE,n658912168,Tantow,station,14.3498679,53.2708164,1630.12,1588.03,no nearby rail
+DE,n685781143,Eifel-Zoo,halt,6.326177,50.1522618,3066.73,3060.77,no nearby rail
+DE,n687055763,Grenzach,stop,7.6594169,47.5509872,520.26,516.39,same platform as n6318203085
+DE,n705208370,Moorbadehaus,halt,8.0611574,50.1326616,17.04,17.04,same platform as n12651956340
+DE,n716887892,Suttnerstraße,stop,9.206611,48.8405884,93.83,90.88,no nearby rail
+DE,n717575097,Rastatter Straße,stop,9.1078582,48.8100754,200.54,142.05,no nearby rail
+DE,n717575109,Feuerbach Pfostenwäldle,stop,9.1362971,48.8120254,231.22,201.01,no nearby rail
+DE,n717575292,Landauer Straße,stop,9.1239701,48.814609,135.55,135.56,no nearby rail
+DE,n717575294,Sportpark Feuerbach,stop,9.142208,48.8098559,286.12,242.17,no nearby rail
+DE,n723061801,Fellbach Lutherkirche,stop,9.2764367,48.8090639,140.03,137.17,no nearby rail
+DE,n726533853,Glockenstraße (Mahle),stop,9.2039306,48.8080557,125.01,95.09,no nearby rail
+DE,n768842629,Königstuhl,halt,8.7267764,49.4035345,140.69,139.61,no nearby rail
+DE,n837108445,Stakendorf,station,10.395324,54.3933495,269.75,269.75,no nearby rail
+DE,n842343103,Fehmarn-Burg,halt,11.1890725,54.4438629,5352.32,5352.92,no nearby rail
+DE,n1095078291,Altglienicke,stop,13.559258,52.4075134,204.22,99.19,no nearby rail
+DE,n1106283852,Oberspree,stop,13.5370264,52.4522893,94.54,81.05,no nearby rail
+DE,n1106283915,Wuhlheide,stop,13.5549774,52.4682032,10.56,1.11,isolated track with no second station
+DE,n1117011661,Hegermühle,stop,13.8665454,52.5485461,305.75,198.4,no nearby rail
+DE,n1117011687,Strausberg Stadt,stop,13.8879547,52.5766368,520.68,520.8,no nearby rail
+DE,n1125645835,Kronenplatz,stop,8.4100546,49.0088464,96.7,143.17,no nearby rail
+DE,n1237726381,Stadthausbrücke,stop,9.9850038,53.5495909,102.01,129.52,no nearby rail
+DE,n1251581804,Simmern (Hunsrück),stop,7.5263632,49.9817929,1994.2,1962.82,no nearby rail
+DE,n1283197478,Landungsbrücken,stop,9.9710297,53.5461807,200.27,195.82,no nearby rail
+DE,n1304204311,Grenzach,stop,7.6591738,47.5509812,518.91,515.16,same platform as n6318203085
+DE,n1314254807,Wyhlen,stop,7.691176,47.5463031,699.2,694.54,same platform as n3351528130
+DE,n1314320243,Rheinfelden (Baden),stop,7.7846045,47.556899,975.31,974.79,same platform as n3232888850
+DE,n1314425051,Wehr-Brennet,stop,7.9105526,47.5808156,1186.38,1179.66,no nearby rail
+DE,n1314425080,Wehr-Brennet,stop,7.9105414,47.5810208,1184.74,1177.95,no nearby rail
+DE,n1314876563,Laufenburg (Baden),stop,8.0592268,47.5642602,2676.21,2671.22,no nearby rail
+DE,n1314887713,Dogern,halt,8.167772,47.6090582,2178.52,2178.86,isolated track with no second station
+DE,n1340312183,Jolante,stop,7.2544955,51.5302908,310.64,268.53,isolated track with no second station
+DE,n1381070326,Salamanderweg,stop,9.0931963,48.8026247,217.09,217.28,no nearby rail
+DE,n1381070327,Salamanderweg,stop,9.0933035,48.8026486,216.75,216.95,no nearby rail
+DE,n1382906956,Südbahnhof,halt,6.9692004,49.223477,85.93,100.03,isolated track with no second station
+DE,n1481170369,Abstellplatz 2,stop,8.4370616,49.0026285,2.94,2.94,isolated track with no second station
+DE,n1568022153,Bergstation Einstieg,stop,12.4487232,50.3827726,323.7,291.34,no nearby rail
+DE,n1568022176,Talstation Einstieg,stop,12.4493481,50.3850489,343.09,315.05,no nearby rail
+DE,n1568022179,Talstation Ausstieg,stop,12.4490076,50.3851896,346.15,317.26,no nearby rail
+DE,n1587601550,Mathystraße,stop,8.3942416,49.00185,49.75,109.4,no nearby rail
+DE,n1587601553,Mathystraße,stop,8.3943169,49.0020954,52.56,111.53,no nearby rail
+DE,n1617627356,Grießen (Baden),stop,8.3958183,47.628323,1809.87,1809.89,no nearby rail
+DE,n1626161106,Sportpark Feuerbach,stop,9.1421708,48.8098282,286.55,242.41,no nearby rail
+DE,n1658219873,Weiterode-West,halt,9.8069928,50.9602222,48.08,5.53,isolated track with no second station
+DE,n1680475680,Schlossgartenbahn,stop,8.4008727,49.0142625,190.61,226.73,no nearby rail
+DE,n1698236025,Battstraße,stop,8.4048462,48.9648481,228.55,150.63,no nearby rail
+DE,n1698377400,Ostendorfplatz,stop,8.4065771,48.9756639,206.11,170.16,no nearby rail
+DE,n1698377531,Schloss Rüppurr,stop,8.4038185,48.9808778,143.17,111.45,no nearby rail
+DE,n1704556446,Dammerstock,stop,8.4036157,48.9842289,105.95,74.84,no nearby rail
+DE,n1707663522,Tulpenstraße,stop,8.4040221,48.9709341,253.46,134.48,no nearby rail
+DE,n1720998956,Eidelstedt,stop,9.9073896,53.5957281,136.5,2.65,same platform as n5729181346
+DE,n1733099349,Haus Bethlehem,stop,8.3766163,49.0330378,132.2,124.64,no nearby rail
+DE,n1739576293,Ersepark,halt,10.2310059,52.472985,462.08,461.02,no nearby rail
+DE,n1739576304,Ersepark,halt,10.2309828,52.4734033,466.71,465.6,no nearby rail
+DE,n1739581702,Pferdereiten,halt,10.231169,52.4716925,447.61,446.63,no nearby rail
+DE,n1739581745,Ersepark,station,10.2298999,52.4740377,476.03,475.43,no nearby rail
+DE,n1743183719,Kongresszentrum,stop,8.4040211,49.0038047,83.7,105.28,no nearby rail
+DE,n1743183720,Kongresszentrum,stop,8.4038511,49.0038388,85.55,106.11,no nearby rail
+DE,n1744235502,Händelstraße,stop,8.3696362,49.0111904,54.49,121.72,no nearby rail
+DE,n1744240422,Moltkestraße/Städtisches Klinikum,stop,8.3751838,49.0157253,125.82,199.11,no nearby rail
+DE,n1744261971,August-Bebel-Straße,stop,8.375718,49.0239701,185.82,207.61,no nearby rail
+DE,n1744261989,Haus Bethlehem,stop,8.3766384,49.0337361,124.6,117.99,no nearby rail
+DE,n1744261997,Kurt-Schumacher-Straße,stop,8.3762407,49.029992,165.16,152.1,no nearby rail
+DE,n1744382779,Knielinger Allee/Städtisches Klinikum,stop,8.3753236,49.0189417,144.68,228.64,no nearby rail
+DE,n1797240540,Waidmannslust,stop,13.3210671,52.6062369,322.07,316.4,no nearby rail
+DE,n1797240542,Wittenau,stop,13.3341609,52.5970052,218.3,209.54,no nearby rail
+DE,n1828944318,Ostendstraße,stop,8.4165229,49.0049744,79.51,80.89,no nearby rail
+DE,n1828944322,Ostendstraße,stop,8.4160937,49.0050975,82.04,83.6,no nearby rail
+DE,n1828944325,Philipp-Reis-Straße / die neue welle,stop,8.4118867,49.0044739,49.91,90.65,no nearby rail
+DE,n1828944329,Philipp-Reis-Straße / die neue welle,stop,8.4110178,49.0044861,48.18,93.61,no nearby rail
+DE,n1832151699,Ettlingen Neuwiesenreben,stop,8.400745,48.9531569,90.84,122.94,no nearby rail
+DE,n1834231118,Markkleeberg-Gaschwitz,station,12.3791739,51.2497065,4.15,1.09,isolated track with no second station
+DE,n1871614107,Wollankstraße,stop,13.3927639,52.5648374,101.5,93.53,isolated track with no second station
+DE,n1871614108,Wollankstraße,stop,13.3916014,52.5656684,85.62,77.68,same platform as n1871614107
+DE,n1929404318,Schwörstadt,stop,7.8696129,47.5908978,808.81,809.01,no nearby rail
+DE,n1930939368,Friedrichstraße,stop,13.3866467,52.5206238,6.29,7.95,isolated track with no second station
+DE,n1959144945,Olympiastadion,stop,13.2423363,52.5112475,209.73,136.17,no nearby rail
+DE,n1959145344,Olympiastadion,stop,13.2432515,52.5121157,202.03,123.37,no nearby rail
+DE,n1963230719,Grubenbahn Rammelsberg,halt,10.4195431,51.8900971,241.18,235.38,isolated track with no second station
+DE,n2122578182,"Bad Dürkheim, Bahnhof",stop,8.1704789,49.4610103,3.76,3.58,isolated track with no second station
+DE,n2126561060,Draisinenbahnhof Bokhorst,station,10.1090813,54.0980739,1118.11,946.81,isolated track with no second station
+DE,n2195511188,Vetschau,station,6.0424712,50.8125249,416.93,192.85,isolated track with no second station
+DE,n2201815592,Elkenroth,stop,7.8842113,50.7307974,375.77,370.6,no nearby rail
+DE,n2315387925,Bahnhof Schmiden Stadion,stop,9.2527545,48.8317887,190.26,173.09,no nearby rail
+DE,n2315387933,Bahnhof Schmiden Stadion,stop,9.2527961,48.8318064,190.57,173.19,no nearby rail
+DE,n2375852755,Giebel,stop,9.088132,48.8026985,226.95,220.32,no nearby rail
+DE,n2386867535,Hänigsen-Riedel,stop,10.1055731,52.4930325,911.92,910.2,same platform as n11737270748
+DE,n2393814846,Nordbahnhof,stop,13.3878733,52.5322084,94.95,132.67,no nearby rail
+DE,n2393814847,Nordbahnhof,stop,13.3869051,52.5326616,105.83,134.1,no nearby rail
+DE,n2393814848,Nordbahnhof,stop,13.3879171,52.5322333,94.86,133.09,no nearby rail
+DE,n2397566994,Rheindürkheim,yard,8.3548586,49.6994267,327.44,254.89,no nearby rail
+DE,n2419341983,Simmern (Hunsrück),yard,7.5266472,49.9819085,1992.33,1964.04,no nearby rail
+DE,n2427074801,Waldshut,station,8.2195188,47.6212145,2051.47,2051.82,isolated track with no second station
+DE,n2471048059,Prien-Stock,halt,12.3654596,47.8608525,215.89,212.84,isolated track with no second station
+DE,n2574283611,Dammerstock,halt,8.403627,48.9844656,103.37,72.33,no nearby rail
+DE,n2603331695,Friedrichstraße,stop,13.3872713,52.5204539,4.43,4.68,same platform as n1930939368
+DE,n2620438308,"Dannenberg, West",yard,11.0818558,53.0935661,417.66,187.05,no nearby rail
+DE,n2634967358,Schulzendorf,stop,13.2460901,52.6129562,538.6,535.76,no nearby rail
+DE,n2968441603,Tantow,stop,14.3492878,53.2704147,1634.49,1594.11,no nearby rail
+DE,n2991205986,Schönberg (Holst),station,10.375177,54.3870394,489.97,489.97,isolated track with no second station
+DE,n3061379655,Sonneberg (Thür) Hbf,station,11.1685439,50.3554468,3.3,0.88,isolated track with no second station
+DE,n3092283378,Frohnau,stop,13.2902405,52.6322807,406.61,329.96,no nearby rail
+DE,n3093738177,Hermsdorf,stop,13.30755,52.6173097,381.5,379.74,no nearby rail
+DE,n3105669905,Bergwerk Kleinenbremen,station,9.0401283,52.2320627,404.74,368.68,no nearby rail
+DE,n3109314615,Rüppurr Battstraße,station,8.4048217,48.9651763,231.96,149.7,no nearby rail
+DE,n3109314616,Ostendorfplatz,halt,8.4066151,48.9758046,204.7,170.94,no nearby rail
+DE,n3109314617,Schloss Rüppurr,halt,8.4037864,48.9811721,139.88,108.2,no nearby rail
+DE,n3109314618,Tulpenstraße,halt,8.4040252,48.9710473,252.21,134.64,no nearby rail
+DE,n3109389306,Ettlingen Neuwiesenreben,halt,8.4006058,48.9530911,89.76,122.18,no nearby rail
+DE,n3112574811,Buchhagen,stop,9.5495243,51.9774584,1333.01,1195.16,no nearby rail
+DE,n3112626627,Hochstetten,station,8.4157389,49.1335369,170.01,170.08,no nearby rail
+DE,n3159364123,Albbruck,stop,8.1320486,47.5923202,2439.97,2440.3,same platform as n100020289
+DE,n3159364125,Albbruck,stop,8.1320133,47.5923559,2439.7,2440.03,same platform as n100020289
+DE,n3160131450,Blumenthal (Eifel),station,6.4594268,50.4964285,1181.18,1093.75,no nearby rail
+DE,n3160131451,Hellenthal,station,6.4430928,50.4906795,1373.58,1286.54,no nearby rail
+DE,n3160131455,Oberhausen (Eifel),halt,6.4654658,50.5100702,1065.4,987.0,no nearby rail
+DE,n3160133374,Schleiden (Eifel),station,6.4730638,50.5260045,943.29,878.57,isolated track with no second station
+DE,n3162367784,Draisinenbahnhof Neuenkirchen,station,9.7116054,53.036874,1275.4,522.08,isolated track with no second station
+DE,n3170124330,Mühlburger Tor,stop,8.382755,49.0106125,191.05,212.29,no nearby rail
+DE,n3181494721,Lauchringen,station,8.3221971,47.6290811,2324.76,2324.62,isolated track with no second station
+DE,n3189843120,Erzingen (Baden),station,8.4307359,47.6602198,1317.62,1317.7,isolated track with no second station
+DE,n3189882462,Grießen (Baden),halt,8.3960418,47.6283204,1808.65,1808.67,no nearby rail
+DE,n3189882463,Lauchringen West,halt,8.3082638,47.6327358,2302.41,2302.72,no nearby rail
+DE,n3232888848,Herten (Baden),stop,7.7392413,47.5494112,1026.58,1006.73,no nearby rail
+DE,n3232888849,Herten (Baden),station,7.7397921,47.5495234,1025.21,1006.02,no nearby rail
+DE,n3232888850,Rheinfelden (Baden),station,7.7846387,47.5569189,975.11,974.58,isolated track with no second station
+DE,n3255719711,Laufenburg (Baden),halt,8.0582309,47.5634014,2669.99,2665.41,no nearby rail
+DE,n3255719712,Murg (Baden),halt,8.0186364,47.5534818,2330.36,2328.7,no nearby rail
+DE,n3255956861,Laufenburg (Baden) Ost,halt,8.0736721,47.5661299,2816.02,2808.52,no nearby rail
+DE,n3256337501,Tiengen (Hochrhein),halt,8.2720682,47.6353658,2074.6,2074.93,isolated track with no second station
+DE,n3351528130,Wyhlen,halt,7.6911616,47.5463252,698.9,694.24,isolated track with no second station
+DE,n3372126596,Stadthausbrücke,stop,9.9850654,53.5494452,101.85,130.44,no nearby rail
+DE,n3372142096,Landungsbrücken,stop,9.9710608,53.5463058,198.96,194.43,no nearby rail
+DE,n3426439610,Parkbahnhof Killesbergbahn,station,9.1723629,48.8017525,135.18,97.26,no nearby rail
+DE,n3463954825,"Bad Dürkheim, Bahnhof",stop,8.1700694,49.4611046,6.04,5.55,same platform as n2122578182
+DE,n3463954826,"Bad Dürkheim, Bahnhof",stop,8.1705142,49.4613301,0.51,0.0,same platform as n2122578182
+DE,n3480061011,Reeperbahn,stop,9.9579299,53.5495442,162.19,134.34,no nearby rail
+DE,n3480114466,Königstraße,stop,9.944222,53.5477884,121.39,121.43,no nearby rail
+DE,n3543893218,Tiengen (Hochrhein),stop,8.2720495,47.6354361,2073.81,2074.14,same platform as n3256337501
+DE,n3595269320,Kindereisenbahn,halt,11.4311758,53.8871349,441.74,437.45,no nearby rail
+DE,n3651062450,Wilhelmshaven,station,8.1153355,53.5187847,5.56,5.56,isolated track with no second station
+DE,n3682895807,Safari-Train Zoo Leipzig,halt,12.3668214,51.3512182,146.27,142.04,isolated track with no second station
+DE,n3686027909,Westerbrak,stop,9.5622429,51.9717714,1200.6,1077.58,no nearby rail
+DE,n3742380157,Alte Ziegelei Hauptbahnhof,halt,12.7681955,50.7349761,174.42,152.8,isolated track with no second station
+DE,n3761260321,Julius-Leber-Brücke,stop,13.3611122,52.4864272,90.28,81.12,no nearby rail
+DE,n3761260322,Rathaus Steglitz,stop,13.3226569,52.4555064,256.87,245.83,no nearby rail
+DE,n3762432796,Glossen,station,12.9961805,51.2423062,1.78,2.23,isolated track with no second station
+DE,n3800951803,Wildfreizeitpark Oberreith,station,12.3207211,48.1134823,452.52,372.49,no nearby rail
+DE,n3812773171,Haus im Moor,halt,8.391621,52.727795,695.11,610.22,isolated track with no second station
+DE,n3879515599,Huserland,stop,7.413639,51.1805848,1016.19,1015.02,no nearby rail
+DE,n3974712659,Margarethenhöhe,station,6.9750239,51.4266016,314.89,314.47,isolated track with no second station
+DE,n3976609017,Gemarkenplatz,station,6.9976918,51.4421779,213.54,95.62,no nearby rail
+DE,n4177059310,Oldenburg (Holstein),stop,10.8827942,54.2839009,2170.88,2168.34,no nearby rail
+DE,n4237441244,Schmiden Postweg,halt,9.2546521,48.8314799,193.35,165.82,no nearby rail
+DE,n4275355714,Büchenbeuren,yard,7.2723593,49.9216761,1711.8,1637.87,no nearby rail
+DE,n4393136197,Draisinenbahnhof Bredenbeck,station,9.0911314,52.7047699,1148.69,895.13,isolated track with no second station
+DE,n4441017287,Sulzbach,stop,8.5283175,50.1296557,156.13,156.82,no nearby rail
+DE,n4487297013,Sossenheim,stop,8.553433,50.1147548,183.94,126.16,no nearby rail
+DE,n4489492180,Nienhagen Ölbahnhof,stop,10.0932156,52.5281914,708.79,651.96,no nearby rail
+DE,n4679600935,Abfahrt Torfbahn Himmelmoor,halt,9.8701935,53.7413968,401.07,400.92,isolated track with no second station
+DE,n4885194088,Heimersdorf,halt,6.9067943,51.0119474,141.59,140.06,no nearby rail
+DE,n4894648566,Ardey,stop,7.7270881,51.4811522,401.11,94.64,no nearby rail
+DE,n4894648568,Fröndenberg-Frömern,stop,7.7359147,51.4992264,423.23,297.45,no nearby rail
+DE,n4921963364,Besucherbergwerk,station,10.1204865,48.8552832,191.08,182.91,isolated track with no second station
+DE,n4946539229,Pichelsberg,stop,13.2275633,52.5102387,212.33,213.08,no nearby rail
+DE,n4947719400,Olympiastadion,stop,13.2433216,52.5119948,200.94,123.07,no nearby rail
+DE,n4947719401,Olympiastadion,stop,13.2433317,52.5119548,200.72,123.11,no nearby rail
+DE,n4947719402,Olympiastadion,stop,13.2433844,52.5118309,199.81,123.01,no nearby rail
+DE,n4947719403,Olympiastadion,stop,13.243403,52.5117921,199.5,122.96,no nearby rail
+DE,n4947719404,Olympiastadion,stop,13.2434705,52.5116701,198.44,122.7,no nearby rail
+DE,n4947719405,Olympiastadion,stop,13.2434904,52.511631,198.12,122.63,no nearby rail
+DE,n4947719406,Olympiastadion,stop,13.2435503,52.5115088,197.16,122.45,no nearby rail
+DE,n5073353697,Bahnhof Silberschacht,stop,12.4304526,51.2570579,525.66,524.28,isolated track with no second station
+DE,n5073353698,Bahnhof Silberschacht,stop,12.4304418,51.2570906,525.56,524.13,same platform as n5073353697
+DE,n5122949520,Göllheim-Dreisen,stop,8.01656,49.5994691,361.95,361.18,no nearby rail
+DE,n5129414679,Eiswoog,halt,7.9817396,49.5149378,1.32,1.32,isolated track with no second station
+DE,n5198712114,Battstraße,stop,8.40472,48.964667,226.21,149.61,no nearby rail
+DE,n5198712115,Battstraße,stop,8.4047893,48.9646746,226.52,150.36,no nearby rail
+DE,n5202809455,Tantow,stop,14.349877,53.2707829,1630.49,1587.9,no nearby rail
+DE,n5202809456,Petershagen (Uckermark),stop,14.2534263,53.240367,1469.06,1464.16,no nearby rail
+DE,n5202809457,Casekow,stop,14.2082212,53.2134397,994.61,980.07,no nearby rail
+DE,n5202809458,Schönow (Uckermark),stop,14.1544955,53.1851143,709.02,455.0,no nearby rail
+DE,n5262896089,Fehmarn-Burg,stop,11.1889907,54.4435954,5349.3,5349.89,no nearby rail
+DE,n5270157828,Mühlhausen,stop,9.2298357,48.8409934,272.24,271.94,no nearby rail
+DE,n5309404134,Neuhausen (Erzgeb),stop,13.4654116,50.6748856,974.16,949.26,no nearby rail
+DE,n5425160480,Heimerzheim Altes Kloster,stop,6.9133545,50.7150348,799.76,788.42,no nearby rail
+DE,n5609823357,Seiffen (Erzgeb),stop,13.4400022,50.6654577,853.97,854.67,no nearby rail
+DE,n5609823358,Heidersdorf (Erzgeb),stop,13.4166716,50.6612597,590.2,590.89,no nearby rail
+DE,n5609823359,Oberneuschönberg,stop,13.3962264,50.6463658,350.75,351.52,no nearby rail
+DE,n5614758389,Bobbahn,halt,10.2308646,52.4723272,455.2,454.32,no nearby rail
+DE,n5626575430,Waldshut,stop,8.2192621,47.621514,2047.74,2048.09,same platform as n2427074801
+DE,n5626575431,Waldshut,stop,8.2192001,47.6215001,2047.79,2048.14,same platform as n2427074801
+DE,n5626575432,Waldshut,stop,8.2200114,47.6204307,2060.93,2061.29,same platform as n2427074801
+DE,n5864209616,Durlacher Tor/KIT-Campus Süd,stop,8.4185234,49.0087598,81.19,114.68,no nearby rail
+DE,n5864209617,Durlacher Tor/KIT-Campus Süd,stop,8.4179078,49.0089071,87.15,118.25,no nearby rail
+DE,n5967202906,Friesoythe,halt,7.8630997,53.0236225,1426.45,1426.86,no nearby rail
+DE,n6179799540,Philipp-Reis-Straße / die neue welle,stop,8.4114818,49.0044653,48.72,91.88,no nearby rail
+DE,n6318203085,Grenzach,station,7.6597111,47.5509206,522.62,518.63,isolated track with no second station
+DE,n6654436662,Erzingen (Baden),stop,8.4301928,47.6597133,1325.18,1325.26,same platform as n3189843120
+DE,n6654436663,Erzingen (Baden),stop,8.430242,47.6596915,1325.19,1325.26,same platform as n3189843120
+DE,n6654437843,Lauchringen,stop,8.3221859,47.6290628,2324.99,2324.85,same platform as n3181494721
+DE,n6654491126,Lauchringen West,stop,8.3083323,47.6327558,2302.66,2302.97,no nearby rail
+DE,n6654926564,Dogern,stop,8.1667718,47.6086618,2184.26,2184.61,same platform as n1314887713
+DE,n6654926565,Dogern,stop,8.1677866,47.6091026,2178.0,2178.35,same platform as n1314887713
+DE,n6679446328,Laufenburg (Baden),stop,8.057673,47.5627857,2667.15,2662.84,no nearby rail
+DE,n6679447542,Laufenburg (Baden) Ost,stop,8.0731178,47.5661919,2810.04,2802.6,no nearby rail
+DE,n6679447543,Laufenburg (Baden) Ost,stop,8.0733459,47.5661966,2812.37,2804.9,no nearby rail
+DE,n6679529957,Murg (Baden),stop,8.0185223,47.5534557,2329.42,2327.75,no nearby rail
+DE,n6679529958,Murg (Baden),stop,8.0185568,47.5535506,2329.2,2327.55,no nearby rail
+DE,n6691826962,Großenbrode,station,11.0806426,54.3662357,4213.29,4209.69,isolated track with no second station
+DE,n6695382668,Lensahn,station,10.8903506,54.2193087,1579.39,1576.2,no nearby rail
+DE,n6718638320,Bad Säckingen,stop,7.9487896,47.5559334,1689.04,1679.02,no nearby rail
+DE,n6718638321,Bad Säckingen,stop,7.9488244,47.5559009,1689.57,1679.55,no nearby rail
+DE,n6718897923,Schwörstadt,stop,7.8716511,47.5911466,818.3,818.61,no nearby rail
+DE,n6719007387,Beuggen,stop,7.8108686,47.581879,716.52,713.71,same platform as n33775345
+DE,n6719007388,Beuggen,stop,7.8109195,47.581865,716.76,713.9,same platform as n33775345
+DE,n6769967230,Eystrup NE,station,9.2303985,52.7835271,9.79,8.8,isolated track with no second station
+DE,n7006848123,Tromsdorf,stop,11.481281,51.1185029,711.78,713.27,isolated track with no second station
+DE,n7354599002,Erzingen (Baden),stop,8.4303619,47.6596401,1325.19,1325.27,same platform as n3189843120
+DE,n7550054186,Abstellplatz 4,stop,8.4378789,49.0028009,2.9,2.9,isolated track with no second station
+DE,n7607097522,Vetschau,stop,6.042625,50.8124875,415.68,191.12,same platform as n2195511188
+DE,n7695543924,Rangierbahnhof,yard,10.6277142,52.5182498,538.11,392.79,isolated track with no second station
+DE,n7736796009,Losbergpark,stop,6.9255884,51.9989329,1370.27,1291.25,no nearby rail
+DE,n8116399619,Eggingen,stop,8.3958943,47.6929635,1239.4,1239.27,no nearby rail
+DE,n8116399620,Wutöschingen,stop,8.3639815,47.6622216,1732.68,1732.55,no nearby rail
+DE,n8388326970,Bergstation Ausstieg,stop,12.4489802,50.3826733,321.37,289.74,no nearby rail
+DE,n8630144615,Neroberg,station,8.2290892,50.0978092,352.86,350.52,no nearby rail
+DE,n8630144616,Nerotal,station,8.2254946,50.0947742,320.33,300.07,no nearby rail
+DE,n8808748980,Stühlingen,halt,8.4460223,47.743104,451.2,451.05,no nearby rail
+DE,n9057811410,Dagebüll WSA,yard,8.6998295,54.7261625,12.46,12.46,isolated track with no second station
+DE,n9442983171,Schmiden Stadion,station,9.2527812,48.8317966,190.42,173.12,no nearby rail
+DE,n9728559239,Startpunkt Draisinenbahn,stop,10.7450952,52.7204248,255.79,246.3,isolated track with no second station
+DE,n9832356323,Meuselwitz,yard,12.2946369,51.0394433,13.8,0.49,isolated track with no second station
+DE,n10833510602,Schlossgartenbahn,station,8.401038,49.0142372,189.33,226.01,no nearby rail
+DE,n10834364803,Klein-Erzgebirge ob Bf,station,13.1755732,50.8618739,53.15,50.54,isolated track with no second station
+DE,n10914308241,Breitenborn,halt,12.7460099,51.0261911,408.19,283.54,no nearby rail
+DE,n11250596758,Forsthaus Holbeck,halt,13.2343168,52.0546607,821.67,821.3,no nearby rail
+DE,n11250596759,BW Jänickendorf,halt,13.2345507,52.0551445,818.49,818.18,no nearby rail
+DE,n11250596760,Jänickendorf,station,13.2343691,52.0549473,819.27,818.93,no nearby rail
+DE,n11250596761,Jänickendorf,station,13.2341166,52.0549508,817.76,817.37,no nearby rail
+DE,n11372556951,Murg Gbf,yard,8.033904,47.5538971,2475.12,2474.61,isolated track with no second station
+DE,n11737270748,Hänigsen-Riedel,station,10.1056398,52.4930094,912.7,910.98,isolated track with no second station
+DE,n11828167567,Zittau Haltepunkt Vorstadt,stop,14.7917377,50.8901609,1.32,1.2,isolated track with no second station
+DE,n11828167568,Zittau Haltepunkt Vorstadt,stop,14.7918503,50.8901368,0.83,0.0,same platform as n11828167567
+DE,n11885290248,Tor zum Moor,stop,8.7566511,52.4757565,599.06,544.1,isolated track with no second station
+DE,n11885290249,Tor zum Moor,stop,8.7566123,52.4757441,598.79,544.07,same platform as n11885290248
+DE,n11905275916,Tor zum Moor,stop,8.7565767,52.4757326,598.54,544.05,same platform as n11885290248
+DE,n11964094851,Eisenbahn „Emma“,station,8.3716955,49.6156444,274.53,200.65,no nearby rail
+DE,n12000334694,Passau - Lindau,halt,13.5000807,48.5853031,268.65,268.38,isolated track with no second station
+DE,n12119862064,Malente Nord,halt,10.5634038,54.1823416,217.6,200.14,no nearby rail
+DE,n12119862065,Holsteinische Schweiz,halt,10.5907949,54.1863238,491.42,369.33,no nearby rail
+DE,n12119862066,Malkwitz,halt,10.6052579,54.2083929,318.3,317.48,no nearby rail
+DE,n12119862067,Bruhnskoppel,halt,10.5970595,54.1984964,461.27,460.44,no nearby rail
+DE,n12202102603,Oberschmiedeberg,station,13.1455269,50.5697313,146.37,146.62,isolated track with no second station
+DE,n12294676231,Stühlingen,stop,8.4459539,47.7431099,451.74,451.59,no nearby rail
+DE,n12335434333,Rothenburg (OL.),station,14.9650276,51.3334392,538.13,405.06,isolated track with no second station
+DE,n12426980862,Stühlingen-Eberfingen,stop,8.4299627,47.7206226,752.91,752.8,no nearby rail
+DE,n12651956340,Moorbadehaus,halt,8.0612076,50.1326847,16.82,16.82,isolated track with no second station
+DE,n12960095412,Zellwald,halt,13.2741967,51.0315145,294.93,294.83,no nearby rail
+DE,n13016520369,Bergstation Sommerberg,halt,8.5395417,48.7506649,74.52,128.0,no nearby rail
+DE,n13202389598,Bahnhof Freizeitpark,station,14.9891873,51.1378209,157.1,38.51,isolated track with no second station
+DE,n13309605798,Stromberg (Hunsrück),yard,7.767527,49.9466038,1082.96,1044.66,isolated track with no second station
+DE,n13309734011,Stromberg (Hunsrück),stop,7.7683671,49.9460855,1084.73,1044.49,same platform as n13309605798
+DE,n13309734012,Stromberg (Hunsrück),stop,7.768307,49.9460587,1085.26,1045.1,same platform as n13309605798
+DE,n13316291204,Ellern (Hunsrück),yard,7.6416341,49.9781072,1668.36,1667.46,no nearby rail
+DE,n13316380210,Kirchberg (Hunsrück),yard,7.4091461,49.949115,1920.28,1917.83,no nearby rail
+DE,n13322536739,Ruit,stop,9.2537487,48.7309449,304.15,304.5,no nearby rail
+DE,n13394768139,Simmern (Hunsrück),stop,7.5265633,49.9817338,1994.42,1962.12,no nearby rail
+DE,n13394768140,Simmern (Hunsrück),stop,7.5266164,49.9817116,1994.55,1961.86,no nearby rail
+DE,n13460597660,Stühlingen-Eberfingen,halt,8.4299,47.7206272,753.36,753.25,no nearby rail
+DE,n13593915878,Mühlenstroth Kleinbahnhof,station,8.4047934,51.9320356,9.07,9.12,isolated track with no second station
+DE,n13962548919,LPG Rote Rübe,station,12.9979538,52.5324646,170.02,165.21,isolated track with no second station
+DE,n13982770600,Lunzenau,halt,12.7602615,50.9650578,436.02,184.47,no nearby rail
+DE,n14017369565,Stendell,yard,14.1869949,53.1273391,11.29,8.79,isolated track with no second station
+DE,n14380598941,Stülpe,station,13.2346809,52.0549649,820.95,820.65,no nearby rail
+DE,w183151398,Westerneisenbahn-Bahnhof,halt,12.399740058298182,50.565904645457444,305.2,205.26,isolated track with no second station
+DE,w601240000,Sprockhövel - Haßlinghausen,station,7.289105638905481,51.34430350231563,408.32,367.34,no nearby rail
+DE,w670980112,Sprockhövel - Haßlinghausen,station,7.28912564316195,51.34428289648164,408.0,367.04,no nearby rail
+DE,w758604617,Eisenbahnverladestation Lucius D. Clay-Kaserne,yard,8.692718127075382,53.25746974507704,968.63,966.15,no nearby rail
+DE,w1450065522,Beckmannhausen,station,10.273692856038915,53.96224661619905,305.41,246.82,no nearby rail
+DE,w1485003874,Eisenbahnverladestation Lucius D. Clay-Kaserne,yard,8.69206772703892,53.25707269496639,963.69,961.65,no nearby rail
+PL,n132285713,Gubałówka - Stacja Dolna,station,19.9453482,49.2984537,198.64,198.57,no nearby rail
+PL,n132285718,Gubałówka - Stacja Górna,station,19.9327877,49.3064043,342.59,342.44,no nearby rail
+PL,n311307354,Pępowo Kartuskie,halt,18.4011499,54.3664602,464.39,460.61,no nearby rail
+PL,n311307361,Żukowo Wschodnie,station,18.3770521,54.3506844,224.71,215.34,no nearby rail
+PL,n324244705,Limanowa,yard,20.4227765,49.7123825,2660.69,2642.99,no nearby rail
+PL,n472379536,Krzywińska Kolej Drezynowa,halt,16.9379148,51.9754356,1291.43,1037.76,no nearby rail
+PL,n563273123,Łeba,station,17.5534151,54.7559677,2977.31,2936.88,no nearby rail
+PL,n635971760,Niechanowo,halt,17.6878904,52.4707252,794.3,709.75,no nearby rail
+PL,n635971832,Witkowo,halt,17.7684382,52.4422746,1204.81,1193.76,no nearby rail
+PL,n684107255,Sosnowiec Południowy,station,19.1253609,50.2697299,103.28,85.83,isolated track with no second station
+PL,n688076933,Tymbark,yard,20.3189999,49.7348946,2866.71,2865.87,no nearby rail
+PL,n1402600428,Rębiechowo,halt,18.4190224,54.3870599,306.01,203.41,no nearby rail
+PL,n1546019487,Żarowo,stop,15.0002027,53.3800553,392.26,281.78,isolated track with no second station
+PL,n1664580854,Nowa Wieś Lęborska,halt,17.721599,54.5586158,423.18,366.81,no nearby rail
+PL,n1753753417,Wieżyca,halt,18.1254607,54.2348549,842.03,838.83,no nearby rail
+PL,n1809417920,Krzeszna,halt,18.082949,54.2337521,1285.09,1281.99,no nearby rail
+PL,n1940719075,Kopalnia Złota Główna,halt,16.8747292,50.4393728,1069.66,1049.61,isolated track with no second station
+PL,n1999880926,Lędziechowo,halt,17.6816288,54.6452295,1458.5,1355.76,no nearby rail
+PL,n1999881225,Wrzeście,station,17.6680739,54.6776662,1822.8,1735.09,no nearby rail
+PL,n1999882575,Steknica,halt,17.5822762,54.7148976,2436.1,2419.66,no nearby rail
+PL,n2084164468,Krosno Miasto,halt,21.7730572,49.6825513,296.32,283.64,no nearby rail
+PL,n2137744783,Szczerbin,stop,17.2314124,53.2475756,1579.17,1520.09,no nearby rail
+PL,n2153542390,Skorzewo,halt,17.9809634,54.1657674,909.7,919.82,no nearby rail
+PL,n2153543578,Gołubie Kaszubskie,station,18.0367969,54.2125151,1715.13,1724.99,no nearby rail
+PL,n2153543963,Sławki,halt,18.1755611,54.2567328,237.74,234.53,no nearby rail
+PL,n2153544867,Kiełpino Kartuskie,halt,18.2299893,54.2870744,312.34,296.04,no nearby rail
+PL,n2209145063,Targowiska,station,21.8218508,49.6495249,949.6,937.14,isolated track with no second station
+PL,n2209147043,Wróblik Szlachecki,station,21.8784325,49.613564,1695.88,1683.45,no nearby rail
+PL,n2211719640,Basznia,halt,23.2500551,50.1786016,493.11,0.25,isolated track with no second station
+PL,n2247040923,Garczegorze,halt,17.7030604,54.5896389,815.34,722.86,no nearby rail
+PL,n2335581331,Lipie,halt,21.1282007,51.0673552,588.95,587.23,isolated track with no second station
+PL,n2908730070,Lębork Nowy Świat,halt,17.7344576,54.5454345,219.45,181.43,no nearby rail
+PL,n3100001339,Żukowo,halt,18.3619325,54.3443773,206.07,132.71,no nearby rail
+PL,n3170889521,Sanok,station,22.2114867,49.5527732,636.56,635.69,isolated track with no second station
+PL,n3170964677,Kotki,yard,21.2917042,54.2854058,322.29,330.95,isolated track with no second station
+PL,n3171001345,Sanok Dąbrówka,halt,22.1594931,49.5690608,1230.81,1206.82,no nearby rail
+PL,n3171001346,Sanok Miasto,halt,22.1985854,49.5559375,777.34,776.45,no nearby rail
+PL,n3176886493,Długie,halt,22.0495087,49.5781302,2418.44,1884.37,no nearby rail
+PL,n3176886494,Nowosielce,station,22.0856166,49.562383,1985.57,1486.91,no nearby rail
+PL,n3179944378,Zarszyn,station,22.0195565,49.5841665,2757.94,2162.21,isolated track with no second station
+PL,n3181789452,Besko,halt,21.9562237,49.5905498,2578.17,2565.53,no nearby rail
+PL,n3181789453,Milcza,halt,21.9027386,49.6056211,1973.67,1961.15,no nearby rail
+PL,n3183778187,Widacz,halt,21.8465675,49.6325134,1283.23,1270.81,no nearby rail
+PL,n3474843860,Geniusze,yard,23.4164148,53.3793667,212.74,0.58,same platform as n3309412667
+PL,n3713359156,Brzeziny Śląskie,yard,18.9867834,50.3558164,546.48,479.25,no nearby rail
+PL,n3779500396,Kościerzyna,station,17.9950019,54.1204547,937.16,947.34,isolated track with no second station
+PL,n4063574106,Powidz,halt,17.9110408,52.4138095,1541.65,1512.17,isolated track with no second station
+PL,n4063622815,Plaża Wojskowa,halt,17.9334263,52.428483,1250.9,1238.98,no nearby rail
+PL,n4063622821,Przybrodzin,halt,17.9378385,52.4322476,1186.82,1174.85,no nearby rail
+PL,n4063622825,Ostrowo Las,halt,17.9537106,52.4314925,1082.7,1069.84,no nearby rail
+PL,n4063637852,Ostrowo Stare,halt,17.969867,52.443061,877.0,863.66,no nearby rail
+PL,n4078166095,Osiecznica Kliczków,yard,15.4199185,51.3313696,919.79,836.16,isolated track with no second station
+PL,n4394577229,Nieżychowo,halt,17.1560029,53.1440802,535.87,452.8,isolated track with no second station
+PL,n5153830502,Żuławka Główna,halt,19.2644486,53.998212,791.61,782.19,no nearby rail
+PL,n5153830503,Żuławka Kurort Letni,halt,19.2654354,53.99919,783.47,776.03,no nearby rail
+PL,n5346318294,Rogi Wałdowice,stop,15.188854,52.5805189,1524.76,1480.93,no nearby rail
+PL,n7086317021,Tarnowskie Góry Skansen Maszyn Parowych,stop,18.849331,50.4258963,97.65,87.5,isolated track with no second station
+PL,n7126319767,Sokołów Podlaski,yard,22.2271665,52.4105783,2640.74,2600.41,isolated track with no second station
+PL,n7809219080,Folwark,halt,16.1341705,52.6194997,2098.29,1956.12,isolated track with no second station
+PL,n7809219081,Letnisko,halt,16.1332357,52.6193984,2106.98,1963.85,isolated track with no second station
+PL,n9141581993,Basznia,stop,23.250391,50.1786252,496.66,0.05,same platform as n2211719640
+PL,n9322169106,Międzychód,yard,15.8814644,52.5983085,1160.05,1160.27,no nearby rail
+PL,n9768153589,Kopalnia i Prażalnia Dolomitu „Żelatowa”,yard,19.4029966,50.1122156,240.54,227.9,no nearby rail
+PL,n9944726290,Lębork Nowy Świat,stop,17.7344224,54.5454194,219.66,181.4,no nearby rail
+PL,n9944726350,Nowa Wieś Lęborska,stop,17.7215503,54.5586088,423.54,366.92,no nearby rail
+PL,n9944726420,Garczegorze,stop,17.703104,54.5896497,815.11,722.98,no nearby rail
+PL,n9944992285,Lędziechowo,stop,17.6817164,54.645113,1456.89,1354.37,no nearby rail
+PL,n9944992352,Wrzeście,stop,17.668026,54.6777816,1824.08,1736.45,no nearby rail
+PL,n9944992353,Wrzeście,stop,17.6681231,54.6777796,1824.06,1736.24,no nearby rail
+PL,n9945084582,Steknica,stop,17.5822911,54.7149239,2436.3,2419.92,no nearby rail
+PL,n10567112401,Sosnowiec Południowy,stop,19.1246824,50.2702541,98.65,77.23,same platform as n684107255
+PL,n10567112402,Sosnowiec Południowy,stop,19.1248035,50.2703012,97.88,77.37,same platform as n684107255
+PL,n10998435661,Zofiówka,yard,18.6263558,49.9673625,377.83,0.32,isolated track with no second station
+PL,n11370578337,Medyka Rozrządowa,yard,22.9290739,49.8008616,115.16,3.89,same platform as n3546640977
+PL,n11990027098,Stacja Wielichowo,halt,16.3585959,52.1130236,739.33,714.72,no nearby rail
+PL,n13158108212,Babice,stop,18.2991994,50.1421695,184.72,109.93,no nearby rail
+PL,n13158139613,Rudnica,stop,15.1772165,52.6132952,1143.87,1095.11,no nearby rail
+PL,n13158139614,Rudnica Dworzec Mały,stop,15.175498,52.6152795,1115.05,1068.89,no nearby rail
+PL,n13158139616,Krasowiec,stop,15.2200646,52.6511691,712.56,705.69,no nearby rail
+PL,n13744039039,Jarnatów,stop,15.1810128,52.522352,1208.84,1216.43,no nearby rail
+PL,n13744039040,Lubniewice,stop,15.2315853,52.5030274,761.8,766.77,no nearby rail
+PL,n13863559046,Sanok,stop,22.2119766,49.5525519,630.65,629.78,same platform as n3170889521
+PL,n13863559047,Zarszyn,stop,22.0195919,49.584181,2757.6,2162.05,same platform as n3179944378
+PL,n14074148129,Cichowo Główne,stop,16.9800761,51.9918649,1246.53,1191.82,isolated track with no second station
+PL,n14074148130,Cichowo Główne,stop,16.9801026,51.9918646,1246.45,1191.82,same platform as n14074148129
+PL,n14290982869,Ryś,stop,19.4076228,50.1437888,72.5,40.7,isolated track with no second station
+SK,n30933044,Hrebienok,stop,20.2245711,49.1580002,212.06,199.94,no nearby rail
+SK,n475488833,Chvatimech ČHZ,station,19.5588036,48.8044345,15.12,10.58,no nearby rail
+SK,n10607631266,Hrebienok,station,20.2246023,49.1581046,213.25,201.08,funicular
+SK,n11130574947,Čierna nad Tisou ŠRT,station,22.0956714,48.4257615,136.32,44.37,isolated track with no second station

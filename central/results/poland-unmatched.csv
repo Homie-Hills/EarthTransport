@@ -1,0 +1,91 @@
+﻿country,ref,name,kind,lon,lat,nearestNamedBlocks,nearestTraceBlocks,compilerReason
+PL,n132285713,Gubałówka - Stacja Dolna,station,19.9453482,49.2984537,198.64,198.57,no nearby rail
+PL,n132285718,Gubałówka - Stacja Górna,station,19.9327877,49.3064043,342.59,342.44,no nearby rail
+PL,n272323973,Świnoujście Centrum,station,14.2335224,53.9146048,332.68,334.43,isolated track with no second station
+PL,n311307354,Pępowo Kartuskie,halt,18.4011499,54.3664602,464.39,460.61,no nearby rail
+PL,n311307361,Żukowo Wschodnie,station,18.3770521,54.3506844,224.71,215.34,no nearby rail
+PL,n324244705,Limanowa,yard,20.4227765,49.7123825,2660.69,2642.99,no nearby rail
+PL,n472379536,Krzywińska Kolej Drezynowa,halt,16.9379148,51.9754356,1291.43,1037.76,no nearby rail
+PL,n563273123,Łeba,station,17.5534151,54.7559677,2977.31,2936.88,no nearby rail
+PL,n635971760,Niechanowo,halt,17.6878904,52.4707252,794.3,709.75,no nearby rail
+PL,n635971832,Witkowo,halt,17.7684382,52.4422746,1204.81,1193.76,no nearby rail
+PL,n684107255,Sosnowiec Południowy,station,19.1253609,50.2697299,103.28,85.83,isolated track with no second station
+PL,n688076933,Tymbark,yard,20.3189999,49.7348946,2866.71,2865.87,no nearby rail
+PL,n1043624447,Turoszów,yard,14.909741,50.9425887,877.28,876.71,isolated track with no second station
+PL,n1402600428,Rębiechowo,halt,18.4190224,54.3870599,306.01,203.41,no nearby rail
+PL,n1546019487,Żarowo,stop,15.0002027,53.3800553,392.26,281.78,isolated track with no second station
+PL,n1664580854,Nowa Wieś Lęborska,halt,17.721599,54.5586158,423.18,366.81,no nearby rail
+PL,n1753753417,Wieżyca,halt,18.1254607,54.2348549,842.03,838.83,no nearby rail
+PL,n1809417920,Krzeszna,halt,18.082949,54.2337521,1285.09,1281.99,no nearby rail
+PL,n1940719075,Kopalnia Złota Główna,halt,16.8747292,50.4393728,1069.66,1049.61,isolated track with no second station
+PL,n1999880926,Lędziechowo,halt,17.6816288,54.6452295,1458.5,1355.76,no nearby rail
+PL,n1999881225,Wrzeście,station,17.6680739,54.6776662,1822.8,1735.09,no nearby rail
+PL,n1999882575,Steknica,halt,17.5822762,54.7148976,2436.1,2419.66,no nearby rail
+PL,n2084164468,Krosno Miasto,halt,21.7730572,49.6825513,296.32,283.64,no nearby rail
+PL,n2137744783,Szczerbin,stop,17.2314124,53.2475756,1579.17,1520.09,no nearby rail
+PL,n2153542390,Skorzewo,halt,17.9809634,54.1657674,909.7,919.82,no nearby rail
+PL,n2153543578,Gołubie Kaszubskie,station,18.0367969,54.2125151,1715.13,1724.99,no nearby rail
+PL,n2153543963,Sławki,halt,18.1755611,54.2567328,237.74,234.53,no nearby rail
+PL,n2153544867,Kiełpino Kartuskie,halt,18.2299893,54.2870744,312.34,296.04,no nearby rail
+PL,n2209145063,Targowiska,station,21.8218508,49.6495249,949.6,937.14,isolated track with no second station
+PL,n2209147043,Wróblik Szlachecki,station,21.8784325,49.613564,1695.88,1683.45,no nearby rail
+PL,n2211719640,Basznia,halt,23.2500551,50.1786016,493.11,0.25,isolated track with no second station
+PL,n2247040923,Garczegorze,halt,17.7030604,54.5896389,815.34,722.86,no nearby rail
+PL,n2335581331,Lipie,halt,21.1282007,51.0673552,588.95,587.23,isolated track with no second station
+PL,n2908730070,Lębork Nowy Świat,halt,17.7344576,54.5454345,219.45,181.43,no nearby rail
+PL,n3100001339,Żukowo,halt,18.3619325,54.3443773,206.07,132.71,no nearby rail
+PL,n3170889521,Sanok,station,22.2114867,49.5527732,636.56,635.69,isolated track with no second station
+PL,n3170964677,Kotki,yard,21.2917042,54.2854058,322.29,330.95,isolated track with no second station
+PL,n3171001345,Sanok Dąbrówka,halt,22.1594931,49.5690608,1230.81,1229.91,no nearby rail
+PL,n3171001346,Sanok Miasto,halt,22.1985854,49.5559375,777.34,776.45,no nearby rail
+PL,n3176886493,Długie,halt,22.0495087,49.5781302,2418.44,2417.5,no nearby rail
+PL,n3176886494,Nowosielce,station,22.0856166,49.562383,1985.57,1984.63,no nearby rail
+PL,n3179944378,Zarszyn,station,22.0195565,49.5841665,2757.94,2757.01,isolated track with no second station
+PL,n3181789452,Besko,halt,21.9562237,49.5905498,2578.17,2565.53,no nearby rail
+PL,n3181789453,Milcza,halt,21.9027386,49.6056211,1973.67,1961.15,no nearby rail
+PL,n3183778187,Widacz,halt,21.8465675,49.6325134,1283.23,1270.81,no nearby rail
+PL,n3474843860,Geniusze,yard,23.4164148,53.3793667,212.74,0.58,same platform as n3309412667
+PL,n3713359156,Brzeziny Śląskie,yard,18.9867834,50.3558164,546.48,479.25,no nearby rail
+PL,n3779500396,Kościerzyna,station,17.9950019,54.1204547,937.16,947.34,isolated track with no second station
+PL,n4063574106,Powidz,halt,17.9110408,52.4138095,1541.65,1512.17,isolated track with no second station
+PL,n4063622815,Plaża Wojskowa,halt,17.9334263,52.428483,1250.9,1238.98,no nearby rail
+PL,n4063622821,Przybrodzin,halt,17.9378385,52.4322476,1186.82,1174.85,no nearby rail
+PL,n4063622825,Ostrowo Las,halt,17.9537106,52.4314925,1082.7,1069.84,no nearby rail
+PL,n4063637852,Ostrowo Stare,halt,17.969867,52.443061,877.0,863.66,no nearby rail
+PL,n4078166095,Osiecznica Kliczków,yard,15.4199185,51.3313696,919.79,836.16,isolated track with no second station
+PL,n4394577229,Nieżychowo,halt,17.1560029,53.1440802,535.87,452.8,isolated track with no second station
+PL,n5153830502,Żuławka Główna,halt,19.2644486,53.998212,791.61,782.19,no nearby rail
+PL,n5153830503,Żuławka Kurort Letni,halt,19.2654354,53.99919,783.47,776.03,no nearby rail
+PL,n5273777885,Świnoujście Centrum,stop,14.2339605,53.9143745,327.17,328.92,same platform as n272323973
+PL,n5273778231,Świnoujście Centrum,stop,14.2340378,53.91445,326.77,328.51,same platform as n272323973
+PL,n5346318294,Rogi Wałdowice,stop,15.188854,52.5805189,1524.76,1480.93,no nearby rail
+PL,n7086317021,Tarnowskie Góry Skansen Maszyn Parowych,stop,18.849331,50.4258963,97.65,87.5,isolated track with no second station
+PL,n7126319767,Sokołów Podlaski,yard,22.2271665,52.4105783,2640.74,2600.41,isolated track with no second station
+PL,n7809219080,Folwark,halt,16.1341705,52.6194997,2098.29,1956.12,isolated track with no second station
+PL,n7809219081,Letnisko,halt,16.1332357,52.6193984,2106.98,1963.85,isolated track with no second station
+PL,n9141581993,Basznia,stop,23.250391,50.1786252,496.66,0.05,same platform as n2211719640
+PL,n9322169106,Międzychód,yard,15.8814644,52.5983085,1160.05,1160.27,no nearby rail
+PL,n9768153589,Kopalnia i Prażalnia Dolomitu „Żelatowa”,yard,19.4029966,50.1122156,240.54,227.9,no nearby rail
+PL,n9944726290,Lębork Nowy Świat,stop,17.7344224,54.5454194,219.66,181.4,no nearby rail
+PL,n9944726350,Nowa Wieś Lęborska,stop,17.7215503,54.5586088,423.54,366.92,no nearby rail
+PL,n9944726420,Garczegorze,stop,17.703104,54.5896497,815.11,722.98,no nearby rail
+PL,n9944992285,Lędziechowo,stop,17.6817164,54.645113,1456.89,1354.37,no nearby rail
+PL,n9944992352,Wrzeście,stop,17.668026,54.6777816,1824.08,1736.45,no nearby rail
+PL,n9944992353,Wrzeście,stop,17.6681231,54.6777796,1824.06,1736.24,no nearby rail
+PL,n9945084582,Steknica,stop,17.5822911,54.7149239,2436.3,2419.92,no nearby rail
+PL,n10567112401,Sosnowiec Południowy,stop,19.1246824,50.2702541,98.65,77.23,same platform as n684107255
+PL,n10567112402,Sosnowiec Południowy,stop,19.1248035,50.2703012,97.88,77.37,same platform as n684107255
+PL,n10998435661,Zofiówka,yard,18.6263558,49.9673625,377.83,0.32,isolated track with no second station
+PL,n11370578337,Medyka Rozrządowa,yard,22.9290739,49.8008616,115.16,3.89,same platform as n3546640977
+PL,n11990027098,Stacja Wielichowo,halt,16.3585959,52.1130236,739.33,714.72,no nearby rail
+PL,n13158108212,Babice,stop,18.2991994,50.1421695,184.72,109.93,no nearby rail
+PL,n13158139613,Rudnica,stop,15.1772165,52.6132952,1143.87,1095.11,no nearby rail
+PL,n13158139614,Rudnica Dworzec Mały,stop,15.175498,52.6152795,1115.05,1068.89,no nearby rail
+PL,n13158139616,Krasowiec,stop,15.2200646,52.6511691,712.56,705.69,no nearby rail
+PL,n13744039039,Jarnatów,stop,15.1810128,52.522352,1208.84,1216.43,no nearby rail
+PL,n13744039040,Lubniewice,stop,15.2315853,52.5030274,761.8,766.77,no nearby rail
+PL,n13863559046,Sanok,stop,22.2119766,49.5525519,630.65,629.78,same platform as n3170889521
+PL,n13863559047,Zarszyn,stop,22.0195919,49.584181,2757.6,2756.67,same platform as n3179944378
+PL,n14074148129,Cichowo Główne,stop,16.9800761,51.9918649,1246.53,1191.82,isolated track with no second station
+PL,n14074148130,Cichowo Główne,stop,16.9801026,51.9918646,1246.45,1191.82,same platform as n14074148129
+PL,n14290982869,Ryś,stop,19.4076228,50.1437888,72.5,40.7,isolated track with no second station

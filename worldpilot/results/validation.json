@@ -1,0 +1,186 @@
+{
+  "runs": {
+    "WestTerrainAutoA": {
+      "seed": 715191,
+      "status": "0 pending, 32 placed, 0 unsuccessful this session.",
+      "passes": 18,
+      "distance": 4872.8,
+      "segments": 418,
+      "nodes": 432,
+      "pavement": 42308
+    },
+    "WestTerrainAutoC": {
+      "seed": 715191,
+      "status": "0 pending, 23 placed, 5 unsuccessful this session. Hoja Blanca Rejected / EC · C79 – Hoja Blanca Skipped / FDMS Rejected / VCBI Rejected",
+      "passes": 12,
+      "distance": 3516.4,
+      "segments": 300,
+      "nodes": 281,
+      "pavement": 45724
+    },
+    "WestTerrainAutoHighD": {
+      "seed": 825293,
+      "status": "0 pending, 16 placed, 0 unsuccessful this session.",
+      "passes": 10,
+      "distance": 2446.9,
+      "segments": 210,
+      "nodes": 205,
+      "pavement": 3528
+    },
+    "WestTerrainAutoHighE": {
+      "seed": 715191,
+      "status": "0 pending, 13 placed, 2 unsuccessful this session. EC · C85 Rejected / EC · C84 – EC · C85 Skipped",
+      "passes": 8,
+      "distance": 1524.6,
+      "segments": 132,
+      "nodes": 170,
+      "pavement": 0
+    },
+    "WestTerrainAutoHighClearF": {
+      "seed": 715191,
+      "status": "0 pending, 11 placed, 0 unsuccessful this session.",
+      "passes": 6,
+      "distance": 922.9,
+      "segments": 80,
+      "nodes": 111,
+      "pavement": 16660
+    },
+    "RailTerrainAutoRepairH": {
+      "seed": 715191,
+      "status": "0 pending, 0 placed, 0 unsuccessful this session.",
+      "passes": 10,
+      "distance": 1964.9,
+      "segments": 170,
+      "nodes": 190,
+      "pavement": 3500
+    },
+    "WestTerrainLocalAutoRepairJ": {
+      "seed": 715191,
+      "status": "0 pending, 16 placed, 0 unsuccessful this session.",
+      "passes": 10,
+      "distance": 1964.3,
+      "segments": 170,
+      "nodes": 190,
+      "pavement": 3500
+    }
+  },
+  "initialFailures": [
+    [
+      "WestTerrainAutoC",
+      715191,
+      "EC · C79",
+      "Hoja Blanca"
+    ],
+    [
+      "WestTerrainAutoC",
+      715191,
+      "FDMS"
+    ],
+    [
+      "WestTerrainAutoC",
+      715191,
+      "VCBI"
+    ],
+    [
+      "WestTerrainAutoHighE",
+      715191,
+      "EC · C84",
+      "EC · C85"
+    ],
+    [
+      "WestTerrainAutoFinalG",
+      715191,
+      "Hall's Creek",
+      "Rinadeena"
+    ]
+  ],
+  "missingRoutes": [],
+  "missingAirports": [],
+  "airportMoves": {
+    "FDMS": [
+      0,
+      -121
+    ],
+    "VCBI": [
+      0,
+      -148
+    ]
+  },
+  "runways": [
+    [
+      715191,
+      "DTNH",
+      330
+    ],
+    [
+      715191,
+      "FBSK",
+      400
+    ],
+    [
+      715191,
+      "FDMS",
+      260
+    ],
+    [
+      715191,
+      "KDOV",
+      393
+    ],
+    [
+      715191,
+      "KPVD",
+      265
+    ],
+    [
+      715191,
+      "MPTO",
+      305
+    ],
+    [
+      715191,
+      "SEQM",
+      348
+    ],
+    [
+      715191,
+      "SUMU",
+      320
+    ],
+    [
+      715191,
+      "UDYZ",
+      385
+    ],
+    [
+      715191,
+      "VCBI",
+      335
+    ],
+    [
+      715191,
+      "VHHH",
+      125
+    ],
+    [
+      715191,
+      "YMHB",
+      273
+    ],
+    [
+      825293,
+      "VHHH",
+      126
+    ]
+  ],
+  "uniqueSections": 23,
+  "seedSectionPairs": 26,
+  "uniqueAirports": 12,
+  "totals": {
+    "passes": 74,
+    "distance": 17212.8,
+    "segments": 1480,
+    "nodes": 1579,
+    "pavement": 115220
+  }
+}

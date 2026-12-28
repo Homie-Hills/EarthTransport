@@ -1,0 +1,12 @@
+{
+  "type": "code",
+  "modid": "earthtransport",
+  "name": "Earth Transport - Riga pilot",
+  "version": "0.1.0",
+  "side": "Server",
+  "requiredOnClient": false,
+  "description": "Opt-in 1:10 Earth pilot for RIX and Riga Central to Vagonu parks. Fresh test worlds only.",
+  "dependencies": {
+    "game": "1.22.0", "earth": "2.2.1", "rnrworldgen": "0.42.0", "vpairfields": "0.2.12"
+  }
+}

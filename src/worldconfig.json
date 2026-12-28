@@ -1,0 +1,6 @@
+{
+  "PlayStyles": [],
+  "WorldConfigAttributes": [
+    {"Code":"earthTransportRiga","DataType":"bool","Default":"false","Category":"transport"}
+  ]
+}

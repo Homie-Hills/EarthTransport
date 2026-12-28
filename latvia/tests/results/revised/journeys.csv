@@ -1,0 +1,207 @@
+﻿hub,station,reachable,direct,blocks,changes,itinerary
+Rīga Centrālā,524. kilometrs,True,False,36024,3,Rīga Centrālā → Daugavpils → LV · 407 → LV · 408 → 524. kilometrs
+Rīga Centrālā,Acone,True,True,2497,0,Rīga Centrālā → Acone
+Rīga Centrālā,Aglona,True,False,41016,4,Rīga Centrālā → Daugavpils → LV · 407 → LV · 408 → Zaļumi → Aglona
+Rīga Centrālā,Aizkraukle,True,True,14223,0,Rīga Centrālā → Aizkraukle
+Rīga Centrālā,Alotene,True,True,17789,0,Rīga Centrālā → Alotene
+Rīga Centrālā,Alūksne,True,False,41732,16,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Paparde → Alūksne
+Rīga Centrālā,Asari,True,True,5169,0,Rīga Centrālā → Asari
+Rīga Centrālā,Atašiene,True,True,28208,0,Rīga Centrālā → Atašiene
+Rīga Centrālā,Babīte,True,True,2066,0,Rīga Centrālā → Babīte
+Rīga Centrālā,Bieriņi/Bērnu slimnīca,True,False,1090,1,Rīga Centrālā → Torņakalns → Bieriņi/Bērnu slimnīca
+Rīga Centrālā,Biksti,True,True,55088,0,Rīga Centrālā → Biksti
+Rīga Centrālā,Birze,True,False,37429,15,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Birze
+Rīga Centrālā,"Biznesa augstskola ""Turība""",True,False,1272,1,"Rīga Centrālā → Torņakalns → Biznesa augstskola ""Turība"""
+Rīga Centrālā,Bolderāja,True,True,2159,0,Rīga Centrālā → Bolderāja
+Rīga Centrālā,Bolderāja II,True,True,1833,0,Rīga Centrālā → Bolderāja II
+Rīga Centrālā,Kārsava,True,False,45014,1,Rīga Centrālā → Burzava → Kārsava
+Rīga Centrālā,Brasa,True,True,2177,0,Rīga Centrālā → Brasa
+Rīga Centrālā,Brenguļi,True,False,22341,4,Rīga Centrālā → Āraiši → Cēsis → Lode → Valmiera → Brenguļi
+Rīga Centrālā,Briģi,True,True,47300,0,Rīga Centrālā → Briģi
+Rīga Centrālā,Bulduri,True,True,3294,0,Rīga Centrālā → Bulduri
+Rīga Centrālā,Burzava,True,True,40094,0,Rīga Centrālā → Burzava
+Rīga Centrālā,Bāle,True,False,20005,3,Rīga Centrālā → Āraiši → Cēsis → Lode → Bāle
+Rīga Centrālā,Bēne,True,False,54598,2,Rīga Centrālā → Glūda → LV · 280 → Bēne
+Rīga Centrālā,Carnikava,True,False,7208,1,Rīga Centrālā → Vecāķi → Carnikava
+Rīga Centrālā,Cena,True,False,5310,2,Rīga Centrālā → Torņakalns → Medemciems → Cena
+Rīga Centrālā,Cesvaine,True,False,30612,11,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine
+Rīga Centrālā,Ciemupe,True,True,6964,0,Rīga Centrālā → Ciemupe
+Rīga Centrālā,Cirma,True,True,40957,0,Rīga Centrālā → Cirma
+Rīga Centrālā,Cukurfabrika,True,True,46789,0,Rīga Centrālā → Cukurfabrika
+Rīga Centrālā,Cēsis,True,False,17093,1,Rīga Centrālā → Āraiši → Cēsis
+Rīga Centrālā,Dalbe,True,False,4674,2,Rīga Centrālā → Torņakalns → Medemciems → Dalbe
+Rīga Centrālā,Dauderi,True,True,3274,0,Rīga Centrālā → Dauderi
+Rīga Centrālā,Daudzeva,True,True,29310,0,Rīga Centrālā → Daudzeva
+Rīga Centrālā,Daugava,True,True,23967,0,Rīga Centrālā → Daugava
+Rīga Centrālā,Daugavpils,True,True,34164,0,Rīga Centrālā → Daugavpils
+Rīga Centrālā,Daugmale,True,True,1462,0,Rīga Centrālā → Daugmale
+Rīga Centrālā,Depo,True,True,1154,0,Rīga Centrālā → Depo
+Rīga Centrālā,Dobele,True,True,51520,0,Rīga Centrālā → Dobele
+Rīga Centrālā,Dole,True,True,3036,0,Rīga Centrālā → Dole
+Rīga Centrālā,Dubulti,True,True,4188,0,Rīga Centrālā → Dubulti
+Rīga Centrālā,Dunduri,True,False,39723,15,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Dunduri
+Rīga Centrālā,Dzintari,True,True,3644,0,Rīga Centrālā → Dzintari
+Rīga Centrālā,Dārziņi,True,True,2549,0,Rīga Centrālā → Dārziņi
+Rīga Centrālā,Džūkste,True,True,51842,0,Rīga Centrālā → Džūkste
+Rīga Centrālā,Egļupe,True,True,9012,0,Rīga Centrālā → Egļupe
+Rīga Centrālā,Elkšķene,True,True,27849,0,Rīga Centrālā → Elkšķene
+Rīga Centrālā,Gaisma,True,True,1933,0,Rīga Centrālā → Gaisma
+Rīga Centrālā,Garciems,True,False,6312,1,Rīga Centrālā → Vecāķi → Garciems
+Rīga Centrālā,Garkalne,True,True,5290,0,Rīga Centrālā → Garkalne
+Rīga Centrālā,Garoza,True,True,43939,0,Rīga Centrālā → Garoza
+Rīga Centrālā,Garupe,True,False,6796,1,Rīga Centrālā → Vecāķi → Garupe
+Rīga Centrālā,Gauja,True,False,7956,2,Rīga Centrālā → Vecāķi → Carnikava → Gauja
+Rīga Centrālā,Glūda,True,True,49137,0,Rīga Centrālā → Glūda
+Rīga Centrālā,Gulbene,True,False,36958,15,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Gulbene
+Rīga Centrālā,Iecava,True,True,40742,0,Rīga Centrālā → Iecava
+Rīga Centrālā,Ieriķi,True,True,14040,0,Rīga Centrālā → Ieriķi
+Rīga Centrālā,Ikšķile,True,True,5093,0,Rīga Centrālā → Ikšķile
+Rīga Centrālā,Ilzēni,True,False,41140,1,Rīga Centrālā → Burzava → Ilzēni
+Rīga Centrālā,Imanta,True,True,1524,0,Rīga Centrālā → Imanta
+Rīga Centrālā,Indra,True,False,46974,3,Rīga Centrālā → Daugavpils → LV · 407 → LV · 408 → Indra
+Rīga Centrālā,Inčukalns,True,True,8385,0,Rīga Centrālā → Inčukalns
+Rīga Centrālā,Inčupe,True,False,9585,3,Rīga Centrālā → Vecāķi → Carnikava → Gauja → Inčupe
+Rīga Centrālā,Istalsna,True,True,44601,0,Rīga Centrālā → Istalsna
+Rīga Centrālā,Iļģuciema Kravas stacija,True,True,1840,0,Rīga Centrālā → Iļģuciema Kravas stacija
+Rīga Centrālā,Iļģuciems,True,True,1359,0,Rīga Centrālā → Iļģuciems
+Rīga Centrālā,Jaundubulti,True,True,4427,0,Rīga Centrālā → Jaundubulti
+Rīga Centrālā,Jaungulbene,True,False,34043,12,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene
+Rīga Centrālā,Jaunkalsnava,True,False,23619,3,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava
+Rīga Centrālā,Jaunogre,True,True,5967,0,Rīga Centrālā → Jaunogre
+Rīga Centrālā,Jaunolaine,True,False,3206,2,Rīga Centrālā → Torņakalns → Medemciems → Jaunolaine
+Rīga Centrālā,Jelgava,True,True,46420,0,Rīga Centrālā → Jelgava
+Rīga Centrālā,Jelgava-2,True,True,46126,0,Rīga Centrālā → Jelgava-2
+Rīga Centrālā,Jersika,True,True,27932,0,Rīga Centrālā → Jersika
+Rīga Centrālā,Jugla,True,True,3186,0,Rīga Centrālā → Jugla
+Rīga Centrālā,Jumprava,True,True,10732,0,Rīga Centrālā → Jumprava
+Rīga Centrālā,Jāņamuiža,True,False,17820,2,Rīga Centrālā → Āraiši → Cēsis → Jāņamuiža
+Rīga Centrālā,Jāņavārti,True,True,1127,0,Rīga Centrālā → Jāņavārti
+Rīga Centrālā,Kaibala,True,True,9804,0,Rīga Centrālā → Kaibala
+Rīga Centrālā,Kalngale,True,False,5680,1,Rīga Centrālā → Vecāķi → Kalngale
+Rīga Centrālā,Kalniena,True,False,39110,15,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Kalniena
+Rīga Centrālā,Kalsnava,True,False,24873,5,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava
+Rīga Centrālā,Kandava,True,True,15633,0,Rīga Centrālā → Kandava
+Rīga Centrālā,Koknese,True,True,16154,0,Rīga Centrālā → Koknese
+Rīga Centrālā,Krievupe,True,True,6366,0,Rīga Centrālā → Krievupe
+Rīga Centrālā,Krustpils,True,True,22008,0,Rīga Centrālā → Krustpils
+Rīga Centrālā,Krāce,True,False,43162,4,Rīga Centrālā → Daugavpils → LV · 407 → LV · 408 → Zaļumi → Krāce
+Rīga Centrālā,Krāslava,True,False,42422,3,Rīga Centrālā → Daugavpils → LV · 407 → LV · 408 → Krāslava
+Rīga Centrālā,Kūdra,True,True,6837,0,Rīga Centrālā → Kūdra
+Rīga Centrālā,Kūkas,True,True,24313,0,Rīga Centrālā → Kūkas
+Rīga Centrālā,Lielupe,True,True,3092,0,Rīga Centrālā → Lielupe
+Rīga Centrālā,Lielvārde,True,True,8882,0,Rīga Centrālā → Lielvārde
+Rīga Centrālā,Liepāja,True,True,77468,0,Rīga Centrālā → Liepāja
+Rīga Centrālā,Lilaste,True,False,8678,3,Rīga Centrālā → Vecāķi → Carnikava → Gauja → Lilaste
+Rīga Centrālā,Lode,True,False,18844,2,Rīga Centrālā → Āraiši → Cēsis → Lode
+Rīga Centrālā,Ludza,True,True,43059,0,Rīga Centrālā → Ludza
+Rīga Centrālā,Lugaži,True,False,27935,4,Rīga Centrālā → Āraiši → Cēsis → Lode → Valmiera → Lugaži
+Rīga Centrālā,Lāčplēsis,True,True,34403,0,Rīga Centrālā → Lāčplēsis
+Rīga Centrālā,Lāčupe,True,True,1519,0,Rīga Centrālā → Lāčupe
+Rīga Centrālā,Līgatne,True,True,12335,0,Rīga Centrālā → Līgatne
+Rīga Centrālā,Līksna,True,True,32377,0,Rīga Centrālā → Līksna
+Rīga Centrālā,Līvbērze,True,True,49785,0,Rīga Centrālā → Līvbērze
+Rīga Centrālā,Līvāni,True,True,26663,0,Rīga Centrālā → Līvāni
+Rīga Centrālā,Līči,True,True,20318,0,Rīga Centrālā → Līči
+Rīga Centrālā,Madona,True,False,28192,9,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona
+Rīga Centrālā,Majori,True,True,3930,0,Rīga Centrālā → Majori
+Rīga Centrālā,Mangaļi,True,True,3477,0,Rīga Centrālā → Mangaļi
+Rīga Centrālā,Medemciems,True,False,2167,1,Rīga Centrālā → Torņakalns → Medemciems
+Rīga Centrālā,Meitene,True,True,49198,0,Rīga Centrālā → Meitene
+Rīga Centrālā,Melluži,True,True,4914,0,Rīga Centrālā → Melluži
+Rīga Centrālā,Melturi,True,True,14758,0,Rīga Centrālā → Melturi
+Rīga Centrālā,Menta,True,True,30988,0,Rīga Centrālā → Menta
+Rīga Centrālā,Mežvidi,True,False,42605,1,Rīga Centrālā → Burzava → Mežvidi
+Rīga Centrālā,Mežāre,True,True,26456,0,Rīga Centrālā → Mežāre
+Rīga Centrālā,Milzkalne,True,True,10454,0,Rīga Centrālā → Milzkalne
+Rīga Centrālā,Misa,True,True,38904,0,Rīga Centrālā → Misa
+Rīga Centrālā,Muldakmens,True,True,13468,0,Rīga Centrālā → Muldakmens
+Rīga Centrālā,Mārciena,True,False,25901,6,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena
+Rīga Centrālā,Naujene,True,False,38013,3,Rīga Centrālā → Daugavpils → LV · 407 → LV · 408 → Naujene
+Rīga Centrālā,Nerza,True,True,46250,0,Rīga Centrālā → Nerza
+Rīga Centrālā,Nīcgale,True,True,30300,0,Rīga Centrālā → Nīcgale
+Rīga Centrālā,Ogre,True,True,6199,0,Rīga Centrālā → Ogre
+Rīga Centrālā,Olaine,True,False,3697,2,Rīga Centrālā → Torņakalns → Medemciems → Olaine
+Rīga Centrālā,Ozolnieki,True,False,47471,1,Rīga Centrālā → Cukurfabrika → Ozolnieki
+Rīga Centrālā,Pabaži,True,False,10091,4,Rīga Centrālā → Vecāķi → Carnikava → Gauja → Inčupe → Pabaži
+Rīga Centrālā,Paparde,True,False,40062,15,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Paparde
+Rīga Centrālā,Priedaine,True,True,2825,0,Rīga Centrālā → Priedaine
+Rīga Centrālā,Pumpuri,True,True,4652,0,Rīga Centrālā → Pumpuri
+Rīga Centrālā,Pureņi,True,False,43731,1,Rīga Centrālā → Burzava → Pureņi
+Rīga Centrālā,Pārogre,True,True,6454,0,Rīga Centrālā → Pārogre
+Rīga Centrālā,Pļaviņas,True,True,19329,0,Rīga Centrālā → Pļaviņas
+Rīga Centrālā,Pūpoli,True,False,41831,3,Rīga Centrālā → Rēzekne 1 → LV · 450 → LV · 449 → Pūpoli
+Rīga Centrālā,Pūre,True,True,14753,0,Rīga Centrālā → Pūre
+Rīga Centrālā,Pūriņi,True,False,37793,15,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Pūriņi
+Rīga Centrālā,Rumbula,True,True,2171,0,Rīga Centrālā → Rumbula
+Rīga Centrālā,Rēzekne 1,True,True,39773,0,Rīga Centrālā → Rēzekne 1
+Rīga Centrālā,Rēzekne-2,True,True,38778,0,Rīga Centrālā → Rēzekne-2
+Rīga Centrālā,Rīga Centrālā,True,True,0,0,Rīga Centrālā
+Rīga Centrālā,Rīga-Preču,True,True,1642,0,Rīga Centrālā → Rīga-Preču
+Rīga Centrālā,Sabile,True,True,17610,0,Rīga Centrālā → Sabile
+Rīga Centrālā,Sakstagals,True,True,36641,0,Rīga Centrālā → Sakstagals
+Rīga Centrālā,Salaspils,True,True,3367,0,Rīga Centrālā → Salaspils
+Rīga Centrālā,Saldus,True,True,60814,0,Rīga Centrālā → Saldus
+Rīga Centrālā,Sarkandaugava,True,True,3038,0,Rīga Centrālā → Sarkandaugava
+Rīga Centrālā,Saule,True,False,26512,4,Rīga Centrālā → Āraiši → Cēsis → Lode → Valmiera → Saule
+Rīga Centrālā,Saulkalne,True,True,4301,0,Rīga Centrālā → Saulkalne
+Rīga Centrālā,Saulkrasti,True,False,10497,4,Rīga Centrālā → Vecāķi → Carnikava → Gauja → Inčupe → Saulkrasti
+Rīga Centrālā,Saurieši,True,True,3166,0,Rīga Centrālā → Saurieši
+Rīga Centrālā,Sece,True,True,27922,0,Rīga Centrālā → Sece
+Rīga Centrālā,Sigulda,True,True,10425,0,Rīga Centrālā → Sigulda
+Rīga Centrālā,Skrunda,True,True,65965,0,Rīga Centrālā → Skrunda
+Rīga Centrālā,Skrīveri,True,True,12517,0,Rīga Centrālā → Skrīveri
+Rīga Centrālā,Skulte,True,False,11415,4,Rīga Centrālā → Vecāķi → Carnikava → Gauja → Inčupe → Skulte
+Rīga Centrālā,Slampe,True,True,52515,0,Rīga Centrālā → Slampe
+Rīga Centrālā,Sloka,True,True,5991,0,Rīga Centrālā → Sloka
+Rīga Centrālā,Smārde,True,True,9209,0,Rīga Centrālā → Smārde
+Rīga Centrālā,Spāre,True,True,22155,0,Rīga Centrālā → Spāre
+Rīga Centrālā,Stende,True,True,18910,0,Rīga Centrālā → Stende
+Rīga Centrālā,Stirniene,True,True,30849,0,Rīga Centrālā → Stirniene
+Rīga Centrālā,Strenči,True,False,24214,4,Rīga Centrālā → Āraiši → Cēsis → Lode → Valmiera → Strenči
+Rīga Centrālā,Stāmeriene,True,False,38434,15,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Stāmeriene
+Rīga Centrālā,Sēlpils,True,True,25128,0,Rīga Centrālā → Sēlpils
+Rīga Centrālā,Taudejāņi,True,True,40060,0,Rīga Centrālā → Taudejāņi
+Rīga Centrālā,Taurkalne,True,True,32783,0,Rīga Centrālā → Taurkalne
+Rīga Centrālā,Torņakalns,True,True,400,0,Rīga Centrālā → Torņakalns
+Rīga Centrālā,Trepe,True,True,24921,0,Rīga Centrālā → Trepe
+Rīga Centrālā,Tukums I,True,True,11094,0,Rīga Centrālā → Tukums I
+Rīga Centrālā,Tukums II,True,True,11705,0,Rīga Centrālā → Tukums II
+Rīga Centrālā,Tīraine,True,False,1515,1,Rīga Centrālā → Torņakalns → Tīraine
+Rīga Centrālā,Ugāle,True,True,25128,0,Rīga Centrālā → Ugāle
+Rīga Centrālā,Umernieki,True,False,40712,16,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Paparde → Umernieki
+Rīga Centrālā,Usma,True,True,23317,0,Rīga Centrālā → Usma
+Rīga Centrālā,Vabole,True,True,31894,0,Rīga Centrālā → Vabole
+Rīga Centrālā,Vagonu parks,True,True,419,0,Rīga Centrālā → Vagonu parks
+Rīga Centrālā,Vaivari,True,True,5412,0,Rīga Centrālā → Vaivari
+Rīga Centrālā,Valmiera,True,False,20970,3,Rīga Centrālā → Āraiši → Cēsis → Lode → Valmiera
+Rīga Centrālā,Vangaži,True,True,7256,0,Rīga Centrālā → Vangaži
+Rīga Centrālā,Varakļāni,True,True,32310,0,Rīga Centrālā → Varakļāni
+Rīga Centrālā,Vecdaugava,True,True,4616,0,Rīga Centrālā → Vecdaugava
+Rīga Centrālā,Vecumnieki,True,True,37304,0,Rīga Centrālā → Vecumnieki
+Rīga Centrālā,Vecāķi,True,True,5265,0,Rīga Centrālā → Vecāķi
+Rīga Centrālā,Ventspils II,True,True,29208,0,Rīga Centrālā → Ventspils II
+Rīga Centrālā,Ventspils-1,True,True,30005,0,Rīga Centrālā → Ventspils-1
+Rīga Centrālā,Veseta,True,False,26088,3,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Veseta
+Rīga Centrālā,Viļāni,True,True,34218,0,Rīga Centrālā → Viļāni
+Rīga Centrālā,Višķi,True,False,38905,4,Rīga Centrālā → Daugavpils → LV · 407 → LV · 408 → Zaļumi → Višķi
+Rīga Centrālā,Vējiņi,True,False,41036,16,Rīga Centrālā → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Paparde → Vējiņi
+Rīga Centrālā,Zasulauks,True,True,895,0,Rīga Centrālā → Zasulauks
+Rīga Centrālā,Zaļumi,True,False,37182,3,Rīga Centrālā → Daugavpils → LV · 407 → LV · 408 → Zaļumi
+Rīga Centrālā,Zemitāni,True,True,2035,0,Rīga Centrālā → Zemitāni
+Rīga Centrālā,Ziemeļblāzma,True,True,3675,0,Rīga Centrālā → Ziemeļblāzma
+Rīga Centrālā,Zilupe,True,True,48108,0,Rīga Centrālā → Zilupe
+Rīga Centrālā,Zolitūde,True,True,1337,0,Rīga Centrālā → Zolitūde
+Rīga Centrālā,Zvejniekciems,True,False,10976,4,Rīga Centrālā → Vecāķi → Carnikava → Gauja → Inčupe → Zvejniekciems
+Rīga Centrālā,Zvāre,True,True,13456,0,Rīga Centrālā → Zvāre
+Rīga Centrālā,Zālīte,True,True,42472,0,Rīga Centrālā → Zālīte
+Rīga Centrālā,Āraiši,True,True,15613,0,Rīga Centrālā → Āraiši
+Rīga Centrālā,Čiekurkalns,True,True,2429,0,Rīga Centrālā → Čiekurkalns
+Rīga Centrālā,Ķegums,True,True,7916,0,Rīga Centrālā → Ķegums
+Rīga Centrālā,Ķemeri,True,True,7464,0,Rīga Centrālā → Ķemeri
+Rīga Centrālā,Ķīšupe,True,False,10714,4,Rīga Centrālā → Vecāķi → Carnikava → Gauja → Inčupe → Ķīšupe
+Rīga Centrālā,Šmerlis,True,True,2787,0,Rīga Centrālā → Šmerlis
+Rīga Centrālā,Šķirotava,True,True,1682,0,Rīga Centrālā → Šķirotava
+Muzejs,Kalns,True,True,667,0,Muzejs → Kalns
+Muzejs,Muzejs,True,True,0,0,Muzejs
+Muzejs,Pludmale,True,True,320,0,Muzejs → Pludmale
+Muzejs,Priedes,True,True,288,0,Muzejs → Priedes

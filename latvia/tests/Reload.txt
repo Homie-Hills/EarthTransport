@@ -1,0 +1,28 @@
+24.12.2026 14:55:08 [Notification] [EarthTransport] Removed 14 structure groups. Ruined villages off.
+24.12.2026 14:55:08 [Notification] [EarthTransport] Lore dungeons off.
+24.12.2026 14:55:30 [Notification] [EarthTransport] Earth ready. new=False, selected=True, enrolled=True
+24.12.2026 14:55:30 [Notification] [EarthTransport] Latvia ready: 475 sites, 477 sections, 59 airfields.
+24.12.2026 14:55:30 [Notification] [EarthTransport] Story locations off.
+24.12.2026 14:55:31 [Notification] [EarthTransport] Start queue 0. Latvia · 206 stations and stops, 269 intermediate and border sites, 477 links, 59 airfields. Built 8 rail sites, 5 links, 2 airfields. Search with /etfind NAME.
+24.12.2026 14:55:31 [Notification] [LVCheck] ruins=0 villages=0 weathered=0 loreContent=True
+24.12.2026 14:55:31 [Notification] [LVCheck] Missing key lookups 0/1011
+24.12.2026 14:55:32 [Notification] [LVCheck] rail blocks 401/401, runway samples plaster-plain,plaster-plain,plaster-plain,plaster-plain,plaster-plain,plaster-plain
+24.12.2026 14:55:37 [Notification] [LVCheck] Tukums II -> Tukums I nodes=52 length=604.2 
+24.12.2026 14:55:37 [Notification] [LVCheck] Tukums I -> Tukums II nodes=52 length=604.2 
+24.12.2026 14:55:37 [Notification] [LVCheck] Zemitāni -> Vagonu parks nodes=42 length=498.8 
+24.12.2026 14:55:37 [Notification] [LVCheck] Vagonu parks -> Zemitāni nodes=42 length=498.8 
+24.12.2026 14:55:37 [Notification] [LVCheck] Rīga Centrālā -> Vagonu parks nodes=32 length=369.1 
+24.12.2026 14:55:37 [Notification] [LVCheck] Vagonu parks -> Rīga Centrālā nodes=32 length=369.1 
+24.12.2026 14:55:37 [Notification] [LVCheck] Vagonu parks -> Jāņavārti nodes=46 length=480.7 
+24.12.2026 14:55:37 [Notification] [LVCheck] Jāņavārti -> Vagonu parks nodes=46 length=480.7 
+24.12.2026 14:55:37 [Notification] [LVCheck] LV · 390 -> Daugavpils nodes=27 length=302.2 
+24.12.2026 14:55:37 [Notification] [LVCheck] Daugavpils -> LV · 390 nodes=27 length=302.2 
+24.12.2026 14:55:37 [Notification] [LVCheck] Station Rīga Centrālā placed 2169230,368020
+24.12.2026 14:55:37 [Notification] [LVCheck] Station Vagonu parks placed 2169605,368045
+24.12.2026 14:55:37 [Notification] [LVCheck] Station Zemitāni placed 2169606,367811
+24.12.2026 14:55:37 [Notification] [LVCheck] Station Jāņavārti placed 2169936,368312
+24.12.2026 14:55:37 [Notification] [LVCheck] Station Tukums II placed 2158025,367882
+24.12.2026 14:55:37 [Notification] [LVCheck] Station Tukums I placed 2158629,367806
+24.12.2026 14:55:37 [Notification] [LVCheck] Station LV · 390 placed 2195785,379823
+24.12.2026 14:55:37 [Notification] [LVCheck] Station Daugavpils placed 2196027,379947
+24.12.2026 14:55:37 [Notification] [LVCheck] PASS all ten directions

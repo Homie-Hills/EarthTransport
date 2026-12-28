@@ -1,0 +1,8 @@
+Exact references 978 nearby names or aliases 1317 unmatched {'n30933044': 'Hrebienok', 'n475488833': 'Chvatimech ČHZ', 'n10607631266': 'Hrebienok', 'n11130574947': 'Čierna nad Tisou ŠRT', 'n12136649676': 'Bratislava-Filiálka'}
+978 named sites, group sizes including junctions [1168, 22, 10, 9, 7, 5, 5, 3, 3, 2, 2]
+Cross-border links {'PL': 3, 'CZ': 7}
+Named station shift (blocks), median, p95, max [  0.    66.34 192.75]
+branch 1440.2 track-km, 9.4 km beyond 150 m, 99.35% within 150 m
+main 3156.2 track-km, 46.6 km beyond 150 m, 98.52% within 150 m
+tourism 31.2 track-km, 0.9 km beyond 150 m, 97.26% within 150 m
+Largest gaps by way (m) [('w384571607', 3540), ('w24024165', 2398), ('w603055792', 2130), ('w381190687', 2081), ('w4790496', 2013), ('w4429503', 1388), ('w295254332', 1353), ('w307450564', 1351)]

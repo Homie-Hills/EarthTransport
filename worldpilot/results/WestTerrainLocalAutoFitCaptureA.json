@@ -1,0 +1,111 @@
+{
+  "profile": "WestTerrainLocalAutoFitCaptureA",
+  "finalBuild": true,
+  "testedZipSHA256": "9f5b960a2ab48ce23eaf59b74840117ac8237559553b99c1fbda63f70611b8a7",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "Gangoda > Ihalakotte",
+    "柯士甸 Austin > 紅磡 Hung Hom",
+    "EC · C29 > EC · C30",
+    "Rajawatta > Randles Hill"
+  ],
+  "scale": 10,
+  "status": "0 pending, 10 placed, 2 unsuccessful this session. Gangoda – Ihalakotte Failed / 柯士甸 Austin – 紅磡 Hung Hom Failed",
+  "routes": [
+    "/etroute Gangoda > Ihalakotte | No route on the currently built network.",
+    "/etroute Ihalakotte > Gangoda | No route on the currently built network.",
+    "/etroute 柯士甸 Austin > 紅磡 Hung Hom | Both endpoints must be built first.",
+    "/etroute 紅磡 Hung Hom > 柯士甸 Austin | Both endpoints must be built first.",
+    "/etroute EC · C29 > EC · C30 | EC · C29 → EC · C30 · direct · 850 blocks",
+    "/etroute EC · C30 > EC · C29 | EC · C30 → EC · C29 · direct · 850 blocks",
+    "/etroute Rajawatta > Randles Hill | Rajawatta → Randles Hill · direct · 172 blocks",
+    "/etroute Randles Hill > Rajawatta | Randles Hill → Rajawatta · direct · 172 blocks"
+  ],
+  "fields": [],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 171,
+  "sections": {
+    "l8000227_8000227_8000228": {
+      "mappedTrials": [
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True",
+        "tunnel length=251.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=True"
+      ]
+    },
+    "l8001724_8001724_8001725": {
+      "route": "retained native detour after shorter alternatives failed",
+      "length": 804,
+      "tunnel": 265,
+      "trestle": 85,
+      "hosts": 21,
+      "portals": 4,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8002146_8002146_8002141": {
+      "route": "corridor 20 mean=21.7 max=31.2 blocks",
+      "length": 119,
+      "tunnel": 0,
+      "trestle": 13,
+      "hosts": 5,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "EC · C29",
+      "to": "EC · C30",
+      "projectedGuideLength": 292.43,
+      "nodes": 66,
+      "median_p95_max_blocks": [
+        56.68,
+        155.63,
+        163.81
+      ]
+    },
+    {
+      "from": "Rajawatta",
+      "to": "Randles Hill",
+      "projectedGuideLength": 211.42,
+      "nodes": 9,
+      "median_p95_max_blocks": [
+        21.18,
+        25.2,
+        25.57
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {},
+  "seed": 715191,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1",
+    "Mountain s8001898_8001898 surveyed 127, grading at 131, floor 110",
+    "Mountain s8001872_8001872 surveyed 160, grading at 152, floor 110",
+    "Mountain s8000228_8000228 surveyed 111, grading at 113, floor 111",
+    "Mountain s8001724_8001724 surveyed 367, grading at 375, floor 111",
+    "Mountain s8002146_8002146 surveyed 160, grading at 162, floor 111",
+    "Mountain s8002141_8002141 surveyed 161, grading at 163, floor 110"
+  ]
+}

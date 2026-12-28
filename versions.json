@@ -1,0 +1,44 @@
+[
+  {
+    "Id": "cylinderworld",
+    "Version": "1.1.2",
+    "File": "cylinderworld-1.1.2.zip",
+    "Hash": "1CF8A56378CC8FA02B35F95051649AFAA932879B8E5EE718271648C85DC09B4E"
+  },
+  {
+    "Id": "earth",
+    "Version": "2.2.1",
+    "File": "earth-2.2.1.zip",
+    "Hash": "35BB0E8271BB1F00EAEF8256CFD8E95A32F6B59919E3483A237BE3D3B7264789"
+  },
+  {
+    "Id": "hydrology",
+    "Version": "0.6.2",
+    "File": "hydrology-0.6.2.zip",
+    "Hash": "4E441E3FC62854B073E95C83592D6D529EB9B9A901E1751035EF3F59B5199287"
+  },
+  {
+    "Id": "rnrworldgen",
+    "Version": "0.42.0",
+    "File": "rnrworldgen_0.42.0.zip",
+    "Hash": "CC044B2334078F78021182D363A5DF272D7A483B9275A4B609374DD6811FD274"
+  },
+  {
+    "Id": "rustandrailroads",
+    "Version": "3.2.0",
+    "File": "rustandrailroads_3.2.0.zip",
+    "Hash": "1EBCB2405168DC1660B8F0A4E840B8B4925EEFD00FA27E75FAF449A415D664CC"
+  },
+  {
+    "Id": "vintageplanes",
+    "Version": "0.2.42",
+    "File": "vintageplanes_0.2.42.zip",
+    "Hash": "C9C814D6A05A451BB33C843FFB749457A280BE0176B3CA8B2D8FCB813FF8AC7E"
+  },
+  {
+    "Id": "vpairfields",
+    "Version": "0.2.12",
+    "File": "vpairfields_0.2.12.zip",
+    "Hash": "445EE3B250FBD3965CB39D0CE4A7BE576AE86B56B3B4E6AF3F67CCF4D4E9E22F"
+  }
+]

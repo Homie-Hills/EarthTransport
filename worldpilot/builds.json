@@ -1,0 +1,22 @@
+[
+    ["AutoFitSpacing", "0.11.15-spacing", "europe-spacing.json"],
+    ["AutoFitClearPath", "0.11.17-clearpath", "europe-clearpath.json"],
+    ["AutoFitApproach", "0.11.18-approach", "europe-approach.json"],
+    ["AutoFitFallback", "0.11.19-fallback", "europe-fallback.json"],
+    ["AutoFitStops", "0.11.20-stops", "europe-stops.json"],
+    ["AutoFitOrigin", "0.11.16-origin", "europe-origin.json"],
+    ["AutoFitYard", "0.11.14-yards", "europe-yards.json"],
+    ["AutoFitCapture", "0.11.12-capture", "europe-capture.json"],
+    ["AutoFitPass", "0.11.13-pass", "europe-pass.json"],
+    ["AutoFitRelief", "0.11.11-relief", "europe-relief.json"],
+    ["AutoFitCritical", "0.11.10-crossings", "europe-crossings.json"],
+    ["AutoSurvey", "0.11.8-sampling", "europe-sampling.json"],
+    ["AutoFit", "0.11.9-fit", "europe-fit.json"],
+    ["AutoRepairI", "0.11.6-rejoin", "europe-rejoin.json"],
+    ["AutoRepair", "0.11.7-columns", "europe-columns.json"],
+    ["AutoFinal", "0.11.5-survey", "europe-survey.json"],
+    ["AutoHighClear", "0.11.4-clearance", "europe-clearance.json"],
+    ["AutoHigh", "0.11.3-highlands", "europe-highlands.json"],
+    ["Auto", "0.11.2-auto", "europe-auto.json"],
+    ["Terrain", "0.11.1-terrain", "europe-regression.json"]
+]

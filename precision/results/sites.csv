@@ -1,0 +1,1196 @@
+﻿id,key,name,kind,status,x,z,mapped_offset,survey_shift,reason,network,platforms,links,expected,from_hub,to_hub,other_stops_direct
+S0,s1_1,524. kilometrs,station,Placed,2196506,379252,0.8,0.0,,main,2,3,3,False,False,4
+S1,s2_2,Acone,halt,Placed,2171233,368303,37.6,0.0,,main,2,2,2,True,True,141
+S2,s3_3,Aglona,station,Placed,2200047,376574,2.5,0.0,,main,2,2,2,False,False,3
+S3,s4_4,Aizkraukle,station,Placed,2182047,371625,10.2,8.0,,main,2,2,2,True,True,141
+S4,s5_5,Alotene,halt,Placed,2185508,371509,5.4,8.0,,main,2,2,2,True,True,141
+S5,s6_6,Alūksne,stop,Placed,2201771,362834,0.5,0.0,,main,2,1,1,False,False,3
+S6,s7_7,Asari,halt,Placed,2164427,367901,7.3,0.0,,main,2,2,2,True,True,140
+S7,s8_8,Atašiene,station,Placed,2194679,372657,9.8,0.0,,main,2,2,2,True,True,141
+S8,s9_9,Babīte,halt,Placed,2167346,367901,0.1,0.0,,main,2,2,2,True,True,140
+S9,s10_10,Bieriņi/Bērnu slimnīca,station,Placed,2168771,368289,5.6,0.0,,main,2,2,2,False,False,44
+S10,s11_11,Biksti,station,Placed,2156520,370859,1.3,0.0,,main,2,2,2,True,True,141
+S11,s12_12,Birze,stop,Placed,2199060,365173,0.5,0.0,,main,2,2,2,False,False,6
+S12,s13_13,"Biznesa augstskola ""Turība""",station,Placed,2168717,368445,24.0,0.0,,main,2,2,2,False,False,44
+S13,s14_14,Bolderāja,station,Placed,2168378,367111,3.4,0.0,,main,2,1,1,True,True,124
+S14,s15_15,Bolderāja II,station,Placed,2168405,367435,7.0,0.0,,main,2,2,2,True,True,124
+S15,s16_16,Kārsava,station,Placed,2208994,369481,2.7,8.0,,main,2,2,2,False,False,4
+S16,s17_17,Brasa,station,Placed,2169420,367645,81.6,0.0,,main,2,3,3,True,True,141
+S17,s18_18,Brenguļi,station,Placed,2185204,361219,15.3,8.0,,main,2,2,2,False,False,18
+S18,s19_19,Briģi,halt,Placed,2212977,373948,11.3,11.3,,main,2,2,2,True,True,141
+S19,s20_20,Bulduri,halt,Placed,2166217,367635,1.5,0.0,,main,2,2,2,True,True,140
+S20,s21_21,Burzava,station,Placed,2205062,372057,59.1,0.0,,main,2,2,2,True,True,145
+S21,s22_22,Bāle,station,Placed,2183894,362318,20.5,22.6,,main,2,2,2,False,False,2
+S22,s23_23,Bēne,station,Placed,2157511,373208,12.7,0.0,,main,2,2,2,False,False,1
+S23,s24_24,Carnikava,station,Placed,2170967,366004,0.7,0.0,,main,2,2,2,False,False,5
+S24,s25_25,Cena,station,Placed,2166007,370668,0.6,0.0,,main,2,2,2,False,False,6
+S25,s26_26,Cesvaine,halt,Placed,2193841,367868,26.7,0.0,,main,2,2,2,False,False,1
+S26,s27_27,Ciemupe,halt,Placed,2175150,369854,0.6,0.0,,main,2,2,2,True,True,141
+S27,s28_28,Cirma,station,Placed,2207208,372615,1.2,0.0,,main,2,2,2,True,True,141
+S28,s29_29,Cukurfabrika,halt,Placed,2165125,371187,113.3,0.0,,main,2,2,2,True,True,147
+S29,s30_30,Cēsis,station,Placed,2182158,363926,6.6,0.0,,main,2,2,2,False,False,3
+S30,s31_31,Dalbe,halt,Placed,2166480,370300,0.7,0.0,,main,2,2,2,False,False,6
+S31,s32_32,Dauderi,halt,Placed,2169278,367250,153.5,0.0,,main,2,2,2,True,True,141
+S32,s33_33,Daudzeva,station,Placed,2181719,372897,0.5,0.0,,main,2,2,2,True,True,141
+S33,s34_34,Daugava,station,Placed,2187018,372568,8.4,8.0,,main,2,2,2,True,True,141
+S34,s35_35,Daugavpils,station,Placed,2196027,379947,13.2,11.3,,main,2,2,2,True,True,142
+S35,s36_36,Daugmale,halt,Placed,2170100,368452,29.8,0.0,,main,2,2,2,True,True,141
+S36,s37_37,Depo,halt,Placed,2168242,368005,62.5,24.0,,main,2,2,2,True,True,140
+S37,s38_38,Dobele,station,Placed,2159922,371567,19.0,0.0,,main,2,2,2,True,True,141
+S38,s39_39,Dole,halt,Placed,2171471,368935,0.5,0.0,,main,2,2,2,True,True,141
+S39,s40_40,Dubulti,station,Placed,2165349,367755,32.4,33.0,,main,2,2,2,True,True,140
+S40,s41_41,Dunduri,stop,Placed,2200991,364163,0.7,0.0,,main,2,2,2,False,False,6
+S41,s42_42,Dzintari,halt,Placed,2165883,367719,0.1,0.0,,main,2,2,2,True,True,140
+S42,s43_43,Dārziņi,halt,Placed,2170991,368870,0.6,0.0,,main,2,2,2,True,True,141
+S43,s44_44,Džūkste,halt,Placed,2160453,369566,0.6,0.0,,main,2,2,2,True,True,141
+S44,s45_45,Egļupe,halt,Placed,2176115,366229,0.7,0.0,,main,2,2,2,True,True,141
+S45,s46_46,Elkšķene,station,Placed,2143158,363484,20.3,0.0,,main,2,2,2,True,True,145
+S46,s47_47,Gaisma,halt,Placed,2170503,368604,53.3,0.0,,main,2,2,2,True,True,141
+S47,s48_48,Garciems,halt,Placed,2170146,366291,8.6,8.0,,main,2,2,2,False,False,4
+S48,s49_49,Garkalne,station,Placed,2172479,366918,15.5,16.0,,main,2,2,2,True,True,141
+S49,s50_50,Garoza,station,Placed,2167305,371315,0.3,0.0,,main,2,2,2,True,True,141
+S50,s51_51,Garupe,halt,Placed,2170602,366150,0.9,0.0,,main,2,2,2,False,False,4
+S51,s52_52,Gauja,halt,Placed,2171086,365842,3.5,0.0,,main,2,2,2,False,False,3
+S52,s53_53,Glūda,station,Placed,2162246,371883,2.9,0.0,,main,2,3,3,True,True,141
+S53,s54_54,Gulbene,station,Placed,2198661,365387,1.5,0.0,,main,2,2,2,False,False,6
+S54,s55_55,Iecava,station,Placed,2170483,371558,2.3,0.0,,main,2,2,2,True,True,141
+S55,s56_56,Ieriķi,station,Placed,2180920,365190,13.8,16.0,,main,2,2,2,True,True,141
+S56,s57_57,Ikšķile,halt,Placed,2173502,369211,0.7,0.0,,main,2,2,2,True,True,141
+S57,s58_58,Ilzēni,station,Placed,2205860,371513,11.8,8.0,,main,2,2,2,False,False,4
+S58,s59_59,Imanta,halt,Placed,2167875,367978,2.2,0.0,,main,2,2,2,True,True,140
+S59,s60_60,Indra,station,Placed,2207292,379941,7.7,8.0,,main,2,2,2,False,False,4
+S60,s61_61,Inčukalns,station,Placed,2175510,366353,0.4,0.0,,main,2,2,2,True,True,141
+S61,s62_62,Inčupe,halt,Placed,2172294,364924,0.3,0.0,,main,2,2,2,False,False,7
+S62,s63_63,Istalsna,station,Placed,2210497,373188,0.6,0.0,,main,2,2,2,True,True,141
+S63,s64_64,Iļģuciema Kravas stacija,station,Placed,2168682,367729,28.8,8.0,,main,2,1,1,True,True,124
+S64,s65_65,Iļģuciems,station,Placed,2168363,367901,45.9,0.0,,main,2,2,2,True,True,124
+S65,s66_66,Jaundubulti,halt,Placed,2165165,367859,1.6,0.0,,main,2,2,2,True,True,140
+S66,s67_67,Jaungulbene,halt,Placed,2196858,366643,1.2,0.0,,main,2,2,2,False,False,1
+S67,s68_68,Jaunkalsnava,station,Placed,2189889,370903,9.8,8.0,,main,2,3,3,False,False,1
+S68,s69_69,Jaunogre,halt,Placed,2174343,369424,16.0,16.0,,main,2,2,2,True,True,141
+S69,s70_70,Jaunolaine,halt,Placed,2167690,369580,3.5,0.0,,main,2,2,2,False,False,6
+S70,s71_71,Jelgava,station,Placed,2164862,371418,41.9,0.0,,main,2,2,2,True,True,141
+S71,s72_72,Jelgava-2,stop,Placed,2165142,371355,43.0,0.0,,main,2,3,3,True,True,141
+S72,s73_73,Jersika,station,Placed,2192474,375723,0.3,0.0,,main,2,2,2,True,True,141
+S73,s74_74,Jugla,station,Placed,2170483,367511,0.8,0.0,,main,2,2,2,True,True,141
+S74,s75_75,Jumprava,halt,Placed,2178644,370981,14.9,17.9,,main,2,2,2,True,True,141
+S75,s76_76,Jāņamuiža,station,Placed,2182779,363596,0.3,0.0,,main,2,2,2,False,False,2
+S76,s77_77,Jāņavārti,station,Placed,2169862,368312,75.9,8.0,,main,2,4,4,True,True,141
+S77,s78_78,Kaibala,halt,Placed,2177757,370728,3.8,0.0,,main,2,2,2,True,True,141
+S78,s79_79,Kalngale,halt,Placed,2169551,366468,4.3,0.0,,main,2,2,2,False,False,4
+S79,s80_80,Kalniena,station,Placed,2200576,364545,0.5,0.0,,main,2,2,2,False,False,6
+S80,s81_81,Kalns,station,Placed,2140608,363272,48.7,0.0,,museum,2,1,1,True,True,3
+S81,s82_82,Kalsnava,halt,Placed,2190339,370389,2.3,0.0,,main,2,2,2,False,False,1
+S82,s83_83,Kandava,station,Placed,2154731,366497,12.0,0.0,,main,2,2,2,True,True,145
+S83,s84_84,Koknese,station,Placed,2183890,371310,0.1,0.0,,main,2,2,2,True,True,141
+S84,s85_85,Krievupe,station,Placed,2173532,366713,7.3,8.0,,main,2,2,2,True,True,141
+S85,s86_86,Krustpils,station,Placed,2188559,372753,5.2,0.0,,main,2,4,4,True,True,141
+S86,s87_87,Krāce,station,Placed,2201826,375521,0.5,0.0,,main,2,2,2,False,False,3
+S87,s88_88,Krāslava,station,Placed,2202886,379389,0.5,0.0,,main,2,2,2,False,False,4
+S88,s89_89,Kūdra,halt,Placed,2162813,368220,1.7,0.0,,main,2,2,2,True,True,140
+S89,s90_90,Kūkas,station,Placed,2190810,372553,13.6,11.3,,main,2,2,2,True,True,141
+S90,s91_91,Lielupe,halt,Placed,2166415,367608,17.8,17.9,,main,2,2,2,True,True,140
+S91,s92_92,Lielvārde,station,Placed,2176865,370517,5.5,0.0,,main,2,2,2,True,True,141
+S92,s93_93,Liepāja,station,Placed,2134662,372717,4.9,0.0,,main,2,1,1,True,True,141
+S93,s94_94,Lilaste,station,Placed,2171607,365401,2.8,0.0,,main,2,2,2,False,False,2
+S94,s95_95,Lode,station,Placed,2183611,363103,1.5,0.0,,main,2,2,2,False,False,4
+S95,s96_96,Ludza,station,Placed,2209295,372622,0.6,0.0,,main,2,2,2,True,True,141
+S96,s97_97,Lugaži,station,Placed,2190151,359041,16.3,0.0,,main,2,2,2,False,False,18
+S97,s98_98,Lāčplēsis,station,Placed,2176724,372147,31.2,8.0,,main,2,2,2,True,True,141
+S98,s99_99,Lāčupe,station,Placed,2168295,367704,100.6,8.0,,main,2,3,3,True,True,124
+S99,s100_100,Līgatne,station,Placed,2179258,365373,8.2,8.0,,main,2,2,2,True,True,141
+S100,s101_101,Līksna,station,Placed,2195173,378579,1.1,0.0,,main,2,2,2,True,True,141
+S101,s102_102,Līvbērze,station,Placed,2161889,370702,31.8,32.0,,main,2,2,2,True,True,141
+S102,s103_103,Līvāni,station,Placed,2192141,374647,3.2,0.0,,main,2,2,2,True,True,141
+S103,s104_104,Līči,station,Placed,2150246,365423,33.1,8.0,,main,2,2,2,True,True,145
+S104,s105_105,Madona,station,Placed,2192584,369086,1.6,0.0,,main,2,2,2,False,False,0
+S105,s106_106,Majori,halt,Placed,2165604,367728,15.9,16.0,,main,2,2,2,True,True,140
+S106,s107_107,Mangaļi,station,Placed,2169228,367062,175.6,33.0,,main,2,2,2,True,True,141
+S107,s108_108,Medemciems,halt,Placed,2168516,369048,8.7,8.0,,main,2,2,2,False,False,50
+S108,s109_109,Meitene,station,Placed,2164274,374006,3.0,0.0,,main,2,2,2,True,True,141
+S109,s110_110,Melluži,halt,Placed,2164680,367883,0.6,0.0,,main,2,2,2,True,True,140
+S110,s111_111,Melturi,halt,Placed,2181617,365130,17.9,17.9,,main,2,2,2,True,True,141
+S111,s112_112,Menta,station,Placed,2180090,372563,0.3,0.0,,main,2,2,2,True,True,141
+S112,s113_113,Mežvidi,station,Placed,2207110,370823,3.1,0.0,,main,2,2,2,False,False,4
+S113,s114_114,Mežāre,station,Placed,2192937,372525,0.5,0.0,,main,2,2,2,True,True,141
+S114,s115_115,Milzkalne,halt,Placed,2159258,367759,0.9,0.0,,main,2,2,2,True,True,140
+S115,s116_116,Misa,station,Placed,2172250,371970,4.6,0.0,,main,2,2,2,True,True,141
+S116,s117_117,Muldakmens,halt,Placed,2181299,371533,2.2,8.0,,main,2,2,2,True,True,141
+S117,s118_118,Muzejs,station,Placed,2140361,363223,116.2,0.0,,museum,2,2,2,True,True,3
+S118,s119_119,Mārciena,halt,Placed,2191212,369966,1.4,0.0,,main,2,2,2,False,False,1
+S119,s120_120,Naujene,station,Placed,2198499,379283,15.4,0.0,,main,2,2,2,False,False,4
+S120,s121_121,Nerza,station,Placed,2211946,373770,8.9,8.0,,main,2,2,2,True,True,141
+S121,s122_122,Nīcgale,station,Placed,2194270,377041,8.4,8.0,,main,2,2,2,True,True,141
+S122,s123_123,Ogre,station,Placed,2174563,369475,6.0,8.0,,main,2,2,2,True,True,141
+S123,s124_124,Olaine,station,Placed,2167270,369801,1.9,0.0,,main,2,2,2,False,False,6
+S124,s125_125,Ozolnieki,halt,Placed,2165712,370889,26.4,24.0,,main,2,2,2,False,False,6
+S125,s126_126,Pabaži,halt,Placed,2172412,364729,0.1,0.0,,main,2,2,2,False,False,5
+S126,s127_127,Paparde,halt,Placed,2201226,363999,11.2,11.3,,main,2,2,2,False,False,9
+S127,s128_128,Pludmale,halt,Placed,2140377,363083,32.5,22.6,,museum,2,1,1,True,True,3
+S128,s129_129,Priedaine,station,Placed,2166608,367737,0.5,0.0,,main,2,2,2,True,True,140
+S129,s130_130,Priedes,halt,Placed,2140599,363093,119.9,0.0,,museum,2,2,2,True,True,3
+S130,s131_131,Pumpuri,halt,Placed,2164941,367870,0.8,0.0,,main,2,2,2,True,True,140
+S131,s132_132,Pureņi,station,Placed,2207986,370195,1.4,0.0,,main,2,2,2,False,False,4
+S132,s133_133,Pārogre,halt,Placed,2174790,369560,69.0,8.0,,main,2,2,2,True,True,141
+S133,s134_134,Pļaviņas,station,Placed,2186982,371678,8.6,8.0,,main,2,3,3,True,True,141
+S134,s135_135,Pūpoli,station,Placed,2203715,373942,1.3,0.0,,main,2,2,2,False,False,0
+S135,s136_136,Pūre,station,Placed,2155574,366730,0.5,0.0,,main,2,2,2,True,True,145
+S136,s137_137,Pūriņi,halt,Placed,2199374,365026,8.0,8.0,,main,2,2,2,False,False,6
+S137,s138_138,Rumbula,halt,Placed,2170663,368716,7.6,8.0,,main,2,2,2,True,True,141
+S138,s139_139,Rēzekne 1,station,Placed,2204771,372981,8.6,0.0,,main,2,2,2,True,True,141
+S139,s140_140,Rēzekne-2,station,Placed,2205057,372806,71.4,0.0,,main,2,4,4,True,True,141
+S140,s141_141,Rīga Centrālā,station,Placed,2169230,368020,4.9,0.0,,main,2,2,2,True,True,141
+S141,s142_142,Rīga-Preču,station,Placed,2170378,368305,21.3,0.0,,main,2,2,2,True,True,141
+S142,s143_143,Sabile,station,Placed,2152857,365953,7.7,8.0,,main,2,2,2,True,True,145
+S143,s144_144,Sakstagals,station,Placed,2202960,372593,8.9,8.0,,main,2,2,2,True,True,141
+S144,s145_145,Salaspils,station,Placed,2171798,368977,0.6,0.0,,main,2,2,2,True,True,141
+S145,s146_146,Saldus,station,Placed,2150853,370922,1.4,0.0,,main,2,2,2,True,True,141
+S146,s147_147,Sarkandaugava,station,Placed,2169374,367434,67.4,0.0,,main,2,2,2,True,True,141
+S147,s148_148,Saule,station,Placed,2188935,359718,19.2,17.9,,main,2,2,2,False,False,18
+S148,s149_149,Saulkalne,halt,Placed,2172719,369108,8.1,8.0,,main,2,2,2,True,True,141
+S149,s150_150,Saulkrasti,station,Placed,2172626,364427,7.7,8.0,,main,2,2,2,False,False,5
+S150,s151_151,Saurieši,station,Placed,2171898,368364,16.3,16.0,,main,2,1,1,True,True,141
+S151,s152_152,Sece,station,Placed,2183098,372878,0.5,0.0,,main,2,2,2,True,True,141
+S152,s153_153,Sigulda,station,Placed,2177392,365719,1.2,0.0,,main,2,2,2,True,True,141
+S153,s154_154,Skrunda,station,Placed,2145760,370980,18.7,0.0,,main,2,2,2,True,True,141
+S154,s155_155,Skrīveri,station,Placed,2180374,371353,2.6,0.0,,main,2,2,2,True,True,141
+S155,s156_156,Skulte,station,Placed,2173035,363708,2.4,0.0,,main,2,1,1,False,False,5
+S156,s157_157,Slampe,station,Placed,2159967,369165,6.7,8.0,,main,2,2,2,True,True,141
+S157,s158_158,Sloka,station,Placed,2163616,368011,1.6,0.0,,main,2,2,2,True,True,140
+S158,s159_159,Smārde,halt,Placed,2160481,367916,7.7,8.0,,main,2,2,2,True,True,140
+S159,s160_160,Spāre,station,Placed,2148547,365013,16.9,8.0,,main,2,2,2,True,True,145
+S160,s161_161,Stende,station,Placed,2151589,365801,25.2,24.0,,main,2,2,2,True,True,145
+S161,s162_162,Stirniene,station,Placed,2197226,372259,0.7,0.0,,main,2,2,2,True,True,141
+S162,s163_163,Strenči,station,Placed,2186790,360389,27.2,24.0,,main,2,2,2,False,False,18
+S163,s164_164,Stāmeriene,halt,Placed,2199964,364799,0.9,0.0,,main,2,2,2,False,False,6
+S164,s165_165,Sēlpils,station,Placed,2185876,372703,0.5,0.0,,main,2,2,2,True,True,141
+S165,s166_166,Taudejāņi,station,Placed,2206321,372632,0.9,0.0,,main,2,2,2,True,True,141
+S166,s167_167,Taurkalne,station,Placed,2178321,372309,37.7,0.0,,main,2,2,2,True,True,141
+S167,s168_168,Torņakalns,station,Placed,2168872,368155,23.2,0.0,,main,2,3,3,True,True,145
+S168,s169_169,Trepe,station,Placed,2190976,373675,0.8,0.0,,main,2,2,2,True,True,141
+S169,s170_170,Tukums I,station,Placed,2158629,367806,5.0,8.0,,main,2,2,2,True,True,140
+S170,s171_171,Tukums II,station,Placed,2158025,367882,11.5,11.3,,main,2,3,3,True,True,145
+S171,s172_172,Tīraine,halt,Placed,2168689,368684,0.3,0.0,,main,2,2,2,False,False,44
+S172,s173_173,Ugāle,station,Placed,2145734,364284,4.2,0.0,,main,2,2,2,True,True,145
+S173,s174_174,Umernieki,stop,Placed,2201450,363670,0.2,0.0,,main,2,2,2,False,False,3
+S174,s175_175,Usma,station,Placed,2147487,364636,11.8,0.0,,main,2,2,2,True,True,145
+S175,s176_176,Vabole,station,Placed,2195227,378104,0.6,0.0,,main,2,2,2,True,True,141
+S176,s177_177,Vagonu parks,halt,Placed,2169653,368061,51.5,0.0,,main,2,3,3,True,True,141
+S177,s178_178,Vaivari,halt,Placed,2164186,367926,7.2,8.0,,main,2,2,2,True,True,140
+S178,s179_179,Valmiera,station,Placed,2183908,361611,6.5,0.0,,main,2,2,2,False,False,20
+S179,s180_180,Vangaži,station,Placed,2174403,366550,1.6,8.0,,main,2,2,2,True,True,141
+S180,s181_181,Varakļāni,station,Placed,2198684,372325,16.8,11.3,,main,2,2,2,True,True,141
+S181,s182_182,Vecdaugava,halt,Placed,2169058,366728,49.9,0.0,,main,2,2,2,True,True,141
+S182,s183_183,Vecumnieki,station,Placed,2173838,371970,17.4,22.6,,main,2,2,2,True,True,141
+S183,s184_184,Vecāķi,station,Placed,2169158,366590,1.9,0.0,,main,2,2,2,True,True,145
+S184,s185_185,Ventspils II,station,Placed,2141856,363127,72.3,0.0,,main,2,2,2,True,True,145
+S185,s186_186,Ventspils-1,station,Placed,2141076,363061,9.9,0.0,,main,2,1,1,True,True,145
+S186,s187_187,Veseta,station,Placed,2187863,370456,41.8,0.0,,main,2,1,1,False,False,1
+S187,s188_188,Viļāni,station,Placed,2200588,372312,5.0,0.0,,main,2,2,2,True,True,141
+S188,s189_189,Višķi,station,Placed,2198306,377657,42.1,17.9,,main,2,2,2,False,False,3
+S189,s190_190,Vējiņi,stop,Placed,2201607,363427,7.9,8.0,,main,2,2,2,False,False,3
+S190,s191_191,Zasulauks,station,Placed,2168483,368061,41.1,0.0,,main,2,3,3,True,True,145
+S191,s192_192,Zaļumi,station,Placed,2197114,378643,2.9,0.0,,main,2,2,2,False,False,7
+S192,s193_193,Zemitāni,station,Placed,2169480,367864,138.0,11.3,,main,2,3,3,True,True,141
+S193,s194_194,Ziemeļblāzma,station,Placed,2169161,366898,126.6,0.0,,main,2,2,2,True,True,141
+S194,s195_195,Zilupe,station,Placed,2213710,374204,8.1,8.0,,main,2,2,2,True,True,141
+S195,s196_196,Zolitūde,halt,Placed,2168060,367990,55.3,0.0,,main,2,2,2,True,True,140
+S196,s197_197,Zvejniekciems,halt,Placed,2172793,364012,0.8,0.0,,main,2,2,2,False,False,5
+S197,s198_198,Zvāre,station,Placed,2156742,367214,7.7,0.0,,main,2,2,2,True,True,145
+S198,s199_199,Zālīte,station,Placed,2168765,371412,53.9,0.0,,main,2,2,2,True,True,141
+S199,s200_200,Āraiši,station,Placed,2182354,364774,1.3,0.0,,main,2,2,2,True,True,142
+S200,s201_201,Čiekurkalns,station,Placed,2169743,367644,0.4,0.0,,main,2,2,2,True,True,141
+S201,s202_202,Ķegums,halt,Placed,2175939,370303,6.9,8.0,,main,2,2,2,True,True,141
+S202,s203_203,Ķemeri,station,Placed,2162198,368113,4.8,0.0,,main,2,2,2,True,True,140
+S203,s204_204,Ķīšupe,halt,Placed,2172689,364233,1.4,0.0,,main,2,2,2,False,False,5
+S204,s205_205,Šmerlis,station,Placed,2170094,367585,2.4,0.0,,main,2,2,2,True,True,141
+S205,s206_206,Šķirotava,station,Placed,2170312,368492,95.8,0.0,,main,2,2,2,True,True,141
+S206,s207_207,Robeža 1,border,Placed,2208372,380296,8.5,8.0,,main,2,1,1,False,False,5
+S207,s208_208,Robeža 2,border,Placed,2214321,374231,0.4,0.0,,main,2,1,1,True,True,142
+S208,s209_209,Robeža 3,border,Placed,2195341,381858,0.3,0.0,,main,2,2,2,False,False,2
+S209,s210_210,Robeža 4,border,Placed,2164067,374510,0.5,0.0,,main,2,2,2,True,True,142
+S210,s211_211,Robeža 5,border,Placed,2152469,374348,42.6,43.1,,main,2,2,2,False,False,2
+S211,s212_212,Robeža 6,border,Placed,2209376,369034,23.7,24.0,,main,2,1,1,False,False,0
+S212,s213_213,Robeža 7,border,Placed,2190398,358865,0.4,0.0,,main,2,2,2,False,False,19
+S213,s214_214,Robeža 8,border,Placed,2190642,379166,8.5,8.0,,main,2,2,2,False,False,3
+S214,s215_215,LV · 215,loop,Placed,2142499,363314,11.3,11.3,,main,1,2,2,True,True,146
+S215,s216_216,LV · 216,loop,Placed,2143809,363664,0.5,0.0,,main,1,2,2,True,True,146
+S216,s217_217,LV · 217,loop,Placed,2144453,363843,7.5,8.0,,main,1,2,2,True,True,146
+S217,s218_218,LV · 218,loop,Placed,2145083,364085,8.1,8.0,,main,1,2,2,True,True,146
+S218,s219_219,LV · 219,loop,Placed,2146621,364405,0.6,0.0,,main,1,2,2,True,True,146
+S219,s220_220,LV · 220,loop,Placed,2145117,370923,0.5,0.0,,main,1,2,2,True,True,142
+S220,s221_221,LV · 221,loop,Placed,2144797,370973,0.5,0.0,,main,1,2,2,True,True,142
+S221,s222_222,LV · 222,loop,Placed,2144532,371123,0.5,0.0,,main,1,2,2,True,True,142
+S222,s223_223,LV · 223,loop,Placed,2143782,371243,11.4,11.3,,main,1,2,2,True,True,142
+S223,s224_224,LV · 224,loop,Placed,2143001,371403,10.7,11.3,,main,1,2,2,True,True,142
+S224,s225_225,LV · 225,loop,Placed,2142325,371592,0.5,0.0,,main,1,2,2,True,True,142
+S225,s226_226,LV · 226,loop,Placed,2141653,371842,0.4,0.0,,main,1,2,2,True,True,142
+S226,s227_227,LV · 227,loop,Placed,2140993,372090,0.4,0.0,,main,1,2,2,True,True,142
+S227,s228_228,LV · 228,loop,Placed,2140286,372179,0.3,0.0,,main,1,2,2,True,True,142
+S228,s229_229,LV · 229,loop,Placed,2139455,372296,11.1,11.3,,main,1,2,2,True,True,142
+S229,s230_230,LV · 230,loop,Placed,2139013,372344,0.5,0.0,,main,1,2,2,True,True,142
+S230,s231_231,LV · 231,loop,Placed,2138242,372503,0.1,0.0,,main,1,2,2,True,True,142
+S231,s232_232,LV · 232,loop,Placed,2137461,372628,0.5,0.0,,main,1,2,2,True,True,142
+S232,s233_233,LV · 233,loop,Placed,2136604,372719,8.1,8.0,,main,1,2,2,True,True,142
+S233,s234_234,LV · 234,loop,Placed,2136034,372753,0.6,0.0,,main,1,2,2,True,True,142
+S234,s235_235,LV · 235,loop,Placed,2135353,372559,0.3,0.0,,main,1,2,2,True,True,142
+S235,s236_236,LV · 236,loop,Placed,2148001,364859,0.2,0.0,,main,1,2,2,True,True,146
+S236,s237_237,LV · 237,loop,Placed,2148919,365289,17.6,17.9,,main,1,2,2,True,True,146
+S237,s238_238,LV · 238,loop,Placed,2149349,365340,0.2,0.0,,main,1,2,2,True,True,146
+S238,s239_239,LV · 239,loop,Placed,2150993,365624,0.2,0.0,,main,1,2,2,True,True,146
+S239,s240_240,LV · 240,loop,Placed,2150205,370865,8.1,8.0,,main,1,2,2,True,True,142
+S240,s241_241,LV · 241,loop,Placed,2149573,370781,15.9,16.0,,main,1,2,2,True,True,142
+S241,s242_242,LV · 242,loop,Placed,2149002,370709,0.3,0.0,,main,1,2,2,True,True,142
+S242,s243_243,LV · 243,loop,Placed,2148298,370643,0.1,0.0,,main,1,2,2,True,True,142
+S243,s244_244,LV · 244,loop,Placed,2147658,370674,0.3,0.0,,main,1,2,2,True,True,142
+S244,s245_245,LV · 245,loop,Placed,2147025,370784,8.2,8.0,,main,1,2,2,True,True,142
+S245,s246_246,LV · 246,loop,Placed,2146188,370902,7.9,8.0,,main,1,2,2,True,True,142
+S246,s247_247,LV · 247,loop,Placed,2152223,365927,0.4,0.0,,main,1,2,2,True,True,146
+S247,s248_248,LV · 248,loop,Placed,2153301,366158,0.4,0.0,,main,1,2,2,True,True,146
+S248,s249_249,LV · 249,loop,Placed,2153779,366266,0.3,0.0,,main,1,2,2,True,True,146
+S249,s250_250,LV · 250,loop,Placed,2156126,367037,0.2,0.0,,main,1,2,2,True,True,146
+S250,s251_251,LV · 251,loop,Placed,2155951,370875,0.5,0.0,,main,1,2,2,True,True,142
+S251,s252_252,LV · 252,loop,Placed,2155093,370856,0.5,0.0,,main,1,2,2,True,True,142
+S252,s253_253,LV · 253,loop,Placed,2154522,370834,8.5,8.0,,main,1,2,2,True,True,142
+S253,s254_254,LV · 254,loop,Placed,2153671,370719,11.0,11.3,,main,1,2,2,True,True,142
+S254,s255_255,LV · 255,loop,Placed,2152980,370827,0.3,0.0,,main,1,2,2,True,True,142
+S255,s256_256,LV · 256,loop,Placed,2152274,370813,8.0,8.0,,main,1,2,2,True,True,142
+S256,s257_257,LV · 257,loop,Placed,2151421,370853,0.5,0.0,,main,1,2,2,True,True,142
+S257,s258_258,LV · 258,loop,Placed,2157113,367295,0.3,0.0,,main,1,2,2,True,True,146
+S258,s259_259,LV · 259,loop,Placed,2157418,367551,33.7,33.9,,main,2,2,2,True,True,146
+S259,s260_260,LV · 260,loop,Placed,2157636,367819,25.7,25.3,,main,2,2,2,True,True,146
+S260,s261_261,LV · 261,loop,Placed,2156875,373299,8.4,8.0,,main,1,2,2,False,False,2
+S261,s262_262,LV · 262,loop,Placed,2156231,373353,7.9,8.0,,main,1,2,2,False,False,2
+S262,s263_263,LV · 263,loop,Placed,2155589,373434,0.1,0.0,,main,1,2,2,False,False,2
+S263,s264_264,LV · 264,loop,Placed,2154967,373603,0.3,0.0,,main,1,2,2,False,False,2
+S264,s265_265,LV · 265,loop,Placed,2154371,373851,0.2,0.0,,main,1,2,2,False,False,2
+S265,s266_266,LV · 266,loop,Placed,2153778,374107,0.3,0.0,,main,1,2,2,False,False,2
+S266,s267_267,LV · 267,loop,Placed,2153146,374241,8.5,8.0,,main,1,2,2,False,False,2
+S267,s268_268,LV · 268,loop,Placed,2159105,371244,0.2,0.0,,main,1,2,2,True,True,142
+S268,s269_269,LV · 269,loop,Placed,2158258,370983,0.3,0.0,,main,1,2,2,True,True,142
+S269,s270_270,LV · 270,loop,Placed,2157847,370820,17.4,17.9,,main,1,2,2,True,True,142
+S270,s271_271,LV · 271,loop,Placed,2157402,370820,0.6,0.0,,main,1,2,2,True,True,142
+S271,s272_272,LV · 272,loop,Placed,2159527,368767,0.4,0.0,,main,1,2,2,True,True,142
+S272,s273_273,LV · 273,loop,Placed,2159021,368449,0.2,0.0,,main,1,2,2,True,True,142
+S273,s274_274,LV · 274,loop,Placed,2158577,368046,0.6,0.0,,main,2,2,2,True,True,142
+S274,s275_275,LV · 275,loop,Placed,2159878,367783,0.2,0.0,,main,1,2,2,True,True,141
+S275,s276_276,LV · 276,loop,Placed,2161472,370431,8.3,8.0,,main,2,2,2,True,True,142
+S276,s277_277,LV · 277,loop,Placed,2161112,370077,0.6,0.0,,main,2,2,2,True,True,142
+S277,s278_278,LV · 278,loop,Placed,2160763,369780,0.5,0.0,,main,1,2,2,True,True,142
+S278,s279_279,LV · 279,loop,Placed,2161330,368117,16.3,16.0,,main,1,2,2,True,True,141
+S279,s280_280,LV · 280,loop,Placed,2161647,372027,0.5,0.0,,main,2,2,2,False,False,8
+S280,s281_281,LV · 281,loop,Placed,2161058,372210,0.5,0.0,,main,1,2,2,False,False,2
+S281,s282_282,LV · 282,loop,Placed,2160462,372365,0.2,0.0,,main,1,2,2,False,False,2
+S282,s283_283,LV · 283,loop,Placed,2159865,372520,0.5,0.0,,main,1,2,2,False,False,2
+S283,s284_284,LV · 284,loop,Placed,2159291,372743,0.4,0.0,,main,1,2,2,False,False,2
+S284,s285_285,LV · 285,loop,Placed,2158716,372964,0.3,0.0,,main,1,2,2,False,False,2
+S285,s286_286,LV · 286,loop,Placed,2157937,373102,8.1,8.0,,main,1,2,2,False,False,2
+S286,s287_287,LV · 287,loop,Placed,2161541,371883,0.6,0.0,,main,1,2,2,True,True,142
+S287,s288_288,LV · 288,loop,Placed,2161071,371821,0.3,0.0,,main,1,2,2,True,True,142
+S288,s289_289,LV · 289,loop,Placed,2160483,371743,0.6,0.0,,main,1,2,2,True,True,142
+S289,s290_290,LV · 290,loop,Placed,2164452,373259,0.4,0.0,,main,1,2,2,True,True,142
+S290,s291_291,LV · 291,loop,Placed,2164521,372493,8.4,8.0,,main,1,2,2,True,True,142
+S291,s292_292,LV · 292,loop,Placed,2164623,372054,0.5,0.0,,main,1,2,2,True,True,142
+S292,s293_293,LV · 293,loop,Placed,2164618,371803,0.3,0.0,,main,1,2,2,True,True,142
+S293,s294_294,LV · 294,loop,Placed,2164542,371547,22.3,0.0,,main,2,4,4,True,True,142
+S294,s295_295,LV · 295,loop,Placed,2164141,371413,22.0,0.0,,main,2,2,2,True,True,142
+S295,s296_296,LV · 296,loop,Placed,2163353,371291,16.1,16.0,,main,1,2,2,True,True,142
+S296,s297_297,LV · 297,loop,Placed,2162581,371148,11.7,11.3,,main,1,2,2,True,True,142
+S297,s298_298,LV · 298,loop,Placed,2163983,371590,7.7,8.0,,main,1,2,2,True,True,142
+S298,s299_299,LV · 299,loop,Placed,2163113,371731,0.3,0.0,,main,1,2,2,True,True,142
+S299,s300_300,LV · 300,loop,Placed,2166222,371291,0.5,0.0,,main,1,2,2,True,True,142
+S300,s301_301,LV · 301,loop,Placed,2166865,370035,0.3,0.0,,main,1,2,2,False,False,7
+S301,s302_302,LV · 302,loop,Placed,2167946,371351,22.7,22.6,,main,1,2,2,True,True,142
+S302,s303_303,LV · 303,loop,Placed,2168130,369353,0.5,0.0,,main,1,2,2,False,False,7
+S303,s304_304,LV · 304,loop,Placed,2169329,371474,0.2,0.0,,main,1,2,2,True,True,142
+S304,s305_305,LV · 305,loop,Placed,2169897,371485,0.5,0.0,,main,1,2,2,True,True,142
+S305,s306_306,LV · 306,loop,Placed,2168683,368215,73.7,0.0,,main,1,2,2,True,True,146
+S306,s307_307,LV · 307,loop,Placed,2169870,368043,171.5,45.3,,main,2,2,2,True,True,142
+S307,s308_308,LV · 308,loop,Placed,2171342,371828,11.6,11.3,,main,1,2,2,True,True,142
+S308,s309_309,LV · 309,loop,Placed,2171974,365198,0.4,0.0,,main,1,2,2,False,False,3
+S309,s310_310,LV · 310,loop,Placed,2173024,372040,8.4,8.0,,main,1,2,2,True,True,142
+S310,s311_311,LV · 311,loop,Placed,2171974,367060,7.7,8.0,,main,1,2,2,True,True,142
+S311,s312_312,LV · 312,loop,Placed,2171484,367217,0.0,0.0,,main,1,2,2,True,True,142
+S312,s313_313,LV · 313,loop,Placed,2170986,367374,0.4,0.0,,main,1,2,2,True,True,142
+S313,s314_314,LV · 314,loop,Placed,2174689,372055,8.3,8.0,,main,1,2,2,True,True,142
+S314,s315_315,LV · 315,loop,Placed,2175564,372060,7.6,8.0,,main,1,2,2,True,True,142
+S315,s316_316,LV · 316,loop,Placed,2176320,372105,8.2,8.0,,main,1,2,2,True,True,142
+S316,s317_317,LV · 317,loop,Placed,2174960,366451,0.5,0.0,,main,1,2,2,True,True,142
+S317,s318_318,LV · 318,loop,Placed,2175561,370046,0.2,0.0,,main,1,2,2,True,True,142
+S318,s319_319,LV · 319,loop,Placed,2177520,372288,8.3,8.0,,main,1,2,2,True,True,142
+S319,s320_320,LV · 320,loop,Placed,2176391,370451,11.0,11.3,,main,1,2,2,True,True,142
+S320,s321_321,LV · 321,loop,Placed,2176789,366003,0.1,0.0,,main,1,2,2,True,True,142
+S321,s322_322,LV · 322,loop,Placed,2178323,365516,0.5,0.0,,main,1,2,2,True,True,142
+S322,s323_323,LV · 323,loop,Placed,2179506,371230,0.5,0.0,,main,1,2,2,True,True,142
+S323,s324_324,LV · 324,loop,Placed,2179473,372455,0.3,0.0,,main,1,2,2,True,True,142
+S324,s325_325,LV · 325,loop,Placed,2178894,372406,0.5,0.0,,main,1,2,2,True,True,142
+S325,s326_326,LV · 326,loop,Placed,2180909,372753,8.0,8.0,,main,1,2,2,True,True,142
+S326,s327_327,LV · 327,loop,Placed,2180102,365356,0.1,0.0,,main,1,2,2,True,True,142
+S327,s328_328,LV · 328,loop,Placed,2182410,372947,7.8,8.0,,main,1,2,2,True,True,142
+S328,s329_329,LV · 329,loop,Placed,2182579,371603,8.1,8.0,,main,1,2,2,True,True,142
+S329,s330_330,LV · 330,loop,Placed,2183074,371420,0.3,0.0,,main,1,2,2,True,True,142
+S330,s331_331,LV · 331,loop,Placed,2183458,371275,0.3,0.0,,main,1,2,2,True,True,142
+S331,s332_332,LV · 332,loop,Placed,2182479,364535,0.2,0.0,,main,1,2,2,False,False,2
+S332,s333_333,LV · 333,loop,Placed,2182324,364336,0.5,0.0,,main,1,2,2,False,False,2
+S333,s334_334,LV · 334,loop,Placed,2182143,364133,0.5,0.0,,main,1,2,2,False,False,2
+S334,s335_335,LV · 335,loop,Placed,2183222,363381,0.5,0.0,,main,1,2,2,False,False,3
+S335,s336_336,LV · 336,loop,Placed,2183795,372833,0.1,0.0,,main,1,2,2,True,True,142
+S336,s337_337,LV · 337,loop,Placed,2184488,372807,0.2,0.0,,main,1,2,2,True,True,142
+S337,s338_338,LV · 338,loop,Placed,2185179,372706,0.3,0.0,,main,1,2,2,True,True,142
+S338,s339_339,LV · 339,loop,Placed,2183884,362763,0.1,0.0,,main,1,2,2,False,False,3
+S339,s340_340,LV · 340,loop,Placed,2184701,371416,7.7,8.0,,main,1,2,2,True,True,142
+S340,s341_341,LV · 341,loop,Placed,2184553,361416,15.8,16.0,,main,1,2,2,False,False,19
+S341,s342_342,LV · 342,loop,Placed,2186387,372659,0.3,0.0,,main,1,2,2,True,True,142
+S342,s343_343,LV · 343,loop,Placed,2186147,360669,0.5,0.0,,main,1,2,2,False,False,19
+S343,s344_344,LV · 344,loop,Placed,2185701,360947,17.8,17.9,,main,1,2,2,False,False,19
+S344,s345_345,LV · 345,loop,Placed,2187349,360256,0.3,0.0,,main,1,2,2,False,False,19
+S345,s346_346,LV · 346,loop,Placed,2187908,360150,0.1,0.0,,main,1,2,2,False,False,19
+S346,s347_347,LV · 347,loop,Placed,2188445,359978,0.4,0.0,,main,1,2,2,False,False,19
+S347,s348_348,LV · 348,loop,Placed,2186608,371758,0.5,0.0,,main,1,2,2,True,True,142
+S348,s349_349,LV · 349,loop,Placed,2186244,371692,0.1,0.0,,main,1,2,2,True,True,142
+S349,s350_350,LV · 350,loop,Placed,2187542,371606,7.6,8.0,,main,1,2,2,True,True,142
+S350,s351_351,LV · 351,loop,Placed,2187783,371708,0.4,0.0,,main,2,2,2,True,True,142
+S351,s352_352,LV · 352,loop,Placed,2187734,371975,11.3,11.3,,main,1,2,2,True,True,142
+S352,s353_353,LV · 353,loop,Placed,2188106,372416,0.4,0.0,,main,2,2,2,True,True,142
+S353,s354_354,LV · 354,loop,Placed,2187683,371370,0.5,0.0,,main,2,2,2,False,False,65
+S354,s355_355,LV · 355,loop,Placed,2188022,371204,8.4,8.0,,main,1,2,2,False,False,0
+S355,s356_356,LV · 356,loop,Placed,2188419,371200,7.7,8.0,,main,1,2,2,False,False,0
+S356,s357_357,LV · 357,loop,Placed,2189189,371138,0.4,0.0,,main,2,2,2,False,False,2
+S357,s358_358,LV · 358,loop,Placed,2187855,372450,0.6,0.0,,main,1,2,2,True,True,142
+S358,s359_359,LV · 359,loop,Placed,2188287,372494,0.2,0.0,,main,2,2,2,True,True,142
+S359,s360_360,LV · 360,loop,Placed,2188839,370631,11.5,11.3,,main,2,2,2,False,False,2
+S360,s361_361,LV · 361,loop,Placed,2188979,370868,0.6,0.0,,main,2,2,2,False,False,2
+S361,s362_362,LV · 362,loop,Placed,2189286,370892,0.4,0.0,,main,1,2,2,False,False,2
+S362,s363_363,LV · 363,loop,Placed,2189161,373007,0.4,0.0,,main,2,2,2,True,True,142
+S363,s364_364,LV · 364,loop,Placed,2189803,373165,0.6,0.0,,main,1,2,2,True,True,142
+S364,s365_365,LV · 365,loop,Placed,2190445,373324,0.5,0.0,,main,1,2,2,True,True,142
+S365,s366_366,LV · 366,loop,Placed,2190753,373411,23.8,24.0,,main,2,2,2,True,True,142
+S366,s367_367,LV · 367,loop,Placed,2190195,370685,46.8,0.0,,main,2,2,2,False,False,3
+S367,s368_368,LV · 368,loop,Placed,2189548,359389,15.8,16.0,,main,1,2,2,False,False,19
+S368,s369_369,LV · 369,loop,Placed,2190823,370270,0.6,0.0,,main,1,2,2,False,False,2
+S369,s370_370,LV · 370,loop,Placed,2190181,372627,0.7,0.0,,main,1,2,2,True,True,142
+S370,s371_371,LV · 371,loop,Placed,2189681,372743,0.5,0.0,,main,1,2,2,True,True,142
+S371,s372_372,LV · 372,loop,Placed,2189107,372815,8.1,8.0,,main,1,2,2,True,True,142
+S372,s373_373,LV · 373,loop,Placed,2191547,369758,8.0,8.0,,main,2,2,2,False,False,2
+S373,s374_374,LV · 374,loop,Placed,2191821,369436,0.4,0.0,,main,2,2,2,False,False,1
+S374,s375_375,LV · 375,loop,Placed,2192244,369340,7.7,8.0,,main,1,2,2,False,False,1
+S375,s376_376,LV · 376,loop,Placed,2191946,374303,0.2,0.0,,main,2,2,2,True,True,142
+S376,s377_377,LV · 377,loop,Placed,2191625,374089,0.5,0.0,,main,1,2,2,True,True,142
+S377,s378_378,LV · 378,loop,Placed,2191252,373934,7.5,8.0,,main,1,2,2,True,True,142
+S378,s379_379,LV · 379,loop,Placed,2192345,375176,0.5,0.0,,main,1,2,2,True,True,142
+S379,s380_380,LV · 380,loop,Placed,2191868,372483,0.5,0.0,,main,1,2,2,True,True,142
+S380,s381_381,LV · 381,loop,Placed,2193785,368318,7.5,8.0,,main,1,2,2,False,False,1
+S381,s382_382,LV · 382,loop,Placed,2193467,368681,0.4,0.0,,main,2,2,2,False,False,2
+S382,s383_383,LV · 383,loop,Placed,2193020,368873,0.6,0.0,,main,1,2,2,False,False,1
+S383,s384_384,LV · 384,loop,Placed,2193889,376707,11.5,11.3,,main,1,2,2,True,True,142
+S384,s385_385,LV · 385,loop,Placed,2193464,376414,8.4,8.0,,main,1,2,2,True,True,142
+S385,s386_386,LV · 386,loop,Placed,2192912,376139,8.5,8.0,,main,1,2,2,True,True,142
+S386,s387_387,LV · 387,loop,Placed,2193810,372557,0.5,0.0,,main,1,2,2,True,True,142
+S387,s388_388,LV · 388,loop,Placed,2194943,377740,8.3,8.0,,main,1,2,2,True,True,142
+S388,s389_389,LV · 389,loop,Placed,2194623,377398,0.1,0.0,,main,2,2,2,True,True,142
+S389,s390_390,LV · 390,loop,Placed,2195785,379823,0.5,0.0,,main,2,3,3,True,True,143
+S390,s391_391,LV · 391,loop,Placed,2195480,380014,0.5,0.0,,main,2,3,3,False,False,3
+S391,s392_392,LV · 392,loop,Placed,2195168,379922,0.3,0.0,,main,1,2,2,False,False,3
+S392,s393_393,LV · 393,loop,Placed,2194886,379693,0.2,0.0,,main,1,2,2,False,False,3
+S393,s394_394,LV · 394,loop,Placed,2194600,379494,0.6,0.0,,main,1,2,2,False,False,3
+S394,s395_395,LV · 395,loop,Placed,2194247,379404,0.5,0.0,,main,1,2,2,False,False,3
+S395,s396_396,LV · 396,loop,Placed,2193532,379283,0.4,0.0,,main,1,2,2,False,False,3
+S396,s397_397,LV · 397,loop,Placed,2192809,379201,7.8,8.0,,main,1,2,2,False,False,3
+S397,s398_398,LV · 398,loop,Placed,2192088,379167,0.2,0.0,,main,1,2,2,False,False,3
+S398,s399_399,LV · 399,loop,Placed,2191348,379116,18.1,17.9,,main,1,2,2,False,False,3
+S399,s400_400,LV · 400,loop,Placed,2195640,379685,7.6,8.0,,main,1,2,2,True,True,142
+S400,s401_401,LV · 401,loop,Placed,2195479,379357,0.6,0.0,,main,1,2,2,True,True,142
+S401,s402_402,LV · 402,loop,Placed,2195549,380173,7.7,8.0,,main,1,2,2,False,False,2
+S402,s403_403,LV · 403,loop,Placed,2195658,380373,0.4,0.0,,main,1,2,2,False,False,2
+S403,s404_404,LV · 404,loop,Placed,2195686,380601,7.5,8.0,,main,1,2,2,False,False,2
+S404,s405_405,LV · 405,loop,Placed,2195593,380857,0.3,0.0,,main,1,2,2,False,False,2
+S405,s406_406,LV · 406,loop,Placed,2195579,381132,0.5,0.0,,main,1,2,2,False,False,2
+S406,s407_407,LV · 407,loop,Placed,2195989,379761,0.3,0.0,,main,2,2,2,False,False,1
+S407,s408_408,LV · 408,loop,Placed,2196270,379619,108.3,28.8,,main,2,2,2,False,False,5
+S408,s409_409,LV · 409,loop,Placed,2196810,378948,0.4,0.0,,main,1,2,2,False,False,5
+S409,s410_410,LV · 410,loop,Placed,2197001,379310,0.3,0.0,,main,1,2,2,False,False,5
+S410,s411_411,LV · 411,loop,Placed,2197474,379466,0.3,0.0,,main,1,2,2,False,False,5
+S411,s412_412,LV · 412,loop,Placed,2196368,366869,0.4,0.0,,main,1,2,2,False,False,2
+S412,s413_413,LV · 413,loop,Placed,2195898,367131,11.3,11.3,,main,1,2,2,False,False,2
+S413,s414_414,LV · 414,loop,Placed,2195352,367351,0.3,0.0,,main,1,2,2,False,False,2
+S414,s415_415,LV · 415,loop,Placed,2194930,367515,15.9,16.0,,main,1,2,2,False,False,2
+S415,s416_416,LV · 416,loop,Placed,2194488,367587,15.6,16.0,,main,1,2,2,False,False,2
+S416,s417_417,LV · 417,loop,Placed,2194118,367622,0.3,0.0,,main,1,2,2,False,False,2
+S417,s418_418,LV · 418,loop,Placed,2197388,378374,0.4,0.0,,main,1,2,2,False,False,4
+S418,s419_419,LV · 419,loop,Placed,2197687,378135,0.6,0.0,,main,1,2,2,False,False,4
+S419,s420_420,LV · 420,loop,Placed,2197987,377895,0.4,0.0,,main,1,2,2,False,False,4
+S420,s421_421,LV · 421,loop,Placed,2196620,372490,8.3,8.0,,main,1,2,2,True,True,142
+S421,s422_422,LV · 422,loop,Placed,2195988,372672,0.6,0.0,,main,1,2,2,True,True,142
+S422,s423_423,LV · 423,loop,Placed,2195335,372691,0.5,0.0,,main,1,2,2,True,True,142
+S423,s424_424,LV · 424,loop,Placed,2199050,379265,0.6,0.0,,main,1,2,2,False,False,5
+S424,s425_425,LV · 425,loop,Placed,2199599,379226,0.0,0.0,,main,1,2,2,False,False,5
+S425,s426_426,LV · 426,loop,Placed,2200149,379229,0.4,0.0,,main,1,2,2,False,False,5
+S426,s427_427,LV · 427,loop,Placed,2200698,379240,8.4,8.0,,main,1,2,2,False,False,5
+S427,s428_428,LV · 428,loop,Placed,2201246,379307,0.3,0.0,,main,1,2,2,False,False,5
+S428,s429_429,LV · 429,loop,Placed,2201795,379285,0.0,0.0,,main,1,2,2,False,False,5
+S429,s430_430,LV · 430,loop,Placed,2202337,379321,8.0,8.0,,main,1,2,2,False,False,5
+S430,s431_431,LV · 431,loop,Placed,2198217,365748,0.5,0.0,,main,2,2,2,False,False,7
+S431,s432_432,LV · 432,loop,Placed,2197920,366251,0.3,0.0,,main,2,2,2,False,False,2
+S432,s433_433,LV · 433,loop,Placed,2197434,366556,8.2,8.0,,main,1,2,2,False,False,2
+S433,s434_434,LV · 434,loop,Placed,2197958,372304,0.3,0.0,,main,1,2,2,True,True,142
+S434,s435_435,LV · 435,loop,Placed,2199485,376933,7.5,8.0,,main,1,2,2,False,False,4
+S435,s436_436,LV · 436,loop,Placed,2198890,377269,0.3,0.0,,main,1,2,2,False,False,4
+S436,s437_437,LV · 437,loop,Placed,2199640,372345,0.5,0.0,,main,1,2,2,True,True,142
+S437,s438_438,LV · 438,loop,Placed,2201808,363148,0.3,0.0,,main,1,2,2,False,False,4
+S438,s439_439,LV · 439,loop,Placed,2201341,375709,11.1,11.3,,main,1,2,2,False,False,4
+S439,s440_440,LV · 440,loop,Placed,2200915,376003,0.3,0.0,,main,1,2,2,False,False,4
+S440,s441_441,LV · 441,loop,Placed,2200481,376288,0.5,0.0,,main,1,2,2,False,False,4
+S441,s442_442,LV · 442,loop,Placed,2202327,375130,8.1,8.0,,main,2,2,2,False,False,4
+S442,s443_443,LV · 443,loop,Placed,2202697,374636,0.3,0.0,,main,2,2,2,False,False,0
+S443,s444_444,LV · 444,loop,Placed,2202999,374547,10.7,11.3,,main,2,2,2,False,False,0
+S444,s445_445,LV · 445,loop,Placed,2203232,374330,7.6,8.0,,main,2,2,2,False,False,1
+S445,s446_446,LV · 446,loop,Placed,2202322,372437,0.4,0.0,,main,1,2,2,True,True,142
+S446,s447_447,LV · 447,loop,Placed,2201790,372348,7.8,8.0,,main,1,2,2,True,True,142
+S447,s448_448,LV · 448,loop,Placed,2201249,372351,0.2,0.0,,main,1,2,2,True,True,142
+S448,s449_449,LV · 449,loop,Placed,2204027,373691,0.4,0.0,,main,2,2,2,False,False,1
+S449,s450_450,LV · 450,loop,Placed,2204264,373387,7.8,8.0,,main,2,2,2,False,False,1
+S450,s451_451,LV · 451,loop,Placed,2205508,371833,7.6,8.0,,main,1,2,2,False,False,5
+S451,s452_452,LV · 452,loop,Placed,2204245,372734,17.9,17.9,,main,1,2,2,True,True,142
+S452,s453_453,LV · 453,loop,Placed,2203606,372679,0.4,0.0,,main,1,2,2,True,True,142
+S453,s454_454,LV · 454,loop,Placed,2204909,372569,139.8,11.3,,main,1,2,2,True,True,142
+S454,s455_455,LV · 455,loop,Placed,2204890,372382,99.2,0.0,,main,1,2,2,True,True,142
+S455,s456_456,LV · 456,loop,Placed,2205905,372698,0.3,0.0,,main,1,2,2,True,True,142
+S456,s457_457,LV · 457,loop,Placed,2206465,371141,8.1,8.0,,main,1,2,2,False,False,5
+S457,s458_458,LV · 458,loop,Placed,2207548,370509,0.3,0.0,,main,1,2,2,False,False,5
+S458,s459_459,LV · 459,loop,Placed,2206822,379639,7.5,8.0,,main,1,2,2,False,False,5
+S459,s460_460,LV · 460,loop,Placed,2206275,379525,0.3,0.0,,main,1,2,2,False,False,5
+S460,s461_461,LV · 461,loop,Placed,2205700,379505,11.1,11.3,,main,1,2,2,False,False,5
+S461,s462_462,LV · 462,loop,Placed,2205141,379454,0.1,0.0,,main,1,2,2,False,False,5
+S462,s463_463,LV · 463,loop,Placed,2204574,379453,0.1,0.0,,main,1,2,2,False,False,5
+S463,s464_464,LV · 464,loop,Placed,2204007,379427,0.4,0.0,,main,1,2,2,False,False,5
+S464,s465_465,LV · 465,loop,Placed,2203270,379438,0.4,0.0,,main,1,2,2,False,False,5
+S465,s466_466,LV · 466,loop,Placed,2207845,380072,0.5,0.0,,main,1,2,2,False,False,5
+S466,s467_467,LV · 467,loop,Placed,2208549,369802,7.6,8.0,,main,1,2,2,False,False,5
+S467,s468_468,LV · 468,loop,Placed,2208717,372643,7.7,8.0,,main,1,2,2,True,True,142
+S468,s469_469,LV · 469,loop,Placed,2208139,372606,0.4,0.0,,main,1,2,2,True,True,142
+S469,s470_470,LV · 470,loop,Placed,2209241,369303,0.2,0.0,,main,2,2,2,False,False,5
+S470,s471_471,LV · 471,loop,Placed,2210182,373071,0.5,0.0,,main,2,2,2,True,True,142
+S471,s472_472,LV · 472,loop,Placed,2209946,372824,0.6,0.0,,main,2,2,2,True,True,142
+S472,s473_473,LV · 473,loop,Placed,2211177,373523,0.3,0.0,,main,1,2,2,True,True,142
+S473,s474_474,LV · 474,loop,Placed,2210888,373253,0.4,0.0,,main,1,2,2,True,True,142
+S474,s475_475,LV · 475,loop,Placed,2213317,374133,0.2,0.0,,main,1,2,2,True,True,142
+S475,s1000001_1000001,Valga,station,Placed,2190726,358801,0.7,0.0,,main,2,2,2,False,False,18
+S476,s1000002_1000002,Viljandi,station,Pending,,,,,,main,0,0,1,False,False,0
+S477,s1000003_1000003,Olustvere,halt,Pending,,,,,,main,0,0,2,False,False,0
+S478,s1000004_1000004,Sürgavere,halt,Pending,,,,,,main,0,0,2,False,False,0
+S479,s1000005_1000005,Nelijärve,halt,Pending,,,,,,main,0,0,2,False,False,0
+S480,s1000006_1000006,Jäneda,halt,Pending,,,,,,main,0,0,2,False,False,0
+S481,s1000007_1000007,Kadrina,station,Pending,,,,,,main,0,0,2,False,False,0
+S482,s1000008_1000008,Kabala,station,Pending,,,,,,main,0,0,2,False,False,0
+S483,s1000009_1000009,Sonda,station,Pending,,,,,,main,0,0,2,False,False,0
+S484,s1000010_1000010,Kiviõli,station,Pending,,,,,,main,0,0,2,False,False,0
+S485,s1000011_1000011,Püssi,station,Pending,,,,,,main,0,0,2,False,False,0
+S486,s1000012_1000012,Kohtla-Nõmme,halt,Pending,,,,,,main,0,0,2,False,False,0
+S487,s1000013_1000013,Jõhvi,station,Pending,,,,,,main,0,0,3,False,False,0
+S488,s1000014_1000014,Oru,station,Pending,,,,,,main,0,0,2,False,False,0
+S489,s1000015_1000015,Vaivara,station,Placed,2209812,341007,0.7,0.0,,main,1,1,4,False,False,0
+S490,s1000016_1000016,Kirsi,halt,Placed,2198145,352326,51.2,0.0,,main,1,1,2,False,False,1
+S491,s1000017_1000017,Ropka,station,Placed,2197131,352788,0.3,0.0,,main,2,2,2,False,False,17
+S492,s1000018_1000018,Nõo,station,Placed,2196106,353166,7.9,8.0,,main,2,2,2,False,False,17
+S493,s1000019_1000019,Tõravere,halt,Placed,2195491,353398,0.8,0.0,,main,2,2,2,False,False,17
+S494,s1000020_1000020,Peedu,halt,Placed,2195120,353645,7.6,8.0,,main,2,2,2,False,False,17
+S495,s1000021_1000021,Palupera,station,Placed,2193755,354881,0.4,0.0,,main,2,2,2,False,False,17
+S496,s1000022_1000022,Mägiste,halt,Placed,2192705,356177,0.7,0.0,,main,2,2,2,False,False,17
+S497,s1000023_1000023,Keeni,station,Placed,2192796,356882,3.1,0.0,,main,2,2,2,False,False,17
+S498,s1000024_1000024,Sangaste,station,Placed,2192236,357807,0.9,0.0,,main,2,2,2,False,False,17
+S499,s1000025_1000025,Ülenurme,halt,Planned,2198165,352842,,,planned,main,0,0,2,False,False,0
+S500,s1000026_1000026,Reola,station,Planned,2198705,353270,,,planned,main,0,0,2,False,False,0
+S501,s1000027_1000027,Uhti,halt,Planned,2198250,353077,,,planned,main,0,0,2,False,False,0
+S502,s1000028_1000028,Vana-Kuuste,halt,Planned,2198879,353454,,,planned,main,0,0,2,False,False,0
+S503,s1000029_1000029,Rebase,halt,Pending,,,,,,main,0,0,2,False,False,0
+S504,s1000030_1000030,Valgemetsa,halt,Pending,,,,,,main,0,0,2,False,False,0
+S505,s1000031_1000031,Kiidjärve,halt,Pending,,,,,,main,0,0,2,False,False,0
+S506,s1000032_1000032,Taevaskoja,halt,Pending,,,,,,main,0,0,2,False,False,0
+S507,s1000033_1000033,Põlva,station,Pending,,,,,,main,0,0,2,False,False,0
+S508,s1000034_1000034,Holvandi,halt,Pending,,,,,,main,0,0,2,False,False,0
+S509,s1000035_1000035,Kärkna,station,Planned,2197471,351197,,,planned,main,0,0,2,False,False,0
+S510,s1000036_1000036,Tabivere,station,Pending,,,,,,main,0,0,2,False,False,0
+S511,s1000037_1000037,Ruusa,halt,Pending,,,,,,main,0,0,2,False,False,0
+S512,s1000038_1000038,Veriora,station,Pending,,,,,,main,0,0,2,False,False,0
+S513,s1000039_1000039,Ilumetsa,halt,Pending,,,,,,main,0,0,2,False,False,0
+S514,s1000040_1000040,Orava,station,Pending,,,,,,main,0,0,2,False,False,0
+S515,s1000041_1000041,Piusa,station,Pending,,,,,,main,0,0,2,False,False,0
+S516,s1000042_1000042,Vägeva,station,Pending,,,,,,main,0,0,2,False,False,0
+S517,s1000043_1000043,Rakke,station,Pending,,,,,,main,0,0,2,False,False,0
+S518,s1000044_1000044,Tamsalu,station,Pending,,,,,,main,0,0,2,False,False,0
+S519,s1000045_1000045,Ollepa,halt,Pending,,,,,,main,0,0,2,False,False,0
+S520,s1000046_1000046,Kärevere,halt,Pending,,,,,,main,0,0,2,False,False,0
+S521,s1000047_1000047,Taikse,halt,Pending,,,,,,main,0,0,2,False,False,0
+S522,s1000048_1000048,Turba,halt,Pending,,,,,,main,0,0,1,False,False,0
+S523,s1000049_1000049,Valdeku,halt,Planned,2175877,341023,,,planned,main,0,0,2,False,False,0
+S524,s1000050_1000050,Põllküla,halt,Pending,,,,,,main,0,0,2,False,False,0
+S525,s1000051_1000051,Niitvälja,halt,Pending,,,,,,main,0,0,2,False,False,0
+S526,s1000052_1000052,Männiku,halt,Planned,2175676,341389,,,planned,main,0,0,2,False,False,0
+S527,s1000053_1000053,Laoküla,halt,Pending,,,,,,main,0,0,2,False,False,0
+S528,s1000054_1000054,Lohu,halt,Pending,,,,,,main,0,0,2,False,False,0
+S529,s1000055_1000055,Laitse,halt,Pending,,,,,,main,0,0,2,False,False,0
+S530,s1000056_1000056,Kulna,halt,Pending,,,,,,main,0,0,2,False,False,0
+S531,s1000057_1000057,Kloogaranna,halt,Pending,,,,,,main,0,0,1,False,False,0
+S532,s1000058_1000058,Klooga-Aedlinn,halt,Pending,,,,,,main,0,0,2,False,False,0
+S533,s1000059_1000059,Kibuna,halt,Pending,,,,,,main,0,0,2,False,False,0
+S534,s1000060_1000060,Hagudi,halt,Pending,,,,,,main,0,0,2,False,False,0
+S535,s1000061_1000061,Jaanika,halt,Pending,,,,,,main,0,0,2,False,False,0
+S536,s1000062_1000062,Keava,halt,Pending,,,,,,main,0,0,2,False,False,0
+S537,s1000063_1000063,Vilivere,halt,Pending,,,,,,main,0,0,2,False,False,0
+S538,s1000064_1000064,Roobuka,halt,Pending,,,,,,main,0,0,2,False,False,0
+S539,s1000065_1000065,Kasemetsa,halt,Pending,,,,,,main,0,0,2,False,False,0
+S540,s1000066_1000066,Käru,halt,Pending,,,,,,main,0,0,2,False,False,0
+S541,s1000067_1000067,Sõmerpalu,station,Pending,,,,,,main,0,0,2,False,False,0
+S542,s1000068_1000068,Võhma,station,Pending,,,,,,main,0,0,2,False,False,0
+S543,s1000069_1000069,Valingu,halt,Pending,,,,,,main,0,0,2,False,False,0
+S544,s1000070_1000070,Hiiu,halt,Planned,2175350,340894,,,planned,main,0,0,2,False,False,0
+S545,s1000071_1000071,Nõmme,halt,Planned,2175524,340861,,,planned,main,0,0,2,False,False,0
+S546,s1000072_1000072,Lilleküla,halt,Placed,2175960,340422,14.2,0.0,,main,1,3,3,False,False,6
+S547,s1000073_1000073,Tondi,halt,Placed,2176041,340593,11.7,0.0,,main,1,2,2,False,False,4
+S548,s1000074_1000074,Ülemiste,station,Planned,2176718,340444,,,planned,main,0,0,2,False,False,0
+S549,s1000075_1000075,Lagedi,station,Planned,2178247,340726,,,planned,main,0,0,3,False,False,0
+S550,s1000076_1000076,Kivimäe,halt,Planned,2175176,340962,,,planned,main,0,0,2,False,False,0
+S551,s1000077_1000077,Pääsküla,station,Planned,2175002,341051,,,planned,main,0,0,2,False,False,0
+S552,s1000078_1000078,Laagri,halt,Pending,,,,,,main,0,0,2,False,False,0
+S553,s1000079_1000079,Saue,halt,Pending,,,,,,main,0,0,2,False,False,0
+S554,s1000080_1000080,Lahinguvälja,halt,Pending,,,,,,main,0,0,2,False,False,0
+S555,s1000081_1000081,Keila,station,Pending,,,,,,main,0,0,3,False,False,0
+S556,s1000082_1000082,Riisipere,station,Pending,,,,,,main,0,0,2,False,False,0
+S557,s1000083_1000083,Paldiski,station,Pending,,,,,,main,0,0,1,False,False,0
+S558,s1000084_1000084,Aegviidu,station,Pending,,,,,,main,0,0,2,False,False,0
+S559,s1000085_1000085,Padula,halt,Pending,,,,,,main,0,0,2,False,False,0
+S560,s1000086_1000086,Parila,halt,Pending,,,,,,main,0,0,2,False,False,0
+S561,s1000087_1000087,Raasiku,station,Pending,,,,,,main,0,0,2,False,False,0
+S562,s1000088_1000088,Aruküla,station,Pending,,,,,,main,0,0,2,False,False,0
+S563,s1000089_1000089,Kulli,halt,Planned,2179041,340890,,,planned,main,0,0,2,False,False,0
+S564,s1000090_1000090,Mustjõe,halt,Pending,,,,,,main,0,0,2,False,False,0
+S565,s1000091_1000091,Kehra,station,Pending,,,,,,main,0,0,2,False,False,0
+S566,s1000092_1000092,Saku,halt,Planned,2175398,341811,,,planned,main,0,0,2,False,False,0
+S567,s1000093_1000093,Narva,station,Pending,,,,,,main,0,0,1,False,False,0
+S568,s1000094_1000094,Kitseküla,halt,Placed,2176127,340472,26.8,8.0,,main,1,2,3,False,False,4
+S569,s1000095_1000095,Vesse,halt,Planned,2177066,340457,,,planned,main,0,0,2,False,False,0
+S570,s1000096_1000096,Tallinn,station,Placed,2176060,340261,0.5,0.0,,main,1,2,2,False,False,6
+S571,s1000097_1000097,Rahumäe,halt,Planned,2175698,340833,,,planned,main,0,0,2,False,False,0
+S572,s1000098_1000098,Urda,halt,Pending,,,,,,main,0,0,2,False,False,0
+S573,s1000099_1000099,Järve,halt,Placed,2175885,340688,50.8,0.0,,main,1,1,2,False,False,4
+S574,s1000100_1000100,Rapla,station,Pending,,,,,,main,0,0,2,False,False,0
+S575,s1000101_1000101,Klooga,station,Pending,,,,,,main,0,0,3,False,False,0
+S576,s1000102_1000102,Kohila,station,Pending,,,,,,main,0,0,2,False,False,0
+S577,s1000103_1000103,Lelle,station,Pending,,,,,,main,0,0,3,False,False,0
+S578,s1000104_1000104,Elva,station,Placed,2194837,353785,1.7,0.0,,main,2,2,2,False,False,17
+S579,s1000105_1000105,Tartu,station,Placed,2197973,352140,26.1,8.0,,main,1,2,3,False,False,18
+S580,s1000106_1000106,Koidula,station,Pending,,,,,,main,0,0,2,False,False,0
+S581,s1000107_1000107,Lehtse,halt,Pending,,,,,,main,0,0,2,False,False,0
+S582,s1000108_1000108,Tapa,station,Pending,,,,,,main,0,0,3,False,False,0
+S583,s1000109_1000109,Pedja,station,Pending,,,,,,main,0,0,2,False,False,0
+S584,s1000110_1000110,Jõgeva,station,Pending,,,,,,main,0,0,2,False,False,0
+S585,s1000111_1000111,Kaarepere,station,Pending,,,,,,main,0,0,2,False,False,0
+S586,s1000112_1000112,Kiltsi,station,Pending,,,,,,main,0,0,2,False,False,0
+S587,s1000113_1000113,Aardla,halt,Placed,2198037,352310,50.4,0.0,,main,1,2,2,False,False,17
+S588,s1000114_1000114,Puka,station,Placed,2192795,355680,7.7,8.0,,main,1,2,2,False,False,17
+S589,s1000115_1000115,Vastse-Kuuste,station,Pending,,,,,,main,0,0,2,False,False,0
+S590,s1000116_1000116,Vasalemma,station,Pending,,,,,,main,0,0,2,False,False,0
+S591,s1000117_1000117,Rakvere,station,Pending,,,,,,main,0,0,2,False,False,0
+S592,s1000118_1000118,Türi,station,Pending,,,,,,main,0,0,2,False,False,0
+S593,s1000119_1000119,Kiisa,station,Pending,,,,,,main,0,0,2,False,False,0
+S594,s1000120_1000120,Liiva,station,Planned,2175928,340849,,,planned,main,0,0,2,False,False,0
+S595,s1000121_1000121,Tallinn-Väike,station,Placed,2176170,340619,54.7,0.0,,main,1,1,2,False,False,4
+S596,s1000122_1000122,Pärnu,yard,Pending,,,,,,main,0,0,1,False,False,0
+S597,s1000123_1000123,Kopli kaubajaam,yard,Placed,2175889,340220,0.5,0.0,,main,1,2,2,False,False,6
+S598,s1000124_1000124,Ülemiste kaubajaam,yard,Planned,2176892,340441,,,planned,main,0,0,2,False,False,0
+S599,s1000125_1000125,Maardu,yard,Planned,2178421,340158,,,planned,main,0,0,2,False,False,0
+S600,s1000126_1000126,Muuga,yard,Planned,2178933,339698,,,planned,main,0,0,1,False,False,0
+S601,s1000127_1000127,Viivikonna,yard,Planned,2208582,341419,,,planned,main,0,0,2,False,False,0
+S602,s1000128_1000128,Ahtme,yard,Pending,,,,,,main,0,0,3,False,False,0
+S603,s1000129_1000129,Sirgala,yard,Planned,2209807,341705,,,planned,main,0,0,2,False,False,0
+S604,s1000130_1000130,Musta,yard,Pending,,,,,,main,0,0,1,False,False,0
+S605,s1000131_1000131,Kohtla-Järve,yard,Pending,,,,,,main,0,0,1,False,False,0
+S606,s1000132_1000132,Vaheküla,yard,Pending,,,,,,main,0,0,2,False,False,0
+S607,s1000133_1000133,Metsküla,yard,Pending,,,,,,main,0,0,2,False,False,0
+S608,s1000134_1000134,Sõtke,yard,Planned,2209205,341376,,,planned,main,0,0,3,False,False,0
+S609,s1000135_1000135,Raudi,yard,Pending,,,,,,main,0,0,1,False,False,0
+S610,s1000136_1000136,Antsla,yard,Placed,2196070,358208,0.3,0.0,,main,2,1,2,False,False,6
+S611,s1000137_1000137,Võru,yard,Pending,,,,,,main,0,0,2,False,False,0
+S612,s1000138_1000138,Auvere,yard,Pending,,,,,,main,0,0,2,False,False,0
+S613,s1000139_1000139,Soldina,yard,Pending,,,,,,main,0,0,2,False,False,0
+S614,s1000140_1000140,Kohtla,yard,Pending,,,,,,main,0,0,3,False,False,0
+S615,s1000141_1000141,EE · border 75048428,border,Pending,,,,,,main,0,0,1,False,False,0
+S616,s1000142_1000142,Valga · J,loop,Placed,2190931,358794,8.3,8.0,,main,1,3,3,False,False,19
+S617,s1000143_1000143,Koidula · J,loop,Pending,,,,,,main,0,0,3,False,False,0
+S618,s1000144_1000144,EE · 144,loop,Pending,,,,,,main,0,0,2,False,False,0
+S619,s1000145_1000145,EE · 145,loop,Pending,,,,,,main,0,0,2,False,False,0
+S620,s1000146_1000146,EE · 146,loop,Pending,,,,,,main,0,0,2,False,False,0
+S621,s1000147_1000147,EE · 147,loop,Pending,,,,,,main,0,0,2,False,False,0
+S622,s1000148_1000148,EE · 148,loop,Pending,,,,,,main,0,0,2,False,False,0
+S623,s1000149_1000149,EE · 149,loop,Planned,2177643,340501,,,planned,main,0,0,2,False,False,0
+S624,s1000150_1000150,EE · 150,loop,Pending,,,,,,main,0,0,2,False,False,0
+S625,s1000151_1000151,EE · 151,loop,Pending,,,,,,main,0,0,2,False,False,0
+S626,s1000152_1000152,EE · 152,loop,Planned,2178099,340552,,,planned,main,0,0,2,False,False,0
+S627,s1000153_1000153,EE · 153,loop,Planned,2178147,340346,,,planned,main,0,0,2,False,False,0
+S628,s1000154_1000154,EE · 154,loop,Planned,2178186,340172,,,planned,main,0,0,2,False,False,0
+S629,s1000155_1000155,EE · 155,loop,Planned,2178686,340142,,,planned,main,0,0,2,False,False,0
+S630,s1000156_1000156,EE · 156,loop,Placed,2178746,339955,11.8,11.3,,main,1,1,3,False,False,0
+S631,s1000157_1000157,EE · 157,loop,Planned,2178688,339794,,,planned,main,0,0,2,False,False,0
+S632,s1000158_1000158,EE · 158,loop,Pending,,,,,,main,0,0,2,False,False,0
+S633,s1000159_1000159,EE · 159,loop,Pending,,,,,,main,0,0,2,False,False,0
+S634,s1000160_1000160,EE · 160,loop,Pending,,,,,,main,0,0,2,False,False,0
+S635,s1000161_1000161,EE · 161,loop,Pending,,,,,,main,0,0,2,False,False,0
+S636,s1000162_1000162,EE · 162,loop,Pending,,,,,,main,0,0,2,False,False,0
+S637,s1000163_1000163,EE · 163,loop,Pending,,,,,,main,0,0,2,False,False,0
+S638,s1000164_1000164,EE · 164,loop,Pending,,,,,,main,0,0,2,False,False,0
+S639,s1000165_1000165,EE · 165,loop,Pending,,,,,,main,0,0,2,False,False,0
+S640,s1000166_1000166,EE · 166,loop,Pending,,,,,,main,0,0,2,False,False,0
+S641,s1000167_1000167,EE · 167,loop,Pending,,,,,,main,0,0,2,False,False,0
+S642,s1000168_1000168,EE · 168,loop,Pending,,,,,,main,0,0,2,False,False,0
+S643,s1000169_1000169,EE · 169,loop,Pending,,,,,,main,0,0,2,False,False,0
+S644,s1000170_1000170,EE · 170,loop,Pending,,,,,,main,0,0,2,False,False,0
+S645,s1000171_1000171,EE · 171,loop,Pending,,,,,,main,0,0,2,False,False,0
+S646,s1000172_1000172,EE · 172,loop,Pending,,,,,,main,0,0,2,False,False,0
+S647,s1000173_1000173,EE · 173,loop,Pending,,,,,,main,0,0,2,False,False,0
+S648,s1000174_1000174,EE · 174,loop,Pending,,,,,,main,0,0,2,False,False,0
+S649,s1000175_1000175,EE · 175,loop,Pending,,,,,,main,0,0,2,False,False,0
+S650,s1000176_1000176,EE · 176,loop,Pending,,,,,,main,0,0,2,False,False,0
+S651,s1000177_1000177,EE · 177,loop,Pending,,,,,,main,0,0,2,False,False,0
+S652,s1000178_1000178,EE · 178,loop,Pending,,,,,,main,0,0,2,False,False,0
+S653,s1000179_1000179,EE · 179,loop,Pending,,,,,,main,0,0,2,False,False,0
+S654,s1000180_1000180,EE · 180,loop,Pending,,,,,,main,0,0,2,False,False,0
+S655,s1000181_1000181,EE · 181,loop,Pending,,,,,,main,0,0,2,False,False,0
+S656,s1000182_1000182,EE · 182,loop,Pending,,,,,,main,0,0,2,False,False,0
+S657,s1000183_1000183,EE · 183,loop,Pending,,,,,,main,0,0,2,False,False,0
+S658,s1000184_1000184,EE · 184,loop,Pending,,,,,,main,0,0,2,False,False,0
+S659,s1000185_1000185,EE · 185,loop,Pending,,,,,,main,0,0,2,False,False,0
+S660,s1000186_1000186,EE · 186,loop,Placed,2191195,358575,8.0,8.0,,main,1,2,2,False,False,18
+S661,s1000187_1000187,EE · 187,loop,Placed,2191669,358336,0.4,0.0,,main,1,2,2,False,False,18
+S662,s1000188_1000188,EE · 188,loop,Placed,2191860,358036,28.8,28.8,,main,1,2,2,False,False,18
+S663,s1000189_1000189,EE · 189,loop,Placed,2191778,358693,18.1,17.9,,main,1,2,2,False,False,7
+S664,s1000190_1000190,EE · 190,loop,Placed,2192611,358643,0.4,0.0,,main,1,2,2,False,False,7
+S665,s1000191_1000191,EE · 191,loop,Placed,2193509,358554,7.6,8.0,,main,1,2,2,False,False,7
+S666,s1000192_1000192,EE · 192,loop,Placed,2194149,358459,0.3,0.0,,main,1,2,2,False,False,7
+S667,s1000193_1000193,EE · 193,loop,Placed,2194788,358430,11.7,11.3,,main,1,2,2,False,False,7
+S668,s1000194_1000194,EE · 194,loop,Placed,2195441,358365,0.4,0.0,,main,1,2,2,False,False,7
+S669,s1000195_1000195,EE · 195,loop,Pending,,,,,,main,0,0,2,False,False,0
+S670,s1000196_1000196,EE · 196,loop,Pending,,,,,,main,0,0,2,False,False,0
+S671,s1000197_1000197,EE · 197,loop,Pending,,,,,,main,0,0,2,False,False,0
+S672,s1000198_1000198,EE · 198,loop,Pending,,,,,,main,0,0,2,False,False,0
+S673,s1000199_1000199,EE · 199,loop,Pending,,,,,,main,0,0,2,False,False,0
+S674,s1000200_1000200,EE · 200,loop,Pending,,,,,,main,0,0,2,False,False,0
+S675,s1000201_1000201,EE · 201,loop,Pending,,,,,,main,0,0,2,False,False,0
+S676,s1000202_1000202,EE · 202,loop,Placed,2192669,356550,7.7,8.0,,main,1,2,2,False,False,18
+S677,s1000203_1000203,EE · 203,loop,Placed,2192533,357357,0.5,0.0,,main,1,2,2,False,False,18
+S678,s1000204_1000204,EE · 204,loop,Pending,,,,,,main,0,0,2,False,False,0
+S679,s1000205_1000205,EE · 205,loop,Pending,,,,,,main,0,0,2,False,False,0
+S680,s1000206_1000206,EE · 206,loop,Pending,,,,,,main,0,0,2,False,False,0
+S681,s1000207_1000207,EE · 207,loop,Placed,2193430,355176,7.7,8.0,,main,1,2,2,False,False,18
+S682,s1000208_1000208,EE · 208,loop,Placed,2193058,355449,0.6,0.0,,main,1,2,2,False,False,18
+S683,s1000209_1000209,EE · 209,loop,Pending,,,,,,main,0,0,2,False,False,0
+S684,s1000210_1000210,EE · 210,loop,Pending,,,,,,main,0,0,2,False,False,0
+S685,s1000211_1000211,EE · 211,loop,Pending,,,,,,main,0,0,2,False,False,0
+S686,s1000212_1000212,EE · 212,loop,Pending,,,,,,main,0,0,2,False,False,0
+S687,s1000213_1000213,EE · 213,loop,Pending,,,,,,main,0,0,2,False,False,0
+S688,s1000214_1000214,EE · 214,loop,Placed,2194610,354040,11.4,11.3,,main,1,2,2,False,False,18
+S689,s1000215_1000215,EE · 215,loop,Placed,2194304,354325,8.1,8.0,,main,1,2,2,False,False,18
+S690,s1000216_1000216,EE · 216,loop,Placed,2194029,354607,0.3,0.0,,main,1,2,2,False,False,18
+S691,s1000217_1000217,EE · 217,loop,Pending,,,,,,main,0,0,2,False,False,0
+S692,s1000218_1000218,EE · 218,loop,Pending,,,,,,main,0,0,2,False,False,0
+S693,s1000219_1000219,EE · 219,loop,Pending,,,,,,main,0,0,2,False,False,0
+S694,s1000220_1000220,EE · 220,loop,Pending,,,,,,main,0,0,2,False,False,0
+S695,s1000221_1000221,EE · 221,loop,Planned,2196804,358047,,,planned,main,0,0,2,False,False,0
+S696,s1000222_1000222,EE · 222,loop,Pending,,,,,,main,0,0,2,False,False,0
+S697,s1000223_1000223,EE · 223,loop,Pending,,,,,,main,0,0,2,False,False,0
+S698,s1000224_1000224,EE · 224,loop,Placed,2196637,353032,0.4,0.0,,main,1,2,2,False,False,18
+S699,s1000225_1000225,EE · 225,loop,Pending,,,,,,main,0,0,2,False,False,0
+S700,s1000226_1000226,EE · 226,loop,Pending,,,,,,main,0,0,2,False,False,0
+S701,s1000227_1000227,EE · 227,loop,Pending,,,,,,main,0,0,2,False,False,0
+S702,s1000228_1000228,EE · 228,loop,Pending,,,,,,main,0,0,2,False,False,0
+S703,s1000229_1000229,EE · 229,loop,Pending,,,,,,main,0,0,2,False,False,0
+S704,s1000230_1000230,EE · 230,loop,Pending,,,,,,main,0,0,2,False,False,0
+S705,s1000231_1000231,EE · 231,loop,Pending,,,,,,main,0,0,2,False,False,0
+S706,s1000232_1000232,EE · 232,loop,Planned,2197588,351710,,,planned,main,0,0,2,False,False,0
+S707,s1000233_1000233,EE · 233,loop,Planned,2197430,351472,,,planned,main,0,0,2,False,False,0
+S708,s1000234_1000234,EE · 234,loop,Placed,2197610,352558,7.9,8.0,,main,1,2,2,False,False,18
+S709,s1000235_1000235,EE · 235,loop,Planned,2198509,353134,,,planned,main,0,0,2,False,False,0
+S710,s1000236_1000236,EE · 236,loop,Pending,,,,,,main,0,0,2,False,False,0
+S711,s1000237_1000237,EE · 237,loop,Pending,,,,,,main,0,0,2,False,False,0
+S712,s1000238_1000238,EE · 238,loop,Pending,,,,,,main,0,0,2,False,False,0
+S713,s1000239_1000239,EE · 239,loop,Pending,,,,,,main,0,0,2,False,False,0
+S714,s1000240_1000240,EE · 240,loop,Pending,,,,,,main,0,0,2,False,False,0
+S715,s1000241_1000241,EE · 241,loop,Pending,,,,,,main,0,0,2,False,False,0
+S716,s1000242_1000242,EE · 242,loop,Pending,,,,,,main,0,0,2,False,False,0
+S717,s1000243_1000243,EE · 243,loop,Pending,,,,,,main,0,0,2,False,False,0
+S718,s1000244_1000244,EE · 244,loop,Pending,,,,,,main,0,0,2,False,False,0
+S719,s1000245_1000245,EE · 245,loop,Pending,,,,,,main,0,0,2,False,False,0
+S720,s1000246_1000246,EE · 246,loop,Pending,,,,,,main,0,0,2,False,False,0
+S721,s1000247_1000247,EE · 247,loop,Pending,,,,,,main,0,0,2,False,False,0
+S722,s1000248_1000248,EE · 248,loop,Pending,,,,,,main,0,0,2,False,False,0
+S723,s1000249_1000249,EE · 249,loop,Pending,,,,,,main,0,0,2,False,False,0
+S724,s1000250_1000250,EE · 250,loop,Pending,,,,,,main,0,0,2,False,False,0
+S725,s1000251_1000251,EE · 251,loop,Pending,,,,,,main,0,0,2,False,False,0
+S726,s1000252_1000252,EE · 252,loop,Pending,,,,,,main,0,0,2,False,False,0
+S727,s1000253_1000253,EE · 253,loop,Pending,,,,,,main,0,0,2,False,False,0
+S728,s1000254_1000254,EE · 254,loop,Pending,,,,,,main,0,0,2,False,False,0
+S729,s1000255_1000255,EE · 255,loop,Pending,,,,,,main,0,0,2,False,False,0
+S730,s1000256_1000256,EE · 256,loop,Pending,,,,,,main,0,0,2,False,False,0
+S731,s1000257_1000257,EE · 257,loop,Pending,,,,,,main,0,0,2,False,False,0
+S732,s1000258_1000258,EE · 258,loop,Pending,,,,,,main,0,0,2,False,False,0
+S733,s1000259_1000259,EE · 259,loop,Pending,,,,,,main,0,0,2,False,False,0
+S734,s1000260_1000260,EE · 260,loop,Pending,,,,,,main,0,0,2,False,False,0
+S735,s1000261_1000261,EE · 261,loop,Pending,,,,,,main,0,0,2,False,False,0
+S736,s1000262_1000262,EE · 262,loop,Pending,,,,,,main,0,0,2,False,False,0
+S737,s1000263_1000263,EE · 263,loop,Pending,,,,,,main,0,0,2,False,False,0
+S738,s1000264_1000264,EE · 264,loop,Planned,2209411,341646,,,planned,main,0,0,2,False,False,0
+S739,s1000265_1000265,EE · 265,loop,Planned,2208743,340910,,,planned,main,0,0,2,False,False,0
+S740,s1000266_1000266,EE · 266,loop,Pending,,,,,,main,0,0,2,False,False,0
+S741,s1000267_1000267,EE · 267,loop,Planned,2210281,341966,,,planned,main,0,0,2,False,False,0
+S742,s1000268_1000268,EE · 268,loop,Planned,2210106,341721,,,planned,main,0,0,2,False,False,0
+S743,s1000269_1000269,EE · 269,loop,Planned,2210711,341119,,,planned,main,0,0,2,False,False,0
+S744,s1000270_1000270,EE · 270,loop,Pending,,,,,,main,0,0,2,False,False,0
+S745,s1000271_1000271,EE · 271,loop,Pending,,,,,,main,0,0,2,False,False,0
+S746,s1500101_1500101,EE · Kopli F,loop,Placed,2175631,340037,0.5,0.0,,main,1,1,1,False,False,7
+S747,s1500201_1500201,EE · Vaivara F,loop,Placed,2209519,340725,0.6,0.0,,main,1,1,1,False,False,1
+S748,s1500301_1500301,EE · Maardu 1,loop,Placed,2177926,339728,0.4,0.0,,main,1,2,2,False,False,0
+S749,s1500302_1500302,EE · Maardu F,loop,Placed,2177087,339607,0.3,0.0,,main,1,1,1,False,False,0
+S750,s2000001_2000001,Turmantas,station,Placed,2195314,382006,103.8,8.0,,main,1,1,2,False,False,1
+S751,s2000002_2000002,Vinčai,station,Pending,,,,,,main,0,0,2,False,False,0
+S752,s2000003_2000003,Miškiniai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S753,s2000004_2000004,Mažeikiai,station,Placed,2149381,375078,0.5,0.0,,main,2,1,3,False,False,1
+S754,s2000005_2000005,Pailgis,station,Pending,,,,,,main,0,0,2,False,False,0
+S755,s2000006_2000006,Akmenė,station,Pending,,,,,,main,0,0,2,False,False,0
+S756,s2000007_2000007,Meškuičiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S757,s2000008_2000008,Šklėriai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S758,s2000009_2000009,Pamerkiai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S759,s2000010_2000010,Rūdiškės,station,Pending,,,,,,main,0,0,2,False,False,0
+S760,s2000011_2000011,Kalviai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S761,s2000012_2000012,Klepočiai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S762,s2000013_2000013,Būdviečiai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S763,s2000014_2000014,Mauručiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S764,s2000015_2000015,Viekšniai,station,Planned,2151390,375614,,,planned,main,0,0,2,False,False,0
+S765,s2000016_2000016,Gaižiūnai,station,Pending,,,,,,main,0,0,3,False,False,0
+S766,s2000017_2000017,Žeimena,halt,Pending,,,,,,main,0,0,2,False,False,0
+S767,s2000018_2000018,Elektrinių traukinių depas-1,halt,Planned,2183943,392965,,,planned,main,0,0,2,False,False,0
+S768,s2000019_2000019,Kėdainiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S769,s2000020_2000020,Radviliškis,station,Pending,,,,,,main,0,0,2,False,False,0
+S770,s2000021_2000021,Šiauliai,station,Pending,,,,,,main,0,0,2,False,False,0
+S771,s2000022_2000022,Pažeimenė,station,Pending,,,,,,main,0,0,2,False,False,0
+S772,s2000023_2000023,Stasylos,station,Pending,,,,,,main,0,0,2,False,False,0
+S773,s2000024_2000024,Kyviškės,station,Pending,,,,,,main,0,0,2,False,False,0
+S774,s2000025_2000025,Pavilnys,station,Placed,2182949,393260,8.4,8.0,,main,2,1,2,False,False,1
+S775,s2000026_2000026,Karčiupis,halt,Planned,2169498,390627,,,planned,main,0,0,2,False,False,0
+S776,s2000027_2000027,Kužiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S777,s2000028_2000028,Gudžiūnai,station,Pending,,,,,,main,0,0,2,False,False,0
+S778,s2000029_2000029,Juodšiliai,station,Planned,2181965,394363,,,planned,main,0,0,3,False,False,0
+S779,s2000030_2000030,Bygailiai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S780,s2000031_2000031,Jašiūnai,station,Pending,,,,,,main,0,0,2,False,False,0
+S781,s2000032_2000032,Dūkštas,station,Pending,,,,,,main,0,0,2,False,False,0
+S782,s2000033_2000033,Gerkonys,halt,Pending,,,,,,main,0,0,2,False,False,0
+S783,s2000034_2000034,Mankiškiai,halt,Pending,,,,,,main,0,0,3,False,False,0
+S784,s2000035_2000035,Zokniai,station,Pending,,,,,,main,0,0,2,False,False,0
+S785,s2000036_2000036,Pagiriai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S786,s2000037_2000037,Pamieris,halt,Pending,,,,,,main,0,0,2,False,False,0
+S787,s2000038_2000038,Tindžiuliai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S788,s2000039_2000039,Vilkaviškis,station,Pending,,,,,,main,0,0,2,False,False,0
+S789,s2000040_2000040,Kuršėnai,station,Pending,,,,,,main,0,0,2,False,False,0
+S790,s2000041_2000041,Anykščiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S791,s2000042_2000042,Bajoriškiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S792,s2000043_2000043,Baltamiškis,halt,Pending,,,,,,main,0,0,2,False,False,0
+S793,s2000044_2000044,Šeduva,halt,Pending,,,,,,main,0,0,2,False,False,0
+S794,s2000045_2000045,Pilviškiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S795,s2000046_2000046,Palemonas,station,Planned,2168546,390642,,,planned,main,0,0,3,False,False,0
+S796,s2000047_2000047,Pakretuonė,station,Pending,,,,,,main,0,0,2,False,False,0
+S797,s2000048_2000048,Pagėgiai,station,Pending,,,,,,main,0,0,3,False,False,0
+S798,s2000049_2000049,Skersabaliai,station,Pending,,,,,,main,0,0,2,False,False,0
+S799,s2000050_2000050,Kalvarija,station,Pending,,,,,,main,0,0,2,False,False,0
+S800,s2000051_2000051,Bebruliškė,halt,Pending,,,,,,main,0,0,2,False,False,0
+S801,s2000052_2000052,Marcinkonys,station,Pending,,,,,,main,0,0,1,False,False,0
+S802,s2000053_2000053,Žeimiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S803,s2000054_2000054,Rimkai,station,Pending,,,,,,main,0,0,2,False,False,0
+S804,s2000055_2000055,Sausiai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S805,s2000056_2000056,Vievis,station,Pending,,,,,,main,0,0,2,False,False,0
+S806,s2000057_2000057,Pavenčiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S807,s2000058_2000058,Vokė,halt,Pending,,,,,,main,0,0,2,False,False,0
+S808,s2000059_2000059,Lentvaris,station,Pending,,,,,,main,0,0,3,False,False,0
+S809,s2000060_2000060,Valkininkai,station,Pending,,,,,,main,0,0,2,False,False,0
+S810,s2000061_2000061,Matuizos,station,Pending,,,,,,main,0,0,2,False,False,0
+S811,s2000062_2000062,Varėna,station,Pending,,,,,,main,0,0,2,False,False,0
+S812,s2000063_2000063,Bagotoji,halt,Pending,,,,,,main,0,0,2,False,False,0
+S813,s2000064_2000064,Kybartai,station,Pending,,,,,,main,0,0,1,False,False,0
+S814,s2000065_2000065,Garliava,halt,Pending,,,,,,main,0,0,2,False,False,0
+S815,s2000066_2000066,Parudaminys,station,Pending,,,,,,main,0,0,2,False,False,0
+S816,s2000067_2000067,Terešiškės,station,Pending,,,,,,main,0,0,2,False,False,0
+S817,s2000068_2000068,Karsakiškis,halt,Pending,,,,,,main,0,0,2,False,False,0
+S818,s2000069_2000069,Labučiai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S819,s2000070_2000070,Radžiūnai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S820,s2000071_2000071,Gustonys,station,Pending,,,,,,main,0,0,2,False,False,0
+S821,s2000072_2000072,Sodai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S822,s2000073_2000073,Tarvainiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S823,s2000074_2000074,Lieplaukė,station,Pending,,,,,,main,0,0,2,False,False,0
+S824,s2000075_2000075,Šateikiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S825,s2000076_2000076,Kalotė,station,Pending,,,,,,main,0,0,2,False,False,0
+S826,s2000077_2000077,Lobiniai,station,Pending,,,,,,main,0,0,2,False,False,0
+S827,s2000078_2000078,Mickūnai,station,Pending,,,,,,main,0,0,2,False,False,0
+S828,s2000079_2000079,Kaišiadorys,station,Pending,,,,,,main,0,0,3,False,False,0
+S829,s2000080_2000080,Visaginas,station,Pending,,,,,,main,0,0,2,False,False,0
+S830,s2000081_2000081,Kukorai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S831,s2000082_2000082,Vilkyčiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S832,s2000083_2000083,Priekulė,halt,Pending,,,,,,main,0,0,2,False,False,0
+S833,s2000084_2000084,Marijampolė,station,Pending,,,,,,main,0,0,2,False,False,0
+S834,s2000085_2000085,Baisogala,halt,Pending,,,,,,main,0,0,2,False,False,0
+S835,s2000086_2000086,Dotnuva,station,Pending,,,,,,main,0,0,2,False,False,0
+S836,s2000087_2000087,Trakai,station,Pending,,,,,,main,0,0,1,False,False,0
+S837,s2000088_2000088,Tryškiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S838,s2000089_2000089,Kupiškis,station,Pending,,,,,,main,0,0,2,False,False,0
+S839,s2000090_2000090,Santaka,station,Pending,,,,,,main,0,0,2,False,False,0
+S840,s2000091_2000091,Rekstino miškas,station,Pending,,,,,,main,0,0,2,False,False,0
+S841,s2000092_2000092,Pagojė,station,Pending,,,,,,main,0,0,2,False,False,0
+S842,s2000093_2000093,Gimbogala,station,Pending,,,,,,main,0,0,2,False,False,0
+S843,s2000094_2000094,Senieji Trakai,station,Pending,,,,,,main,0,0,3,False,False,0
+S844,s2000095_2000095,Oro uostas,halt,Placed,2182087,393630,39.4,0.0,,main,2,1,2,False,False,0
+S845,s2000096_2000096,Švenčionėliai,station,Pending,,,,,,main,0,0,3,False,False,0
+S846,s2000097_2000097,Naujoji Vilnia,station,Planned,2183550,393139,,,planned,main,0,0,3,False,False,0
+S847,s2000098_2000098,Raudėnai,station,Pending,,,,,,main,0,0,2,False,False,0
+S848,s2000099_2000099,Kazlų Rūda,station,Pending,,,,,,main,0,0,3,False,False,0
+S849,s2000100_2000100,Alvitas,halt,Pending,,,,,,main,0,0,2,False,False,0
+S850,s2000101_2000101,Alksnėnai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S851,s2000102_2000102,Kariotiškės,halt,Pending,,,,,,main,0,0,2,False,False,0
+S852,s2000103_2000103,Lazdėnai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S853,s2000104_2000104,Žasliai,station,Pending,,,,,,main,0,0,2,False,False,0
+S854,s2000105_2000105,Pravieniškės,station,Pending,,,,,,main,0,0,2,False,False,0
+S855,s2000106_2000106,Paneriai,station,Pending,,,,,,main,0,0,3,False,False,0
+S856,s2000107_2000107,Pakenė,halt,Pending,,,,,,main,0,0,2,False,False,0
+S857,s2000108_2000108,Kena,station,Pending,,,,,,main,0,0,2,False,False,0
+S858,s2000109_2000109,Panevėžys,station,Pending,,,,,,main,0,0,2,False,False,0
+S859,s2000110_2000110,Papilė,station,Pending,,,,,,main,0,0,2,False,False,0
+S860,s2000111_2000111,Šeštokai,station,Pending,,,,,,main,0,0,3,False,False,0
+S861,s2000112_2000112,Mockava,station,Pending,,,,,,main,0,0,2,False,False,0
+S862,s2000113_2000113,Joniškis,station,Placed,2163403,375985,1.8,0.0,,main,2,1,2,True,True,141
+S863,s2000114_2000114,Zervynos,halt,Pending,,,,,,main,0,0,2,False,False,0
+S864,s2000115_2000115,Jonava,station,Pending,,,,,,main,0,0,2,False,False,0
+S865,s2000116_2000116,Troškūnai,station,Pending,,,,,,main,0,0,2,False,False,0
+S866,s2000117_2000117,Vašuokėnai,station,Pending,,,,,,main,0,0,2,False,False,0
+S867,s2000118_2000118,Surdegis,station,Pending,,,,,,main,0,0,2,False,False,0
+S868,s2000119_2000119,Raguvėlė,halt,Pending,,,,,,main,0,0,2,False,False,0
+S869,s2000120_2000120,Taruškos,station,Pending,,,,,,main,0,0,2,False,False,0
+S870,s2000121_2000121,Valčiūnai,station,Planned,2181906,394561,,,planned,main,0,0,2,False,False,0
+S871,s2000122_2000122,Vilnius,station,Placed,2182182,393359,13.6,8.0,,main,2,2,2,False,False,1
+S872,s2000123_2000123,Kaunas,station,Pending,,,,,,main,0,0,2,False,False,0
+S873,s2000124_2000124,Kretingalė,station,Pending,,,,,,main,0,0,2,False,False,0
+S874,s2000125_2000125,Bajorai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S875,s2000126_2000126,Kūlupėnai,station,Pending,,,,,,main,0,0,2,False,False,0
+S876,s2000127_2000127,Bezdonys,station,Pending,,,,,,main,0,0,2,False,False,0
+S877,s2000128_2000128,Pabradė,station,Pending,,,,,,main,0,0,2,False,False,0
+S878,s2000129_2000129,Kaugonys,halt,Pending,,,,,,main,0,0,2,False,False,0
+S879,s2000130_2000130,Pabališkiai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S880,s2000131_2000131,Jūrė,station,Pending,,,,,,main,0,0,2,False,False,0
+S881,s2000132_2000132,Rykantai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S882,s2000133_2000133,Voveriškiai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S883,s2000134_2000134,Tauragė,station,Pending,,,,,,main,0,0,2,False,False,0
+S884,s2000135_2000135,Durpynas,halt,Pending,,,,,,main,0,0,3,False,False,0
+S885,s2000136_2000136,Šilėnai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S886,s2000137_2000137,Kutiškiai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S887,s2000138_2000138,Viduklė,station,Pending,,,,,,main,0,0,2,False,False,0
+S888,s2000139_2000139,Tytuvėnai,station,Pending,,,,,,main,0,0,2,False,False,0
+S889,s2000140_2000140,Jonaitiškiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S890,s2000141_2000141,Lukšiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S891,s2000142_2000142,Žažumbris,station,Pending,,,,,,main,0,0,2,False,False,0
+S892,s2000143_2000143,Rubikiai,station,Pending,,,,,,main,0,0,1,False,False,0
+S893,s2000144_2000144,Kirtimai,halt,Planned,2182041,393804,,,planned,main,0,0,2,False,False,0
+S894,s2000145_2000145,Bičionys,station,Pending,,,,,,main,0,0,2,False,False,0
+S895,s2000146_2000146,Dituva,halt,Pending,,,,,,main,0,0,2,False,False,0
+S896,s2000147_2000147,Gružeikiai,halt,Pending,,,,,,main,0,0,2,False,False,0
+S897,s2000148_2000148,Telšiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S898,s2000149_2000149,Plungė,station,Pending,,,,,,main,0,0,2,False,False,0
+S899,s2000150_2000150,Šilutė,station,Pending,,,,,,main,0,0,2,False,False,0
+S900,s2000151_2000151,Giruliai,station,Pending,,,,,,main,0,0,2,False,False,0
+S901,s2000152_2000152,Elektrinių traukinių depas-2,halt,Planned,2184025,393141,,,planned,main,0,0,2,False,False,0
+S902,s2000153_2000153,Laba,halt,Pending,,,,,,main,0,0,2,False,False,0
+S903,s2000154_2000154,Ignalina,station,Pending,,,,,,main,0,0,2,False,False,0
+S904,s2000155_2000155,Gavys,halt,Pending,,,,,,LT/n9659279545,0,0,2,False,False,0
+S905,s2000156_2000156,Paplūdimys,halt,Pending,,,,,,LT/n9659279545,0,0,2,False,False,0
+S906,s2000157_2000157,Stovykla,halt,Pending,,,,,,LT/n9659279545,0,0,2,False,False,0
+S907,s2000158_2000158,Kretinga,station,Pending,,,,,,main,0,0,3,False,False,0
+S908,s2000159_2000159,Klaipėda,station,Pending,,,,,,main,0,0,2,False,False,0
+S909,s2000160_2000160,Dūseikiai,station,Pending,,,,,,main,0,0,2,False,False,0
+S910,s2000161_2000161,Rokiškis,station,Placed,2185646,379227,5.0,8.0,,main,2,1,2,False,False,2
+S911,s2000162_2000162,Kalnėnai,yard,Planned,2169871,389810,,,planned,main,0,0,2,False,False,0
+S912,s2000163_2000163,Linkaičiai,yard,Pending,,,,,,main,0,0,3,False,False,0
+S913,s2000164_2000164,Gubernija,yard,Pending,,,,,,main,0,0,2,False,False,0
+S914,s2000165_2000165,Darbėnai,yard,Pending,,,,,,main,0,0,2,False,False,0
+S915,s2000166_2000166,Pakruojis,yard,Placed,2165987,378942,8.1,8.0,,main,1,1,2,False,False,0
+S916,s2000167_2000167,Utena,yard,Placed,2185319,384680,0.2,0.0,,main,1,1,2,False,False,0
+S917,s2000168_2000168,Stoniškiai,yard,Pending,,,,,,main,0,0,2,False,False,0
+S918,s2000169_2000169,Vaidotai,yard,Planned,2181406,394205,,,planned,main,0,0,2,False,False,0
+S919,s2000170_2000170,Batakiai,yard,Pending,,,,,,main,0,0,2,False,False,0
+S920,s2000171_2000171,Skuodas,yard,Pending,,,,,,main,0,0,1,False,False,0
+S921,s2000172_2000172,Alytus,yard,Placed,2167653,396371,11.2,11.3,,main,1,1,2,False,False,0
+S922,s2000173_2000173,Bugeniai,yard,Pending,,,,,,main,0,0,1,False,False,0
+S923,s2000174_2000174,LT · border 135703446,border,Pending,,,,,,main,0,0,1,False,False,0
+S924,s2000175_2000175,LT · border 346373335,border,Pending,,,,,,main,0,0,1,False,False,0
+S925,s2000176_2000176,LT · border 766452373,border,Pending,,,,,,main,0,0,1,False,False,0
+S926,s2000177_2000177,LT · border 839791227,border,Pending,,,,,,main,0,0,1,False,False,0
+S927,s2000178_2000178,Kužiai · J,loop,Pending,,,,,,main,0,0,3,False,False,0
+S928,s2000179_2000179,Panevėžys · J,loop,Pending,,,,,,main,0,0,3,False,False,0
+S929,s2000180_2000180,Voveriškiai · J,loop,Pending,,,,,,main,0,0,3,False,False,0
+S930,s2000181_2000181,Vilnius · J,loop,Placed,2181975,393415,11.0,11.3,,main,1,2,3,False,False,3
+S931,s2000182_2000182,LT · 186,loop,Pending,,,,,,main,0,0,2,False,False,0
+S932,s2000183_2000183,LT · 187,loop,Pending,,,,,,main,0,0,2,False,False,0
+S933,s2000184_2000184,LT · 188,loop,Pending,,,,,,main,0,0,2,False,False,0
+S934,s2000185_2000185,LT · 189,loop,Pending,,,,,,main,0,0,2,False,False,0
+S935,s2000186_2000186,LT · 190,loop,Pending,,,,,,main,0,0,2,False,False,0
+S936,s2000187_2000187,LT · 191,loop,Pending,,,,,,main,0,0,2,False,False,0
+S937,s2000188_2000188,LT · 192,loop,Pending,,,,,,main,0,0,2,False,False,0
+S938,s2000189_2000189,LT · 193,loop,Pending,,,,,,main,0,0,2,False,False,0
+S939,s2000190_2000190,LT · 194,loop,Pending,,,,,,main,0,0,2,False,False,0
+S940,s2000191_2000191,LT · 195,loop,Pending,,,,,,main,0,0,2,False,False,0
+S941,s2000192_2000192,LT · 196,loop,Pending,,,,,,main,0,0,2,False,False,0
+S942,s2000193_2000193,LT · 197,loop,Pending,,,,,,main,0,0,2,False,False,0
+S943,s2000194_2000194,LT · 198,loop,Pending,,,,,,main,0,0,2,False,False,0
+S944,s2000195_2000195,LT · 199,loop,Pending,,,,,,main,0,0,2,False,False,0
+S945,s2000196_2000196,LT · 200,loop,Pending,,,,,,main,0,0,2,False,False,0
+S946,s2000197_2000197,LT · 201,loop,Pending,,,,,,main,0,0,2,False,False,0
+S947,s2000198_2000198,LT · 202,loop,Pending,,,,,,main,0,0,2,False,False,0
+S948,s2000199_2000199,LT · 203,loop,Pending,,,,,,main,0,0,2,False,False,0
+S949,s2000200_2000200,LT · 204,loop,Pending,,,,,,main,0,0,2,False,False,0
+S950,s2000201_2000201,LT · 205,loop,Pending,,,,,,main,0,0,2,False,False,0
+S951,s2000202_2000202,LT · 206,loop,Pending,,,,,,main,0,0,2,False,False,0
+S952,s2000203_2000203,LT · 207,loop,Pending,,,,,,main,0,0,2,False,False,0
+S953,s2000204_2000204,LT · 208,loop,Pending,,,,,,main,0,0,2,False,False,0
+S954,s2000205_2000205,LT · 209,loop,Pending,,,,,,main,0,0,2,False,False,0
+S955,s2000206_2000206,LT · 210,loop,Pending,,,,,,main,0,0,2,False,False,0
+S956,s2000207_2000207,LT · 211,loop,Pending,,,,,,main,0,0,2,False,False,0
+S957,s2000208_2000208,LT · 212,loop,Pending,,,,,,main,0,0,2,False,False,0
+S958,s2000209_2000209,LT · 213,loop,Pending,,,,,,main,0,0,2,False,False,0
+S959,s2000210_2000210,LT · 214,loop,Pending,,,,,,main,0,0,2,False,False,0
+S960,s2000211_2000211,LT · 215,loop,Pending,,,,,,main,0,0,2,False,False,0
+S961,s2000212_2000212,LT · 216,loop,Pending,,,,,,main,0,0,2,False,False,0
+S962,s2000213_2000213,LT · 217,loop,Pending,,,,,,main,0,0,2,False,False,0
+S963,s2000214_2000214,LT · 218,loop,Pending,,,,,,main,0,0,2,False,False,0
+S964,s2000215_2000215,LT · 219,loop,Pending,,,,,,main,0,0,2,False,False,0
+S965,s2000216_2000216,LT · 220,loop,Pending,,,,,,main,0,0,2,False,False,0
+S966,s2000217_2000217,LT · 221,loop,Pending,,,,,,main,0,0,2,False,False,0
+S967,s2000218_2000218,LT · 222,loop,Pending,,,,,,main,0,0,2,False,False,0
+S968,s2000219_2000219,LT · 223,loop,Pending,,,,,,main,0,0,2,False,False,0
+S969,s2000220_2000220,LT · 224,loop,Pending,,,,,,main,0,0,2,False,False,0
+S970,s2000221_2000221,LT · 225,loop,Planned,2148322,374788,,,planned,main,0,0,2,False,False,0
+S971,s2000222_2000222,LT · 226,loop,Planned,2148858,374902,,,planned,main,0,0,2,False,False,0
+S972,s2000223_2000223,LT · 227,loop,Pending,,,,,,main,0,0,2,False,False,0
+S973,s2000224_2000224,LT · 228,loop,Pending,,,,,,main,0,0,2,False,False,0
+S974,s2000225_2000225,LT · 229,loop,Pending,,,,,,main,0,0,2,False,False,0
+S975,s2000226_2000226,LT · 230,loop,Pending,,,,,,main,0,0,2,False,False,0
+S976,s2000227_2000227,LT · 231,loop,Pending,,,,,,main,0,0,2,False,False,0
+S977,s2000228_2000228,LT · 232,loop,Pending,,,,,,main,0,0,2,False,False,0
+S978,s2000229_2000229,LT · 233,loop,Pending,,,,,,main,0,0,2,False,False,0
+S979,s2000230_2000230,LT · 234,loop,Pending,,,,,,main,0,0,2,False,False,0
+S980,s2000231_2000231,LT · 235,loop,Pending,,,,,,main,0,0,2,False,False,0
+S981,s2000232_2000232,LT · 236,loop,Pending,,,,,,main,0,0,2,False,False,0
+S982,s2000233_2000233,LT · 237,loop,Planned,2150404,375311,,,planned,main,0,0,2,False,False,0
+S983,s2000234_2000234,LT · 238,loop,Planned,2150929,375360,,,planned,main,0,0,2,False,False,0
+S984,s2000235_2000235,LT · 239,loop,Pending,,,,,,main,0,0,2,False,False,0
+S985,s2000236_2000236,LT · 240,loop,Pending,,,,,,main,0,0,2,False,False,0
+S986,s2000237_2000237,LT · 241,loop,Pending,,,,,,main,0,0,2,False,False,0
+S987,s2000238_2000238,LT · 242,loop,Pending,,,,,,main,0,0,2,False,False,0
+S988,s2000239_2000239,LT · 243,loop,Pending,,,,,,main,0,0,2,False,False,0
+S989,s2000240_2000240,LT · 244,loop,Pending,,,,,,main,0,0,2,False,False,0
+S990,s2000241_2000241,LT · 245,loop,Planned,2151877,375820,,,planned,main,0,0,2,False,False,0
+S991,s2000242_2000242,LT · 246,loop,Pending,,,,,,main,0,0,2,False,False,0
+S992,s2000243_2000243,LT · 247,loop,Pending,,,,,,main,0,0,2,False,False,0
+S993,s2000244_2000244,LT · 248,loop,Pending,,,,,,main,0,0,2,False,False,0
+S994,s2000245_2000245,LT · 249,loop,Placed,2151704,374421,0.4,0.0,,main,1,2,2,False,False,2
+S995,s2000246_2000246,LT · 250,loop,Placed,2150926,374658,0.6,0.0,,main,1,2,2,False,False,2
+S996,s2000247_2000247,LT · 251,loop,Placed,2150160,374932,0.5,0.0,,main,1,2,2,False,False,2
+S997,s2000248_2000248,LT · 252,loop,Placed,2149782,375072,7.8,8.0,,main,1,2,2,False,False,2
+S998,s2000249_2000249,LT · 253,loop,Pending,,,,,,main,0,0,2,False,False,0
+S999,s2000250_2000250,LT · 254,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1000,s2000251_2000251,LT · 255,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1001,s2000252_2000252,LT · 256,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1002,s2000253_2000253,LT · 257,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1003,s2000254_2000254,LT · 258,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1004,s2000255_2000255,LT · 259,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1005,s2000256_2000256,LT · 260,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1006,s2000257_2000257,LT · 261,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1007,s2000258_2000258,LT · 262,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1008,s2000259_2000259,LT · 263,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1009,s2000260_2000260,LT · 264,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1010,s2000261_2000261,LT · 265,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1011,s2000262_2000262,LT · 266,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1012,s2000263_2000263,LT · 267,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1013,s2000264_2000264,LT · 268,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1014,s2000265_2000265,LT · 269,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1015,s2000266_2000266,LT · 270,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1016,s2000267_2000267,LT · 271,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1017,s2000268_2000268,LT · 272,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1018,s2000269_2000269,LT · 273,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1019,s2000270_2000270,LT · 274,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1020,s2000271_2000271,LT · 275,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1021,s2000272_2000272,LT · 276,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1022,s2000273_2000273,LT · 277,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1023,s2000274_2000274,LT · 278,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1024,s2000275_2000275,LT · 279,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1025,s2000276_2000276,LT · 280,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1026,s2000277_2000277,LT · 281,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1027,s2000278_2000278,LT · 282,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1028,s2000279_2000279,LT · 283,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1029,s2000280_2000280,LT · 284,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1030,s2000281_2000281,LT · 285,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1031,s2000282_2000282,LT · 286,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1032,s2000283_2000283,LT · 287,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1033,s2000284_2000284,LT · 288,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1034,s2000285_2000285,LT · 289,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1035,s2000286_2000286,LT · 290,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1036,s2000287_2000287,LT · 291,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1037,s2000288_2000288,LT · 292,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1038,s2000289_2000289,LT · 293,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1039,s2000290_2000290,LT · 294,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1040,s2000291_2000291,LT · 295,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1041,s2000292_2000292,LT · 296,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1042,s2000293_2000293,LT · 297,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1043,s2000294_2000294,LT · 298,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1044,s2000295_2000295,LT · 299,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1045,s2000296_2000296,LT · 300,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1046,s2000297_2000297,LT · 301,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1047,s2000298_2000298,LT · 302,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1048,s2000299_2000299,LT · 303,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1049,s2000300_2000300,LT · 304,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1050,s2000301_2000301,LT · 305,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1051,s2000302_2000302,LT · 306,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1052,s2000303_2000303,LT · 307,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1053,s2000304_2000304,LT · 308,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1054,s2000305_2000305,LT · 309,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1055,s2000306_2000306,LT · 310,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1056,s2000307_2000307,LT · 311,loop,Planned,2163075,376557,,,planned,main,0,0,2,False,False,0
+S1057,s2000308_2000308,LT · 312,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1058,s2000309_2000309,LT · 313,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1059,s2000310_2000310,LT · 314,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1060,s2000311_2000311,LT · 315,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1061,s2000312_2000312,LT · 316,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1062,s2000313_2000313,LT · 317,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1063,s2000314_2000314,LT · 318,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1064,s2000315_2000315,LT · 319,loop,Planned,2165551,378935,,,planned,main,0,0,2,False,False,0
+S1065,s2000316_2000316,LT · 320,loop,Placed,2163607,375172,0.3,0.0,,main,1,2,2,True,True,142
+S1066,s2000317_2000317,LT · 321,loop,Placed,2163756,374791,0.2,0.0,,main,1,2,2,True,True,142
+S1067,s2000318_2000318,LT · 322,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1068,s2000319_2000319,LT · 323,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1069,s2000320_2000320,LT · 324,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1070,s2000321_2000321,LT · 325,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1071,s2000322_2000322,LT · 326,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1072,s2000323_2000323,LT · 327,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1073,s2000324_2000324,LT · 328,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1074,s2000325_2000325,LT · 329,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1075,s2000326_2000326,LT · 330,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1076,s2000327_2000327,LT · 331,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1077,s2000328_2000328,LT · 332,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1078,s2000329_2000329,LT · 333,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1079,s2000330_2000330,LT · 334,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1080,s2000331_2000331,LT · 335,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1081,s2000332_2000332,LT · 336,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1082,s2000333_2000333,LT · 337,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1083,s2000334_2000334,LT · 338,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1084,s2000335_2000335,LT · 339,loop,Planned,2166933,396603,,,planned,main,0,0,2,False,False,0
+S1085,s2000336_2000336,LT · 340,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1086,s2000337_2000337,LT · 341,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1087,s2000338_2000338,LT · 342,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1088,s2000339_2000339,LT · 343,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1089,s2000340_2000340,LT · 344,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1090,s2000341_2000341,LT · 345,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1091,s2000342_2000342,LT · 346,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1092,s2000343_2000343,LT · 347,loop,Planned,2168209,390820,,,planned,main,0,0,2,False,False,0
+S1093,s2000344_2000344,LT · 348,loop,Planned,2167842,390827,,,planned,main,0,0,2,False,False,0
+S1094,s2000345_2000345,LT · 349,loop,Planned,2168905,390460,,,planned,main,0,0,2,False,False,0
+S1095,s2000346_2000346,LT · 350,loop,Planned,2169192,390180,,,planned,main,0,0,2,False,False,0
+S1096,s2000347_2000347,LT · 351,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1097,s2000348_2000348,LT · 352,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1098,s2000349_2000349,LT · 353,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1099,s2000350_2000350,LT · 354,loop,Planned,2169063,390559,,,planned,main,0,0,2,False,False,0
+S1100,s2000351_2000351,LT · 355,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1101,s2000352_2000352,LT · 356,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1102,s2000353_2000353,LT · 357,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1103,s2000354_2000354,LT · 358,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1104,s2000355_2000355,LT · 359,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1105,s2000356_2000356,LT · 360,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1106,s2000357_2000357,LT · 361,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1107,s2000358_2000358,LT · 362,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1108,s2000359_2000359,LT · 363,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1109,s2000360_2000360,LT · 364,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1110,s2000361_2000361,LT · 365,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1111,s2000362_2000362,LT · 366,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1112,s2000363_2000363,LT · 367,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1113,s2000364_2000364,LT · 368,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1114,s2000365_2000365,LT · 369,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1115,s2000366_2000366,LT · 370,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1116,s2000367_2000367,LT · 371,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1117,s2000368_2000368,LT · 372,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1118,s2000369_2000369,LT · 373,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1119,s2000370_2000370,LT · 374,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1120,s2000371_2000371,LT · 375,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1121,s2000372_2000372,LT · 376,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1122,s2000373_2000373,LT · 377,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1123,s2000374_2000374,LT · 378,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1124,s2000375_2000375,LT · 379,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1125,s2000376_2000376,LT · 380,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1126,s2000377_2000377,LT · 381,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1127,s2000378_2000378,LT · 382,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1128,s2000379_2000379,LT · 383,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1129,s2000380_2000380,LT · 384,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1130,s2000381_2000381,LT · 385,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1131,s2000382_2000382,LT · 386,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1132,s2000383_2000383,LT · 387,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1133,s2000384_2000384,LT · 388,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1134,s2000385_2000385,LT · 389,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1135,s2000386_2000386,LT · 390,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1136,s2000387_2000387,LT · 391,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1137,s2000388_2000388,LT · 392,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1138,s2000389_2000389,LT · 393,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1139,s2000390_2000390,LT · 394,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1140,s2000391_2000391,LT · 395,loop,Planned,2181692,394364,,,planned,main,0,0,2,False,False,0
+S1141,s2000392_2000392,LT · 396,loop,Planned,2181353,393688,,,planned,main,0,0,2,False,False,0
+S1142,s2000393_2000393,LT · 397,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1143,s2000394_2000394,LT · 398,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1144,s2000395_2000395,LT · 399,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1145,s2000396_2000396,LT · 400,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1146,s2000397_2000397,LT · 401,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1147,s2000398_2000398,LT · 402,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1148,s2000399_2000399,LT · 403,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1149,s2000400_2000400,LT · 404,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1150,s2000401_2000401,LT · 405,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1151,s2000402_2000402,LT · 406,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1152,s2000403_2000403,LT · 407,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1153,s2000404_2000404,LT · 408,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1154,s2000405_2000405,LT · 409,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1155,s2000406_2000406,LT · 410,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1156,s2000407_2000407,LT · 411,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1157,s2000408_2000408,LT · 412,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1158,s2000409_2000409,LT · 413,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1159,s2000410_2000410,LT · 414,loop,Planned,2184882,379390,,,planned,main,0,0,2,False,False,0
+S1160,s2000411_2000411,LT · 415,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1161,s2000412_2000412,LT · 416,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1162,s2000413_2000413,LT · 417,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1163,s2000414_2000414,LT · 418,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1164,s2000415_2000415,LT · 419,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1165,s2000416_2000416,LT · 420,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1166,s2000417_2000417,LT · 421,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1167,s2000418_2000418,LT · 422,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1168,s2000419_2000419,LT · 423,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1169,s2000420_2000420,LT · 424,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1170,s2000421_2000421,LT · 425,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1171,s2000422_2000422,LT · 426,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1172,s2000423_2000423,LT · 427,loop,Planned,2186449,385418,,,planned,main,0,0,2,False,False,0
+S1173,s2000424_2000424,LT · 428,loop,Planned,2185648,385227,,,planned,main,0,0,2,False,False,0
+S1174,s2000425_2000425,LT · 429,loop,Planned,2185299,385021,,,planned,main,0,0,2,False,False,0
+S1175,s2000426_2000426,LT · 430,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1176,s2000427_2000427,LT · 431,loop,Placed,2190013,379139,16.2,16.0,,main,1,2,2,False,False,3
+S1177,s2000428_2000428,LT · 432,loop,Placed,2189390,379068,7.6,8.0,,main,1,2,2,False,False,3
+S1178,s2000429_2000429,LT · 433,loop,Placed,2188777,379127,0.5,0.0,,main,1,2,2,False,False,3
+S1179,s2000430_2000430,LT · 434,loop,Placed,2188146,379087,0.2,0.0,,main,1,2,2,False,False,3
+S1180,s2000431_2000431,LT · 435,loop,Placed,2187516,379017,7.9,8.0,,main,1,2,2,False,False,3
+S1181,s2000432_2000432,LT · 436,loop,Placed,2186889,379000,8.0,8.0,,main,1,2,2,False,False,3
+S1182,s2000433_2000433,LT · 437,loop,Placed,2186262,379089,0.5,0.0,,main,1,2,2,False,False,3
+S1183,s2000434_2000434,LT · 438,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1184,s2000435_2000435,LT · 439,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1185,s2000436_2000436,LT · 440,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1186,s2000437_2000437,LT · 441,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1187,s2000438_2000438,LT · 442,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1188,s2000439_2000439,LT · 443,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1189,s2000440_2000440,LT · 444,loop,Pending,,,,,,main,0,0,2,False,False,0
+S1190,s2000441_2000441,LT · 445,loop,Planned,2194960,382344,,,planned,main,0,0,2,False,False,0
+S1191,s2500101_2500101,LT · Utena 1,loop,Placed,2185710,384444,8.0,8.0,,main,1,2,2,False,False,1
+S1192,s2500102_2500102,LT · Utena F,loop,Placed,2186125,384279,0.4,0.0,,main,1,1,1,False,False,1
+S1193,s2500201_2500201,LT · Alytus F,loop,Placed,2168119,395925,0.4,0.0,,main,1,1,1,False,False,1
+S1194,s2500301_2500301,LT · Pakruojis F,loop,Placed,2166161,378908,0.6,0.0,,main,1,1,1,False,False,1

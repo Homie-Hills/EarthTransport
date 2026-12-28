@@ -1,0 +1,242 @@
+{
+  "selection": "First occurrence of each international section in comparison order",
+  "sections": 19,
+  "interiorNodes": 373,
+  "median_p95_max_blocks": [
+    15.02,
+    71.09,
+    138.91
+  ],
+  "over50": 46,
+  "over100": 7,
+  "observations": [
+    {
+      "region": "HK",
+      "start": "元朗 Yuen Long",
+      "end": "HK · C9",
+      "survey": "WestTerrainLocalAutoRepairJ",
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        30.38,
+        47.75,
+        48.31
+      ]
+    },
+    {
+      "region": "AU-TAS",
+      "start": "Hall's Creek",
+      "end": "Rinadeena",
+      "survey": "WestTerrainLocalAutoRepairJ",
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        29.13,
+        53.03,
+        55.65
+      ]
+    },
+    {
+      "region": "EC",
+      "start": "EC · C79",
+      "end": "Hoja Blanca",
+      "survey": "WestTerrainLocalAutoRepairJ",
+      "nodes": 13,
+      "median_p95_max_blocks": [
+        9.09,
+        12.9,
+        15.18
+      ]
+    },
+    {
+      "region": "EC",
+      "start": "EC · C84",
+      "end": "EC · C85",
+      "survey": "WestTerrainLocalAutoRepairJ",
+      "nodes": 27,
+      "median_p95_max_blocks": [
+        5.0,
+        31.21,
+        34.9
+      ]
+    },
+    {
+      "region": "SZ",
+      "start": "Matstapha Coal Terminal",
+      "end": "SZ · C46",
+      "survey": "WestTerrainAutoHighClearF",
+      "nodes": 15,
+      "median_p95_max_blocks": [
+        67.88,
+        84.64,
+        85.77
+      ]
+    },
+    {
+      "region": "LK",
+      "start": "IPZ - Katunayake South",
+      "end": "Liyanagemulla",
+      "survey": "WestTerrainAutoHighClearF",
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        95.64,
+        137.37,
+        138.91
+      ]
+    },
+    {
+      "region": "LK",
+      "start": "Katunayake",
+      "end": "Katunayake South - EPZ",
+      "survey": "WestTerrainAutoHighClearF",
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        69.22,
+        104.87,
+        108.48
+      ]
+    },
+    {
+      "region": "LK",
+      "start": "Balana",
+      "end": "Kadugannawa",
+      "survey": "WestTerrainAutoHighE",
+      "nodes": 27,
+      "median_p95_max_blocks": [
+        16.45,
+        35.28,
+        38.04
+      ]
+    },
+    {
+      "region": "HK",
+      "start": "HK · C9",
+      "end": "HK · C10",
+      "survey": "WestTerrainAutoHighD",
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        5.52,
+        9.62,
+        12.71
+      ]
+    },
+    {
+      "region": "HK",
+      "start": "落馬洲 Lok Ma Chau",
+      "end": "HK · C23",
+      "survey": "WestTerrainAutoHighD",
+      "nodes": 18,
+      "median_p95_max_blocks": [
+        10.27,
+        16.39,
+        16.69
+      ]
+    },
+    {
+      "region": "AM",
+      "start": "Ախթալա",
+      "end": "AM · C31",
+      "survey": "WestTerrainAutoC",
+      "nodes": 28,
+      "median_p95_max_blocks": [
+        9.91,
+        13.52,
+        14.01
+      ]
+    },
+    {
+      "region": "PA",
+      "start": "PA · C19",
+      "end": "Estación de Pasajeros de Corozal",
+      "survey": "WestTerrainAutoC",
+      "nodes": 32,
+      "median_p95_max_blocks": [
+        25.97,
+        52.17,
+        54.15
+      ]
+    },
+    {
+      "region": "US-RI",
+      "start": "US-RI · C6",
+      "end": "Providence",
+      "survey": "WestTerrainAutoC",
+      "nodes": 23,
+      "median_p95_max_blocks": [
+        22.73,
+        48.23,
+        50.19
+      ]
+    },
+    {
+      "region": "SZ",
+      "start": "Phuzamoya",
+      "end": "SZ · C15",
+      "survey": "WestTerrainAutoC",
+      "nodes": 26,
+      "median_p95_max_blocks": [
+        38.14,
+        67.96,
+        68.16
+      ]
+    },
+    {
+      "region": "TN",
+      "start": "Selja",
+      "end": "TN · C472",
+      "survey": "WestTerrainAutoC",
+      "nodes": 22,
+      "median_p95_max_blocks": [
+        18.39,
+        45.37,
+        50.12
+      ]
+    },
+    {
+      "region": "LK",
+      "start": "Weherahena",
+      "end": "Kekanadura",
+      "survey": "WestTerrainAutoC",
+      "nodes": 13,
+      "median_p95_max_blocks": [
+        6.49,
+        10.26,
+        10.48
+      ]
+    },
+    {
+      "region": "US-DE",
+      "start": "Claymont",
+      "end": "Marcus Hook",
+      "survey": "WestTerrainAutoA",
+      "nodes": 25,
+      "median_p95_max_blocks": [
+        25.99,
+        43.98,
+        44.51
+      ]
+    },
+    {
+      "region": "BW",
+      "start": "BW · C31",
+      "end": "Pilane",
+      "survey": "WestTerrainAutoA",
+      "nodes": 13,
+      "median_p95_max_blocks": [
+        8.81,
+        47.14,
+        49.79
+      ]
+    },
+    {
+      "region": "UY",
+      "start": "Progreso",
+      "end": "18 de Mayo",
+      "survey": "WestTerrainAutoA",
+      "nodes": 22,
+      "median_p95_max_blocks": [
+        5.3,
+        22.01,
+        23.3
+      ]
+    }
+  ]
+}

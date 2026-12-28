@@ -1,0 +1,79 @@
+{
+  "profile": "WestTerrainLocalAutoFitClearPathShore",
+  "finalBuild": true,
+  "testedZipSHA256": "07bf0e06250b0ca122ed193762f6dc7dc65e07324555e0e1ef778f307f983b48",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "Katunayake > Katunayake South - EPZ",
+    "IPZ - Katunayake South > Liyanagemulla"
+  ],
+  "scale": 10,
+  "status": "0 pending, 6 placed, 0 unsuccessful this session.",
+  "routes": [
+    "/etroute Katunayake > Katunayake South - EPZ | Katunayake → Katunayake South - EPZ · direct · 179 blocks",
+    "/etroute Katunayake South - EPZ > Katunayake | Katunayake South - EPZ → Katunayake · direct · 179 blocks",
+    "/etroute IPZ - Katunayake South > Liyanagemulla | IPZ - Katunayake South → Liyanagemulla · direct · 245 blocks",
+    "/etroute Liyanagemulla > IPZ - Katunayake South | Liyanagemulla → IPZ - Katunayake South · direct · 245 blocks"
+  ],
+  "fields": [],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 70,
+  "sections": {
+    "n8002021_8002021_8002083": {
+      "route": "fine grid lead=16 mean=52.3 max=70.4 blocks",
+      "length": 83,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 5,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002001_8002001_8002078": {
+      "route": "corridor 10 mean=95.4 max=143.4 blocks",
+      "length": 149,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "IPZ - Katunayake South",
+      "to": "Liyanagemulla",
+      "projectedGuideLength": 124.35,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        95.64,
+        137.37,
+        138.91
+      ]
+    },
+    {
+      "from": "Katunayake",
+      "to": "Katunayake South - EPZ",
+      "projectedGuideLength": 106.06,
+      "nodes": 9,
+      "median_p95_max_blocks": [
+        48.83,
+        66.71,
+        67.96
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {},
+  "seed": 715191,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1",
+    "Mountain s8002001_8002001 surveyed 112, grading at 111, floor 110"
+  ]
+}

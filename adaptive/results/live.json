@@ -1,0 +1,284 @@
+[
+  {
+    "profile": "WestBore5",
+    "finalBuild": false,
+    "testedZipSHA256": "ce4250e0ef113cbf5ab9ca6e2d242ff7f30068d3074b47ab80c62363665436d6",
+    "checkedSavedNodes": 0,
+    "missingSavedNodes": 0,
+    "requests": [
+      "Mettlach > Besseringen (Saar)",
+      "Bartnica > Świerki Dolne",
+      "LZPP"
+    ],
+    "scale": 5,
+    "status": "0 pending, 7 placed, 0 unsuccessful this session.",
+    "routes": [
+      "/etroute Mettlach > Besseringen (Saar) | Mettlach → Besseringen (Saar) · direct · 465 blocks",
+      "/etroute Besseringen (Saar) > Mettlach | Besseringen (Saar) → Mettlach · direct · 465 blocks",
+      "/etroute Bartnica > Świerki Dolne | Bartnica → Świerki Dolne · direct · 586 blocks",
+      "/etroute Świerki Dolne > Bartnica | Świerki Dolne → Bartnica · direct · 586 blocks"
+    ],
+    "fields": [
+      "/etfind LZPP | Piešťany Airport LZPP (SK, medium_airport, Placed) /earth tp 48.621041 17.835285"
+    ],
+    "storyOff": true,
+    "ruinsOff": true,
+    "loreOff": true,
+    "serverErrors": 0,
+    "railNodes": 123,
+    "sections": {
+      "n4012695_4012695_4013999": {
+        "mappedTrials": [
+          "tunnel length=239.6 matched=240 native=213 deep=213 peak=11.1 roof=8 rejected=False"
+        ],
+        "route": "corridor 10 mean=2.4 max=15.0 blocks",
+        "length": 368,
+        "tunnel": 213,
+        "trestle": 0,
+        "hosts": 0,
+        "portals": 2,
+        "missing": 0,
+        "gaps": 0
+      },
+      "l4001772_4001772_4001771": {
+        "mappedTrials": [
+          "tunnel length=347.1 matched=349 native=146 deep=93 peak=9.0 roof=8 rejected=False"
+        ],
+        "route": "corridor 20 mean=12.3 max=23.4 blocks",
+        "length": 530,
+        "tunnel": 146,
+        "trestle": 0,
+        "hosts": 0,
+        "portals": 2,
+        "missing": 0,
+        "gaps": 0
+      }
+    }
+  },
+  {
+    "profile": "WestBore10",
+    "finalBuild": false,
+    "testedZipSHA256": "ce4250e0ef113cbf5ab9ca6e2d242ff7f30068d3074b47ab80c62363665436d6",
+    "checkedSavedNodes": 0,
+    "missingSavedNodes": 0,
+    "requests": [
+      "Mettlach > Besseringen (Saar)",
+      "Hojsova Stráž-Brčálník > Špičák",
+      "Hämerten > Schönhausen (Elbe)",
+      "Bartnica > Świerki Dolne"
+    ],
+    "scale": 10,
+    "status": "0 pending, 12 placed, 0 unsuccessful this session.",
+    "routes": [
+      "/etroute Mettlach > Besseringen (Saar) | Mettlach → Besseringen (Saar) · direct · 241 blocks",
+      "/etroute Besseringen (Saar) > Mettlach | Besseringen (Saar) → Mettlach · direct · 241 blocks",
+      "/etroute Hojsova Stráž-Brčálník > Špičák | Hojsova Stráž-Brčálník → Špičák · direct · 381 blocks",
+      "/etroute Špičák > Hojsova Stráž-Brčálník | Špičák → Hojsova Stráž-Brčálník · direct · 381 blocks",
+      "/etroute Hämerten > Schönhausen (Elbe) | Hämerten → Schönhausen (Elbe) · direct · 768 blocks",
+      "/etroute Schönhausen (Elbe) > Hämerten | Schönhausen (Elbe) → Hämerten · direct · 768 blocks",
+      "/etroute Bartnica > Świerki Dolne | Bartnica → Świerki Dolne · direct · 292 blocks",
+      "/etroute Świerki Dolne > Bartnica | Świerki Dolne → Bartnica · direct · 292 blocks"
+    ],
+    "fields": [],
+    "storyOff": true,
+    "ruinsOff": true,
+    "loreOff": true,
+    "serverErrors": 0,
+    "railNodes": 214,
+    "sections": {
+      "n4012695_4012695_4013999": {
+        "mappedTrials": [
+          "tunnel length=119.8 matched=121 native=72 deep=50 peak=9.2 roof=8 rejected=False"
+        ],
+        "route": "corridor 10 mean=3.5 max=8.9 blocks",
+        "length": 145,
+        "tunnel": 72,
+        "trestle": 0,
+        "hosts": 0,
+        "portals": 6,
+        "missing": 0,
+        "gaps": 0
+      },
+      "n4007494_4007494_4006319": {
+        "mappedTrials": [
+          "tunnel length=175.6 matched=188 native=150 deep=150 peak=19.6 roof=8 rejected=False"
+        ],
+        "route": "corridor 36 mean=19.0 max=34.5 blocks",
+        "length": 285,
+        "tunnel": 150,
+        "trestle": 0,
+        "hosts": 0,
+        "portals": 2,
+        "missing": 0,
+        "gaps": 0
+      },
+      "l4015301_4015301_4010606": {
+        "mappedTrials": [
+          "bridge length=134.6 matched=135 native=45 deep=0 peak=0.0 roof=8 rejected=False"
+        ],
+        "route": "corridor 10 mean=3.5 max=10.3 blocks",
+        "length": 705,
+        "tunnel": 0,
+        "trestle": 45,
+        "hosts": 7,
+        "portals": 0,
+        "missing": 0,
+        "gaps": 0
+      },
+      "l4001772_4001772_4001771": {
+        "mappedTrials": [
+          "tunnel length=173.6 matched=176 native=0 deep=0 peak=7.0 roof=8 rejected=False"
+        ],
+        "route": "corridor 20 mean=8.3 max=15.9 blocks",
+        "length": 237,
+        "tunnel": 0,
+        "trestle": 0,
+        "hosts": 0,
+        "portals": 0,
+        "missing": 0,
+        "gaps": 0
+      }
+    }
+  },
+  {
+    "profile": "WestLand25",
+    "finalBuild": false,
+    "requests": [
+      "Hämerten > Schönhausen (Elbe)",
+      "LZPP"
+    ],
+    "scale": 25,
+    "status": "0 pending, 4 placed, 0 unsuccessful this session.",
+    "routes": [
+      "/etroute Hämerten > Schönhausen (Elbe) | Hämerten → Schönhausen (Elbe) · direct · 304 blocks",
+      "/etroute Schönhausen (Elbe) > Hämerten | Schönhausen (Elbe) → Hämerten · direct · 304 blocks"
+    ],
+    "fields": [
+      "/etfind LZPP | Piešťany Airport LZPP (SK, medium_airport, Placed) /earth tp 48.610856 17.855381"
+    ],
+    "storyOff": true,
+    "ruinsOff": true,
+    "loreOff": true,
+    "serverErrors": 0,
+    "railNodes": 47,
+    "sections": {
+      "l4015301_4015301_4010606": {
+        "mappedTrials": [
+          "bridge length=53.8 matched=54 native=24 deep=0 peak=0.0 roof=8 rejected=False"
+        ],
+        "route": "corridor 10 mean=3.3 max=6.1 blocks",
+        "length": 240,
+        "tunnel": 0,
+        "trestle": 24,
+        "hosts": 5,
+        "portals": 0,
+        "missing": 0,
+        "gaps": 0
+      }
+    }
+  },
+  {
+    "profile": "WestLand50",
+    "finalBuild": false,
+    "requests": [
+      "Hämerten > Schönhausen (Elbe)",
+      "EVRA"
+    ],
+    "scale": 50,
+    "status": "0 pending, 4 placed, 0 unsuccessful this session.",
+    "routes": [
+      "/etroute Hämerten > Schönhausen (Elbe) | Hämerten → Schönhausen (Elbe) · direct · 190 blocks",
+      "/etroute Schönhausen (Elbe) > Hämerten | Schönhausen (Elbe) → Hämerten · direct · 190 blocks"
+    ],
+    "fields": [
+      "/etfind EVRA | Riga International Airport EVRA (LV, large_airport, Placed) /earth tp 56.891317 23.970636"
+    ],
+    "storyOff": true,
+    "ruinsOff": true,
+    "loreOff": true,
+    "serverErrors": 0,
+    "railNodes": 29,
+    "sections": {
+      "l4015301_4015301_4010606": {
+        "mappedTrials": [
+          "bridge length=26.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+        ],
+        "route": "corridor 10 mean=40.2 max=65.8 blocks",
+        "length": 144,
+        "tunnel": 0,
+        "trestle": 15,
+        "hosts": 6,
+        "portals": 0,
+        "missing": 0,
+        "gaps": 0
+      }
+    }
+  },
+  {
+    "profile": "WestApproach100",
+    "finalBuild": false,
+    "requests": [
+      "Stendal Hauptbahnhof > Schönhausen (Elbe)",
+      "EYVI",
+      "EVRA"
+    ],
+    "scale": 100,
+    "status": "0 pending, 4 placed, 0 unsuccessful this session.",
+    "routes": [
+      "/etroute Stendal Hauptbahnhof > Schönhausen (Elbe) | Stendal Hauptbahnhof → Schönhausen (Elbe) · direct · 182 blocks",
+      "/etroute Schönhausen (Elbe) > Stendal Hauptbahnhof | Schönhausen (Elbe) → Stendal Hauptbahnhof · direct · 182 blocks"
+    ],
+    "fields": [
+      "/etfind EYVI | Vilnius International Airport EYVI (LT, large_airport, Placed) /earth tp 54.787302 25.253077",
+      "/etfind EVRA | Riga International Airport EVRA (LV, large_airport, deferred, no safe runway space) /earth tp 56.920752 23.970711"
+    ],
+    "storyOff": true,
+    "ruinsOff": true,
+    "loreOff": true,
+    "serverErrors": 0,
+    "railNodes": 35,
+    "sections": {
+      "l4012215_4012215_4010606": {
+        "mappedTrials": [
+          "bridge length=13.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+        ],
+        "route": "corridor 20 mean=23.8 max=41.0 blocks",
+        "length": 120,
+        "tunnel": 0,
+        "trestle": 15,
+        "hosts": 6,
+        "portals": 0,
+        "missing": 0,
+        "gaps": 0
+      }
+    }
+  },
+  {
+    "profile": "WestApproach100",
+    "finalBuild": true,
+    "testedZipSHA256": "7f295bfc78674317836e03684a61fe5650bf4b517cf046e0dd70925cb024763b",
+    "checkedSavedNodes": 35,
+    "missingSavedNodes": 0,
+    "requests": [
+      "Stendal Hauptbahnhof > Schönhausen (Elbe)",
+      "EYVI",
+      "EVRA"
+    ],
+    "scale": 100,
+    "status": "0 pending, 0 placed, 0 unsuccessful this session.",
+    "routes": [
+      "/etroute Stendal Hauptbahnhof > Schönhausen (Elbe) | Stendal Hauptbahnhof → Schönhausen (Elbe) · direct · 182 blocks",
+      "/etroute Schönhausen (Elbe) > Stendal Hauptbahnhof | Schönhausen (Elbe) → Stendal Hauptbahnhof · direct · 182 blocks"
+    ],
+    "fields": [
+      "/etfind EYVI | Vilnius International Airport EYVI (LT, large_airport, Placed) /earth tp 54.787302 25.253077",
+      "/etfind EVRA | Riga International Airport EVRA (LV, large_airport, deferred, no safe runway space) /earth tp 56.920752 23.970711"
+    ],
+    "storyOff": true,
+    "ruinsOff": true,
+    "loreOff": true,
+    "serverErrors": 0,
+    "railNodes": 35,
+    "sections": {}
+  }
+]

@@ -1,0 +1,380 @@
+{
+  "controls": [
+    "元朗 Yuen Long > HK · C9",
+    "VHHH",
+    "Hall's Creek > Rinadeena",
+    "Mettlach > Besseringen (Saar)",
+    "Hojsova Stráž-Brčálník > Špičák",
+    "Hämerten > Schönhausen (Elbe)",
+    "Bartnica > Świerki Dolne",
+    "Claymont > Marcus Hook",
+    "BW · C31 > Pilane",
+    "Progreso > 18 de Mayo",
+    "FBSK",
+    "SUMU",
+    "KDOV",
+    "YMHB"
+  ],
+  "expansion": [
+    "Ախթալա > AM · C31",
+    "PA · C19 > Estación de Pasajeros de Corozal",
+    "US-RI · C6 > Providence",
+    "Phuzamoya > SZ · C15",
+    "Selja > TN · C472",
+    "EC · C79 > Hoja Blanca",
+    "Weherahena > Kekanadura",
+    "UDYZ",
+    "MPTO",
+    "KPVD",
+    "FDMS",
+    "DTNH",
+    "SEQM",
+    "VCBI"
+  ],
+  "alternate": [
+    "Rinadeena > Hall's Creek",
+    "落馬洲 Lok Ma Chau > HK · C23",
+    "HK · C10 > HK · C9",
+    "Balana > Kadugannawa",
+    "EC · C84 > EC · C85",
+    "VHHH"
+  ],
+  "regions": {
+    "US-DE": {
+      "candidates": [
+        {
+          "request": "Wilmington > Wilmington · J2",
+          "index": 10,
+          "guide": 394.0,
+          "feature": "bridge",
+          "span": 81.0
+        },
+        {
+          "request": "Claymont > Marcus Hook",
+          "index": 0,
+          "guide": 351.8,
+          "feature": "ordinary",
+          "span": 6.6
+        },
+        {
+          "request": "Newark > US-DE · C14",
+          "index": 14,
+          "guide": 291.4,
+          "feature": "ordinary",
+          "span": 0
+        }
+      ],
+      "airport": "KDOV",
+      "sites": 53,
+      "components": 2
+    },
+    "BW": {
+      "candidates": [
+        {
+          "request": "BW · C107 > BW · C108",
+          "index": 161,
+          "guide": 256.6,
+          "feature": "bridge",
+          "span": 18.9
+        },
+        {
+          "request": "BW · C76 > Mahalapye",
+          "index": 129,
+          "guide": 355.8,
+          "feature": "ordinary",
+          "span": 9.5
+        },
+        {
+          "request": "Francistown > Francistown West · J1",
+          "index": 137,
+          "guide": 321.4,
+          "feature": "ordinary",
+          "span": 13.1
+        }
+      ],
+      "airport": "FBSK",
+      "sites": 172,
+      "components": 1
+    },
+    "HK": {
+      "candidates": [
+        {
+          "request": "元朗 Yuen Long > HK · C9",
+          "index": 233,
+          "guide": 305.3,
+          "feature": "viaduct",
+          "span": 158.0
+        },
+        {
+          "request": "落馬洲 Lok Ma Chau > HK · C23",
+          "index": 248,
+          "guide": 328.3,
+          "feature": "viaduct",
+          "span": 207.6
+        },
+        {
+          "request": "柯士甸 Austin > 紅磡 Hung Hom",
+          "index": 226,
+          "guide": 290.8,
+          "feature": "tunnel",
+          "span": 251.7
+        }
+      ],
+      "airport": "VHHH",
+      "sites": 27,
+      "components": 1
+    },
+    "AU-TAS": {
+      "candidates": [
+        {
+          "request": "AU-TAS · C146 > AU-TAS · C147",
+          "index": 397,
+          "guide": 240.7,
+          "feature": "tunnel",
+          "span": 88.7
+        },
+        {
+          "request": "AU-TAS · C77 > AU-TAS · C78",
+          "index": 328,
+          "guide": 266.4,
+          "feature": "bridge",
+          "span": 57.9
+        },
+        {
+          "request": "Don Junction > Don Village",
+          "index": 272,
+          "guide": 363.3,
+          "feature": "ordinary",
+          "span": 0
+        }
+      ],
+      "airport": "YMHB",
+      "sites": 186,
+      "components": 3
+    },
+    "UY": {
+      "candidates": [
+        {
+          "request": "Bañado de Rocha > UY · C38",
+          "index": 472,
+          "guide": 268.8,
+          "feature": "tunnel",
+          "span": 24.1
+        },
+        {
+          "request": "25 de Agosto > UY · C7",
+          "index": 440,
+          "guide": 263.0,
+          "feature": "bridge",
+          "span": 73.5
+        },
+        {
+          "request": "UY · C181 > UY · C180",
+          "index": 614,
+          "guide": 350.9,
+          "feature": "bridge",
+          "span": 76.5
+        }
+      ],
+      "airport": "SUMU",
+      "sites": 376,
+      "components": 1
+    },
+    "AM": {
+      "candidates": [
+        {
+          "request": "Ախթալա > AM · C31",
+          "index": 841,
+          "guide": 363.0,
+          "feature": "tunnel",
+          "span": 32.8
+        },
+        {
+          "request": "Սանահին > AM · C91",
+          "index": 901,
+          "guide": 401.5,
+          "feature": "tunnel",
+          "span": 42.2
+        },
+        {
+          "request": "AM · C89 > Ղալթախչի",
+          "index": 898,
+          "guide": 610.1,
+          "feature": "tunnel",
+          "span": 61.8
+        }
+      ],
+      "airport": "UDYZ",
+      "sites": 206,
+      "components": 2
+    },
+    "PA": {
+      "candidates": [
+        {
+          "request": "PA · C19 > Estación de Pasajeros de Corozal",
+          "index": 1033,
+          "guide": 503.9,
+          "feature": "tunnel",
+          "span": 21.6
+        },
+        {
+          "request": "PA · C13 > PA · C14",
+          "index": 1027,
+          "guide": 419.9,
+          "feature": "bridge",
+          "span": 38.4
+        },
+        {
+          "request": "Estación de Pasajeros del Atlántico > PA · C0",
+          "index": 1013,
+          "guide": 341.2,
+          "feature": "ordinary",
+          "span": 2.4
+        }
+      ],
+      "airport": "MPTO",
+      "sites": 24,
+      "components": 1
+    },
+    "US-RI": {
+      "candidates": [
+        {
+          "request": "US-RI · C6 > Providence",
+          "index": 1042,
+          "guide": 337.5,
+          "feature": "tunnel",
+          "span": 36.7
+        },
+        {
+          "request": "Woonsocket Depot. Polar Express Train Station > US-RI · C25",
+          "index": 1061,
+          "guide": 449.6,
+          "feature": "bridge",
+          "span": 29.3
+        },
+        {
+          "request": "T. F. Green Airport > US-RI · C21",
+          "index": 1057,
+          "guide": 358.6,
+          "feature": "ordinary",
+          "span": 2.0
+        }
+      ],
+      "airport": "KPVD",
+      "sites": 38,
+      "components": 3
+    },
+    "SZ": {
+      "candidates": [
+        {
+          "request": "Phuzamoya > SZ · C15",
+          "index": 1087,
+          "guide": 448.4,
+          "feature": "bridge",
+          "span": 19.6
+        },
+        {
+          "request": "Mlawula > SZ · C43",
+          "index": 1115,
+          "guide": 365.6,
+          "feature": "ordinary",
+          "span": 7.6
+        },
+        {
+          "request": "Hlane > SZ · C39",
+          "index": 1111,
+          "guide": 349.4,
+          "feature": "ordinary",
+          "span": 4.0
+        }
+      ],
+      "airport": "FDMS",
+      "sites": 67,
+      "components": 1
+    },
+    "TN": {
+      "candidates": [
+        {
+          "request": "Selja > TN · C472",
+          "index": 1610,
+          "guide": 353.6,
+          "feature": "tunnel",
+          "span": 62.3
+        },
+        {
+          "request": "هنشير السويطير > TN · C81",
+          "index": 1219,
+          "guide": 322.7,
+          "feature": "tunnel",
+          "span": 31.6
+        },
+        {
+          "request": "السيدة المنوبية > تونس",
+          "index": 1629,
+          "guide": 245.6,
+          "feature": "tunnel",
+          "span": 39.0
+        }
+      ],
+      "airport": "DTNH",
+      "sites": 522,
+      "components": 1
+    },
+    "EC": {
+      "candidates": [
+        {
+          "request": "EC · C79 > Hoja Blanca",
+          "index": 1744,
+          "guide": 309.6,
+          "feature": "tunnel",
+          "span": 31.6
+        },
+        {
+          "request": "EC · C84 > EC · C85",
+          "index": 1750,
+          "guide": 393.2,
+          "feature": "tunnel",
+          "span": 84.7
+        },
+        {
+          "request": "EC · C0 > Otavalo",
+          "index": 1665,
+          "guide": 359.6,
+          "feature": "ordinary",
+          "span": 4.2
+        }
+      ],
+      "airport": "SEQM",
+      "sites": 125,
+      "components": 2
+    },
+    "LK": {
+      "candidates": [
+        {
+          "request": "Weherahena > Kekanadura",
+          "index": 1999,
+          "guide": 238.8,
+          "feature": "tunnel",
+          "span": 57.2
+        },
+        {
+          "request": "Balana > Kadugannawa",
+          "index": 1963,
+          "guide": 446.0,
+          "feature": "tunnel",
+          "span": 30.6
+        },
+        {
+          "request": "Pattipola > LK · C193",
+          "index": 1982,
+          "guide": 335.6,
+          "feature": "tunnel",
+          "span": 37.1
+        }
+      ],
+      "airport": "VCBI",
+      "sites": 479,
+      "components": 6
+    }
+  }
+}

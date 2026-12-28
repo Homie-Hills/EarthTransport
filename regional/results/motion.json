@@ -1,0 +1,32 @@
+{
+  "final": true,
+  "error": null,
+  "side": 2,
+  "tick": 318,
+  "best": 21,
+  "elapsed": 37.445999801158905,
+  "peak": 6.9432268142700195,
+  "step": 1.0020664930343628,
+  "nodes": 23,
+  "pos": null,
+  "start": null,
+  "end": null,
+  "trips": [
+    {
+      "direction": "LV to EE",
+      "elapsed": 37.47099968791008,
+      "peak": 6.939427852630615,
+      "maxStep": 6.599442481994629,
+      "seen": 22,
+      "segments": 22
+    },
+    {
+      "direction": "EE to LV",
+      "elapsed": 37.445999801158905,
+      "peak": 6.9432268142700195,
+      "maxStep": 1.0020664930343628,
+      "seen": 22,
+      "segments": 22
+    }
+  ]
+}

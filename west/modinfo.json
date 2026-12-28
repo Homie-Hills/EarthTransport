@@ -1,0 +1,16 @@
+{
+  "type": "code",
+  "modid": "earthtransport",
+  "name": "Earth Transport - Central Europe on demand",
+  "version": "0.10.0",
+  "side": "Server",
+  "requiredOnClient": false,
+  "description": "Earth 1:10 rail and airfield patch for the Baltics, Poland, Germany, Czechia and Slovakia. OpenStreetMap contributors, OurAirports.",
+  "dependencies": {
+    "game": "1.22.0",
+    "earth": "2.2.1",
+    "rnrworldgen": "0.42.0",
+    "rustandrailroads": "3.2.0",
+    "vpairfields": "0.2.12"
+  }
+}

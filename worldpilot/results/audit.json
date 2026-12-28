@@ -1,0 +1,121 @@
+{
+  "US-DE": {
+    "snapshot": {
+      "source": "https://download.geofabrik.de/north-america/us/delaware/delaware-latest.osm.pbf",
+      "date": "2026-12-27T21:21:36Z",
+      "md5": "612c540f7506d4f08a4acf5ca4752f09",
+      "sha256": "8bfb96dfaf2fc8e34ec7c798365e700d15dd2ad4f9d7b60dc694d9761d8a443c"
+    },
+    "factor": 0.76911,
+    "named": 13,
+    "components": 2,
+    "isolated": 0,
+    "excluded": {
+      "same platform": 13
+    },
+    "links": 53,
+    "errors_p95_max": [
+      0.88,
+      11.08
+    ],
+    "bridges": 63,
+    "airport": "KDOV"
+  },
+  "BW": {
+    "snapshot": {
+      "source": "https://download.geofabrik.de/africa/botswana/botswana-latest.osm.pbf",
+      "date": "2026-12-27T21:21:36Z",
+      "md5": "fbf3c3eb92b1c3a90dee0cdb8827f392",
+      "sha256": "c38d4b9ec47db52ee1fb1aa758297f07efb64a30a37d8ffc3f504511358baf44"
+    },
+    "factor": 0.91975,
+    "named": 24,
+    "components": 1,
+    "isolated": 0,
+    "excluded": {},
+    "links": 171,
+    "errors_p95_max": [
+      0.77,
+      1.98
+    ],
+    "bridges": 47,
+    "tunnels": 2,
+    "airport": "FBSK"
+  },
+  "HK": {
+    "snapshot": {
+      "source": "https://download.geofabrik.de/asia/china/hong-kong/hong-kong-latest.osm.pbf",
+      "date": "2026-12-27T21:21:36Z",
+      "md5": "9858c2152d136db6c42a2de7a72a2354",
+      "sha256": "6205dc9a96372191c90d68d39ed1a436ab1371d4479b213ec29c071c8e3272e7"
+    },
+    "factor": 0.92457,
+    "named": 14,
+    "components": 1,
+    "isolated": 0,
+    "excluded": {
+      "urban transit": 567,
+      "no nearby rail": 9,
+      "same platform": 15
+    },
+    "links": 26,
+    "errors_p95_max": [
+      0.91,
+      9.32
+    ],
+    "tunnels": 23,
+    "bridges": 17,
+    "airport": "VHHH"
+  },
+  "AU-TAS": {
+    "snapshot": {
+      "source": "https://download.geofabrik.de/australia-oceania/australia/tasmania/tasmania-latest.osm.pbf",
+      "date": "2026-12-27T21:21:36Z",
+      "md5": "d23a1820fd1e428022be5d7dc81580bd",
+      "sha256": "428f7d1f86c127081ad0287dbe578a7eb95c3cdc685fff7b04a7ad11bafbf96b"
+    },
+    "factor": 0.7496,
+    "named": 32,
+    "components": 3,
+    "isolated": 7,
+    "excluded": {
+      "inactive": 1,
+      "no nearby rail": 9,
+      "same platform": 1,
+      "platform": 1
+    },
+    "links": 183,
+    "errors_p95_max": [
+      0.83,
+      11.33
+    ],
+    "bridges": 61,
+    "tunnels": 5,
+    "airport": "YMHB"
+  },
+  "UY": {
+    "snapshot": {
+      "source": "https://download.geofabrik.de/south-america/uruguay/uruguay-latest.osm.pbf",
+      "date": "2026-12-27T21:21:36Z",
+      "md5": "1dfccd57c41546e912219c9faf6532eb",
+      "sha256": "956a92157861520a44c73d3fb4b83e6d8df7de25e1e036cc1096a1363edcb28b"
+    },
+    "factor": 0.83403,
+    "named": 75,
+    "components": 1,
+    "isolated": 0,
+    "excluded": {
+      "inactive": 4,
+      "no nearby rail": 3,
+      "same platform": 24
+    },
+    "links": 376,
+    "errors_p95_max": [
+      0.82,
+      9.38
+    ],
+    "bridges": 144,
+    "tunnels": 3,
+    "airport": "SUMU"
+  }
+}

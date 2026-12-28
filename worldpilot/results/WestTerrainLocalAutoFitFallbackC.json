@@ -1,0 +1,520 @@
+{
+  "profile": "WestTerrainLocalAutoFitFallbackC",
+  "finalBuild": true,
+  "testedZipSHA256": "ed0aea35f572d311ffd2829534171600d6e0bd286beb5fc6f1876bad31126ef1",
+  "checkedSavedNodes": 0,
+  "missingSavedNodes": 0,
+  "requests": [
+    "AM · C41 > AM · C42",
+    "Seenigama > Hikkaduwa",
+    "AU-TAS · C60 > AU-TAS · C61",
+    "Jedeida > حي الرياض",
+    "BW · C21 > BW · C20",
+    "Նալբանդ > AM · C53",
+    "TN · C324 > محطة جندوبة",
+    "PA · C13 > PA · C14",
+    "AU-TAS · C146 > AU-TAS · C147",
+    "UY · C369 > Treinta y Tres",
+    "LK · C165 > Valaichchenai",
+    "Bambaranda > Wewrukannala",
+    "Pattipola > LK · C193",
+    "TN · C385 > TN · C386",
+    "Hall's Creek > Rinadeena",
+    "Matstapha Coal Terminal > SZ · C46",
+    "Katunayake > Katunayake South - EPZ",
+    "IPZ - Katunayake South > Liyanagemulla"
+  ],
+  "scale": 10,
+  "status": "0 pending, 54 placed, 0 unsuccessful this session.",
+  "routes": [
+    "/etroute AM · C41 > AM · C42 | AM · C41 → AM · C42 · direct · 261 blocks",
+    "/etroute AM · C42 > AM · C41 | AM · C42 → AM · C41 · direct · 261 blocks",
+    "/etroute Seenigama > Hikkaduwa | Seenigama → Hikkaduwa · direct · 223 blocks",
+    "/etroute Hikkaduwa > Seenigama | Hikkaduwa → Seenigama · direct · 223 blocks",
+    "/etroute AU-TAS · C60 > AU-TAS · C61 | AU-TAS · C60 → AU-TAS · C61 · direct · 252 blocks",
+    "/etroute AU-TAS · C61 > AU-TAS · C60 | AU-TAS · C61 → AU-TAS · C60 · direct · 252 blocks",
+    "/etroute Jedeida > حي الرياض | Jedeida → حي الرياض · direct · 557 blocks",
+    "/etroute حي الرياض > Jedeida | حي الرياض → Jedeida · direct · 557 blocks",
+    "/etroute BW · C21 > BW · C20 | BW · C21 → BW · C20 · direct · 612 blocks",
+    "/etroute BW · C20 > BW · C21 | BW · C20 → BW · C21 · direct · 612 blocks",
+    "/etroute Նալբանդ > AM · C53 | Նալբանդ → AM · C53 · direct · 629 blocks",
+    "/etroute AM · C53 > Նալբանդ | AM · C53 → Նալբանդ · direct · 629 blocks",
+    "/etroute TN · C324 > محطة جندوبة | TN · C324 → محطة جندوبة · direct · 616 blocks",
+    "/etroute محطة جندوبة > TN · C324 | محطة جندوبة → TN · C324 · direct · 616 blocks",
+    "/etroute PA · C13 > PA · C14 | PA · C13 → PA · C14 · direct · 459 blocks",
+    "/etroute PA · C14 > PA · C13 | PA · C14 → PA · C13 · direct · 459 blocks",
+    "/etroute AU-TAS · C146 > AU-TAS · C147 | AU-TAS · C146 → AU-TAS · C147 · direct · 291 blocks",
+    "/etroute AU-TAS · C147 > AU-TAS · C146 | AU-TAS · C147 → AU-TAS · C146 · direct · 291 blocks",
+    "/etroute UY · C369 > Treinta y Tres | UY · C369 → Treinta y Tres · direct · 368 blocks",
+    "/etroute Treinta y Tres > UY · C369 | Treinta y Tres → UY · C369 · direct · 368 blocks",
+    "/etroute LK · C165 > Valaichchenai | LK · C165 → Valaichchenai · direct · 460 blocks",
+    "/etroute Valaichchenai > LK · C165 | Valaichchenai → LK · C165 · direct · 460 blocks",
+    "/etroute Bambaranda > Wewrukannala | Bambaranda → Wewrukannala · direct · 433 blocks",
+    "/etroute Wewrukannala > Bambaranda | Wewrukannala → Bambaranda · direct · 433 blocks",
+    "/etroute Pattipola > LK · C193 | Pattipola → LK · C193 · direct · 268 blocks",
+    "/etroute LK · C193 > Pattipola | LK · C193 → Pattipola · direct · 268 blocks",
+    "/etroute TN · C385 > TN · C386 | TN · C385 → TN · C386 · direct · 347 blocks",
+    "/etroute TN · C386 > TN · C385 | TN · C386 → TN · C385 · direct · 347 blocks",
+    "/etroute Hall's Creek > Rinadeena | Hall's Creek → Rinadeena · direct · 245 blocks",
+    "/etroute Rinadeena > Hall's Creek | Rinadeena → Hall's Creek · direct · 245 blocks",
+    "/etroute Matstapha Coal Terminal > SZ · C46 | Matstapha Coal Terminal → SZ · C46 · direct · 263 blocks",
+    "/etroute SZ · C46 > Matstapha Coal Terminal | SZ · C46 → Matstapha Coal Terminal · direct · 263 blocks",
+    "/etroute Katunayake > Katunayake South - EPZ | Katunayake → Katunayake South - EPZ · direct · 245 blocks",
+    "/etroute Katunayake South - EPZ > Katunayake | Katunayake South - EPZ → Katunayake · direct · 245 blocks",
+    "/etroute IPZ - Katunayake South > Liyanagemulla | IPZ - Katunayake South → Liyanagemulla · direct · 245 blocks",
+    "/etroute Liyanagemulla > IPZ - Katunayake South | Liyanagemulla → IPZ - Katunayake South · direct · 245 blocks"
+  ],
+  "fields": [],
+  "storyOff": true,
+  "ruinsOff": true,
+  "loreOff": true,
+  "serverErrors": 0,
+  "railNodes": 822,
+  "sections": {
+    "l8000946_8000946_8000947": {
+      "mappedTrials": [
+        "bridge length=7.5 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=22.7 max=51.2 blocks",
+      "length": 214,
+      "tunnel": 41,
+      "trestle": 10,
+      "hosts": 17,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002041_8002041_8002062": {
+      "route": "corridor 20 mean=10.7 max=26.2 blocks",
+      "length": 161,
+      "tunnel": 0,
+      "trestle": 29,
+      "hosts": 13,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000328_8000328_8000329": {
+      "mappedTrials": [
+        "bridge length=6.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.9 matched=7 native=7 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=11.6 max=32.0 blocks",
+      "length": 206,
+      "tunnel": 0,
+      "trestle": 7,
+      "hosts": 11,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001367_8001367_8001311": {
+      "mappedTrials": [
+        "bridge length=6.9 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.9 matched=7 native=7 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=12.6 max=61.4 blocks",
+      "length": 503,
+      "tunnel": 0,
+      "trestle": 7,
+      "hosts": 2,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000095_8000095_8000094": {
+      "mappedTrials": [
+        "bridge length=6.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=6.4 matched=7 native=3 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=12.9 max=31.4 blocks",
+      "length": 567,
+      "tunnel": 0,
+      "trestle": 8,
+      "hosts": 4,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000826_8000826_8000953": {
+      "mappedTrials": [
+        "bridge length=6.3 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=5.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=6.3 max=15.0 blocks",
+      "length": 575,
+      "tunnel": 0,
+      "trestle": 7,
+      "hosts": 9,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001551_8001551_8001313": {
+      "mappedTrials": [
+        "bridge length=7.1 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=7.1 matched=7 native=7 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=11.9 max=25.1 blocks",
+      "length": 486,
+      "tunnel": 0,
+      "trestle": 7,
+      "hosts": 2,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001038_8001038_8001039": {
+      "mappedTrials": [
+        "bridge length=38.4 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=38.4 matched=39 native=39 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=14.2 max=38.6 blocks",
+      "length": 412,
+      "tunnel": 0,
+      "trestle": 54,
+      "hosts": 45,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000407_8000407_8000408": {
+      "mappedTrials": [
+        "tunnel length=88.7 matched=52 native=0 deep=4 peak=9.1 roof=8 rejected=False",
+        "tunnel length=88.7 matched=57 native=52 deep=52 peak=9.5 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=30.8 max=73.7 blocks",
+      "length": 204,
+      "tunnel": 52,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8000813_8000813_8000502": {
+      "mappedTrials": [
+        "bridge length=41.1 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=41.1 matched=40 native=40 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=20.5 max=49.8 blocks",
+      "length": 313,
+      "tunnel": 0,
+      "trestle": 40,
+      "hosts": 11,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8002214_8002214_8001870": {
+      "mappedTrials": [
+        "bridge length=25.3 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=25.3 matched=25 native=25 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=15.5 max=34.8 blocks",
+      "length": 406,
+      "tunnel": 0,
+      "trestle": 30,
+      "hosts": 10,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8002000_8002000_8002026": {
+      "mappedTrials": [
+        "tunnel length=27.6 matched=7 native=0 deep=0 peak=1.1 roof=8 rejected=False",
+        "bridge length=117.6 matched=151 native=127 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 20 mean=15.3 max=27.0 blocks",
+      "length": 370,
+      "tunnel": 0,
+      "trestle": 127,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001896_8001896_8002218": {
+      "mappedTrials": [
+        "tunnel length=37.1 matched=36 native=21 deep=21 peak=11.2 roof=8 rejected=False",
+        "tunnel length=37.1 matched=36 native=36 deep=36 peak=12.1 roof=8 rejected=False"
+      ],
+      "route": "corridor 10 mean=5.3 max=13.6 blocks",
+      "length": 214,
+      "tunnel": 36,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 2,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8001595_8001595_8001596": {
+      "mappedTrials": [
+        "bridge length=20.7 matched=0 native=0 deep=0 peak=0.0 roof=8 rejected=False",
+        "bridge length=20.7 matched=6 native=6 deep=0 peak=0.0 roof=8 rejected=False"
+      ],
+      "route": "corridor 36 mean=24.1 max=43.5 blocks",
+      "length": 301,
+      "tunnel": 0,
+      "trestle": 6,
+      "hosts": 2,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8000261_8000261_8000270": {
+      "route": "fallback mean=28.1 max=56.4 blocks",
+      "length": 149,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "l8001087_8001087_8001133": {
+      "route": "fallback mean=49.5 max=81.1 blocks",
+      "length": 210,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002021_8002021_8002083": {
+      "route": "corridor 10 mean=73.7 max=113.9 blocks",
+      "length": 149,
+      "tunnel": 0,
+      "trestle": 79,
+      "hosts": 22,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    },
+    "n8002001_8002001_8002078": {
+      "route": "corridor 10 mean=95.4 max=143.4 blocks",
+      "length": 149,
+      "tunnel": 0,
+      "trestle": 0,
+      "hosts": 0,
+      "portals": 0,
+      "missing": 0,
+      "gaps": 0
+    }
+  },
+  "nodeOffsets": [
+    {
+      "from": "BW · C21",
+      "to": "BW · C20",
+      "projectedGuideLength": 602.8,
+      "nodes": 46,
+      "median_p95_max_blocks": [
+        8.66,
+        29.63,
+        30.71
+      ]
+    },
+    {
+      "from": "Hall's Creek",
+      "to": "Rinadeena",
+      "projectedGuideLength": 278.07,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        29.13,
+        53.03,
+        55.65
+      ]
+    },
+    {
+      "from": "AU-TAS · C60",
+      "to": "AU-TAS · C61",
+      "projectedGuideLength": 253.52,
+      "nodes": 16,
+      "median_p95_max_blocks": [
+        9.97,
+        25.8,
+        29.93
+      ]
+    },
+    {
+      "from": "AU-TAS · C146",
+      "to": "AU-TAS · C147",
+      "projectedGuideLength": 240.68,
+      "nodes": 16,
+      "median_p95_max_blocks": [
+        26.0,
+        66.22,
+        69.87
+      ]
+    },
+    {
+      "from": "UY · C369",
+      "to": "Treinta y Tres",
+      "projectedGuideLength": 403.04,
+      "nodes": 25,
+      "median_p95_max_blocks": [
+        18.81,
+        46.83,
+        49.43
+      ]
+    },
+    {
+      "from": "AM · C41",
+      "to": "AM · C42",
+      "projectedGuideLength": 312.71,
+      "nodes": 17,
+      "median_p95_max_blocks": [
+        19.17,
+        48.13,
+        49.27
+      ]
+    },
+    {
+      "from": "Նալբանդ",
+      "to": "AM · C53",
+      "projectedGuideLength": 639.35,
+      "nodes": 47,
+      "median_p95_max_blocks": [
+        6.75,
+        10.89,
+        15.17
+      ]
+    },
+    {
+      "from": "PA · C13",
+      "to": "PA · C14",
+      "projectedGuideLength": 419.92,
+      "nodes": 33,
+      "median_p95_max_blocks": [
+        10.3,
+        35.78,
+        38.4
+      ]
+    },
+    {
+      "from": "Matstapha Coal Terminal",
+      "to": "SZ · C46",
+      "projectedGuideLength": 304.69,
+      "nodes": 16,
+      "median_p95_max_blocks": [
+        57.68,
+        76.98,
+        78.88
+      ]
+    },
+    {
+      "from": "TN · C324",
+      "to": "محطة جندوبة",
+      "projectedGuideLength": 600.16,
+      "nodes": 39,
+      "median_p95_max_blocks": [
+        10.89,
+        21.77,
+        22.07
+      ]
+    },
+    {
+      "from": "TN · C385",
+      "to": "TN · C386",
+      "projectedGuideLength": 349.19,
+      "nodes": 24,
+      "median_p95_max_blocks": [
+        23.6,
+        43.29,
+        43.57
+      ]
+    },
+    {
+      "from": "Jedeida",
+      "to": "حي الرياض",
+      "projectedGuideLength": 601.34,
+      "nodes": 41,
+      "median_p95_max_blocks": [
+        6.58,
+        46.64,
+        57.96
+      ]
+    },
+    {
+      "from": "LK · C165",
+      "to": "Valaichchenai",
+      "projectedGuideLength": 444.7,
+      "nodes": 33,
+      "median_p95_max_blocks": [
+        16.29,
+        33.63,
+        34.74
+      ]
+    },
+    {
+      "from": "Pattipola",
+      "to": "LK · C193",
+      "projectedGuideLength": 335.62,
+      "nodes": 17,
+      "median_p95_max_blocks": [
+        5.88,
+        9.69,
+        10.94
+      ]
+    },
+    {
+      "from": "Bambaranda",
+      "to": "Wewrukannala",
+      "projectedGuideLength": 423.56,
+      "nodes": 30,
+      "median_p95_max_blocks": [
+        17.33,
+        25.2,
+        27.46
+      ]
+    },
+    {
+      "from": "IPZ - Katunayake South",
+      "to": "Liyanagemulla",
+      "projectedGuideLength": 124.35,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        95.64,
+        137.37,
+        138.91
+      ]
+    },
+    {
+      "from": "Katunayake",
+      "to": "Katunayake South - EPZ",
+      "projectedGuideLength": 106.06,
+      "nodes": 11,
+      "median_p95_max_blocks": [
+        69.22,
+        104.87,
+        108.48
+      ]
+    },
+    {
+      "from": "Seenigama",
+      "to": "Hikkaduwa",
+      "projectedGuideLength": 198.92,
+      "nodes": 12,
+      "median_p95_max_blocks": [
+        8.49,
+        23.56,
+        25.49
+      ]
+    }
+  ],
+  "VHHH": null,
+  "controlLines": {},
+  "seed": 715191,
+  "decisions": [
+    "Pilot airfield FDMS clearance dx=0 dz=-121 side=-1",
+    "Pilot airfield VCBI clearance dx=0 dz=-148 side=1",
+    "Mountain s8000946_8000946 surveyed 185, grading at 182, floor 110",
+    "Mountain s8000947_8000947 surveyed 175, grading at 177, floor 111",
+    "Mountain s8000408_8000408 surveyed 148, grading at 150, floor 110",
+    "Mountain s8002218_8002218 surveyed 303, grading at 301, floor 110",
+    "Mountain s8000261_8000261 surveyed 121, grading at 128, floor 110",
+    "Mountain s8000270_8000270 surveyed 136, grading at 130, floor 111",
+    "Mountain s8001087_8001087 surveyed 169, grading at 168, floor 111"
+  ]
+}

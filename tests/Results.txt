@@ -1,0 +1,14 @@
+24.12.2026 14:22:31 [Notification] [EarthTransport] Plan RIX 846,143 at 2167540,368307; Central s3389_575 at 2169235,368021; Vagonu s3390_575 at 2169614,368048; link l3389_575_3390
+24.12.2026 14:23:28 [Notification] [PilotCheck] graph=51 vertices, 104 edges; named: Rīga Centrālā @ 2169239, 111, 368021, Rīga Centrālā @ 2169231, 111, 368025, Vagonu parks @ 2169618, 112, 368056, Vagonu parks @ 2169610, 112, 368052
+24.12.2026 14:23:29 [Notification] [PilotCheck] runway=game:polishedrockold-full-sandstone,game:plaster-plain,game:polishedrockold-full-sandstone rail blocks=51/51
+24.12.2026 14:23:29 [Notification] [PilotCheck] Rīga Centrālā -> Vagonu parks: 34 nodes, length=375.8, error=
+24.12.2026 14:23:29 [Notification] [PilotCheck] Vagonu parks -> Rīga Centrālā: 34 nodes, length=375.8, error=
+24.12.2026 14:23:29 [Notification] [PilotCheck] PASS
+24.12.2026 14:23:29 [Notification] [EarthTransport] Pilot complete. RIX Placed [2167540,110,368307] 320 blocks | Rīga Centrālā Placed [2169235,111,368021] | Vagonu parks Placed [2169614,112,368056] | Line Placed [2169424,111,368034]
+24.12.2026 14:24:18 [Notification] [EarthTransport] Plan RIX 846,143 at 2167540,368307; Central s3389_575 at 2169235,368021; Vagonu s3390_575 at 2169614,368048; link l3389_575_3390
+24.12.2026 14:24:21 [Notification] [EarthTransport] Restored. RIX Placed [2167540,110,368307] 320 blocks | Rīga Centrālā Placed [2169235,111,368021] | Vagonu parks Placed [2169614,112,368056] | Line Placed [2169424,111,368034]
+24.12.2026 14:24:22 [Notification] [PilotCheck] graph=51 vertices, 104 edges; named: Rīga Centrālā @ 2169239, 111, 368021, Rīga Centrālā @ 2169231, 111, 368025, Vagonu parks @ 2169618, 112, 368056, Vagonu parks @ 2169610, 112, 368052
+24.12.2026 14:24:23 [Notification] [PilotCheck] runway=game:polishedrockold-full-sandstone,game:plaster-plain,game:polishedrockold-full-sandstone rail blocks=51/51
+24.12.2026 14:24:23 [Notification] [PilotCheck] Rīga Centrālā -> Vagonu parks: 34 nodes, length=375.8, error=
+24.12.2026 14:24:23 [Notification] [PilotCheck] Vagonu parks -> Rīga Centrālā: 34 nodes, length=375.8, error=
+24.12.2026 14:24:23 [Notification] [PilotCheck] PASS

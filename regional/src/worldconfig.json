@@ -1,0 +1,7 @@
+{
+  "PlayStyles": [],
+  "WorldConfigAttributes": [
+    {"Code":"earthTransportLatvia","DataType":"bool","Default":"false","Category":"transport"}
+  ]
+}
+

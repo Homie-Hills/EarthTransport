@@ -1,0 +1,645 @@
+{
+  "plan": {
+    "stations": 2275,
+    "lines": 2261,
+    "fields": 12,
+    "exits": 4522
+  },
+  "regions": {
+    "US-DE": {
+      "links": 53,
+      "samples": 2323,
+      "guide": [
+        0.22,
+        0.88,
+        11.08
+      ],
+      "stationShift": [
+        0.0,
+        33.27,
+        45.89
+      ],
+      "over10": 1,
+      "worstLink": 11,
+      "named": 13,
+      "isolated": 0,
+      "components": 2
+    },
+    "BW": {
+      "links": 171,
+      "samples": 9330,
+      "guide": [
+        0.18,
+        0.77,
+        1.98
+      ],
+      "stationShift": [
+        0.0,
+        0.0,
+        11.04
+      ],
+      "over10": 0,
+      "worstLink": 194,
+      "named": 24,
+      "isolated": 0,
+      "components": 1
+    },
+    "HK": {
+      "links": 26,
+      "samples": 849,
+      "guide": [
+        0.24,
+        0.91,
+        9.32
+      ],
+      "stationShift": [
+        44.26,
+        100.27,
+        119.1
+      ],
+      "over10": 0,
+      "worstLink": 225,
+      "named": 14,
+      "isolated": 0,
+      "components": 1
+    },
+    "AU-TAS": {
+      "links": 183,
+      "samples": 8036,
+      "guide": [
+        0.15,
+        0.83,
+        11.33
+      ],
+      "stationShift": [
+        2.07,
+        81.71,
+        83.39
+      ],
+      "over10": 2,
+      "worstLink": 365,
+      "named": 32,
+      "isolated": 7,
+      "components": 3
+    },
+    "UY": {
+      "links": 376,
+      "samples": 16620,
+      "guide": [
+        0.16,
+        0.82,
+        9.38
+      ],
+      "stationShift": [
+        0.0,
+        52.48,
+        100.7
+      ],
+      "over10": 0,
+      "worstLink": 763,
+      "named": 75,
+      "isolated": 0,
+      "components": 1
+    },
+    "AM": {
+      "links": 204,
+      "samples": 8833,
+      "guide": [
+        0.16,
+        0.85,
+        8.86
+      ],
+      "stationShift": [
+        0.0,
+        74.48,
+        83.53
+      ],
+      "over10": 0,
+      "worstLink": 883,
+      "named": 105,
+      "isolated": 0,
+      "components": 2
+    },
+    "PA": {
+      "links": 23,
+      "samples": 873,
+      "guide": [
+        0.19,
+        0.9,
+        3.62
+      ],
+      "stationShift": [
+        19.9,
+        69.68,
+        70.96
+      ],
+      "over10": 0,
+      "worstLink": 1034,
+      "named": 5,
+      "isolated": 0,
+      "components": 1
+    },
+    "US-RI": {
+      "links": 36,
+      "samples": 1511,
+      "guide": [
+        0.16,
+        0.75,
+        9.66
+      ],
+      "stationShift": [
+        0.0,
+        124.39,
+        135.33
+      ],
+      "over10": 0,
+      "worstLink": 1046,
+      "named": 14,
+      "isolated": 0,
+      "components": 3
+    },
+    "SZ": {
+      "links": 66,
+      "samples": 2624,
+      "guide": [
+        0.18,
+        0.85,
+        2.15
+      ],
+      "stationShift": [
+        0.0,
+        0.32,
+        0.54
+      ],
+      "over10": 0,
+      "worstLink": 1110,
+      "named": 9,
+      "isolated": 0,
+      "components": 1
+    },
+    "TN": {
+      "links": 527,
+      "samples": 23397,
+      "guide": [
+        0.18,
+        0.83,
+        9.95
+      ],
+      "stationShift": [
+        0.0,
+        115.6,
+        228.4
+      ],
+      "over10": 0,
+      "worstLink": 1464,
+      "named": 219,
+      "isolated": 0,
+      "components": 1
+    },
+    "EC": {
+      "links": 123,
+      "samples": 6026,
+      "guide": [
+        0.12,
+        0.78,
+        4.32
+      ],
+      "stationShift": [
+        0.0,
+        23.88,
+        40.43
+      ],
+      "over10": 0,
+      "worstLink": 1681,
+      "named": 30,
+      "isolated": 1,
+      "components": 2
+    },
+    "LK": {
+      "links": 473,
+      "samples": 17114,
+      "guide": [
+        0.13,
+        0.81,
+        8.96
+      ],
+      "stationShift": [
+        0.0,
+        84.48,
+        125.54
+      ],
+      "over10": 0,
+      "worstLink": 2131,
+      "named": 374,
+      "isolated": 3,
+      "components": 6
+    }
+  },
+  "stationsOver100": [
+    {
+      "site": "باردو",
+      "region": "TN",
+      "uid": "TN/n5807317992",
+      "kind": "station",
+      "blocks": 228.4,
+      "source": [
+        10.1352293,
+        36.8072108
+      ],
+      "plan": [
+        10.1471351,
+        36.8239188
+      ]
+    },
+    {
+      "site": "خزندار",
+      "region": "TN",
+      "uid": "TN/n5807318010",
+      "kind": "station",
+      "blocks": 183.82,
+      "source": [
+        10.1217355,
+        36.8041832
+      ],
+      "plan": [
+        10.1072427,
+        36.7962728
+      ]
+    },
+    {
+      "site": "Le Bardo",
+      "region": "TN",
+      "uid": "TN/w1223437762",
+      "kind": "station",
+      "blocks": 174.06,
+      "source": [
+        10.1354376,
+        36.8073984
+      ],
+      "plan": [
+        10.1206396,
+        36.8023536
+      ]
+    },
+    {
+      "site": "السعيدية",
+      "region": "TN",
+      "uid": "TN/n5807318001",
+      "kind": "station",
+      "blocks": 144.62,
+      "source": [
+        10.1267056,
+        36.8054116
+      ],
+      "plan": [
+        10.1324043,
+        36.8170855
+      ]
+    },
+    {
+      "site": "بوقطفة-سيدي حسين",
+      "region": "TN",
+      "uid": "TN/n10767239312",
+      "kind": "station",
+      "blocks": 139.71,
+      "source": [
+        10.1018181,
+        36.7801031
+      ],
+      "plan": [
+        10.0893162,
+        36.779015
+      ]
+    },
+    {
+      "site": "Amtrak Providence Maintenance of Way Base",
+      "region": "US-RI",
+      "uid": "US-RI/n10089921334",
+      "kind": "yard",
+      "blocks": 135.33,
+      "source": [
+        -71.4076118,
+        41.8581023
+      ],
+      "plan": [
+        -71.414593,
+        41.8481505
+      ]
+    },
+    {
+      "site": "الطيران-الزهور 1",
+      "region": "TN",
+      "uid": "TN/n10767225183",
+      "kind": "station",
+      "blocks": 133.96,
+      "source": [
+        10.1389191,
+        36.7921105
+      ],
+      "plan": [
+        10.1335022,
+        36.7813656
+      ]
+    },
+    {
+      "site": "الحرايرية",
+      "region": "TN",
+      "uid": "TN/n10767225191",
+      "kind": "station",
+      "blocks": 129.78,
+      "source": [
+        10.1154806,
+        36.7837857
+      ],
+      "plan": [
+        10.1040455,
+        36.7815206
+      ]
+    },
+    {
+      "site": "رادس مليان",
+      "region": "TN",
+      "uid": "TN/n5227817793",
+      "kind": "station",
+      "blocks": 127.16,
+      "source": [
+        10.2841728,
+        36.7631283
+      ],
+      "plan": [
+        10.2955062,
+        36.7617114
+      ]
+    },
+    {
+      "site": "Ja-Ela",
+      "region": "LK",
+      "uid": "LK/w406388507",
+      "kind": "station",
+      "blocks": 125.54,
+      "source": [
+        79.8919509,
+        7.0778001
+      ],
+      "plan": [
+        79.8809926,
+        7.0804589
+      ]
+    },
+    {
+      "site": "النجاح",
+      "region": "TN",
+      "uid": "TN/n10767225171",
+      "kind": "station",
+      "blocks": 121.35,
+      "source": [
+        10.1547337,
+        36.7932111
+      ],
+      "plan": [
+        10.148233,
+        36.7844611
+      ]
+    },
+    {
+      "site": "الملعب",
+      "region": "TN",
+      "uid": "TN/n2006930886",
+      "kind": "stop",
+      "blocks": 120.46,
+      "source": [
+        10.3481172,
+        36.7235604
+      ],
+      "plan": [
+        10.3398906,
+        36.7165315
+      ]
+    },
+    {
+      "site": "رادس",
+      "region": "TN",
+      "uid": "TN/n1195329123",
+      "kind": "station",
+      "blocks": 119.12,
+      "source": [
+        10.2704839,
+        36.7685947
+      ],
+      "plan": [
+        10.2807754,
+        36.7715219
+      ]
+    },
+    {
+      "site": "香港西九龍 Hong Kong West Kowloon",
+      "region": "HK",
+      "uid": "HK/n7919700008",
+      "kind": "station",
+      "blocks": 119.1,
+      "source": [
+        114.1649267,
+        22.3036814
+      ],
+      "plan": [
+        114.1547474,
+        22.3003909
+      ]
+    },
+    {
+      "site": "Pangiriwatta",
+      "region": "LK",
+      "uid": "LK/n3092671587",
+      "kind": "station",
+      "blocks": 118.85,
+      "source": [
+        79.9022473,
+        6.864956
+      ],
+      "plan": [
+        79.8994511,
+        6.8546529
+      ]
+    },
+    {
+      "site": "Northup Avenue Yard",
+      "region": "US-RI",
+      "uid": "US-RI/n10089921335",
+      "kind": "yard",
+      "blocks": 118.5,
+      "source": [
+        -71.4060165,
+        41.8612387
+      ],
+      "plan": [
+        -71.4051433,
+        41.8718471
+      ]
+    },
+    {
+      "site": "IPZ - Katunayake South",
+      "region": "LK",
+      "uid": "LK/n5610108237",
+      "kind": "station",
+      "blocks": 116.66,
+      "source": [
+        79.8752569,
+        7.157917
+      ],
+      "plan": [
+        79.8830977,
+        7.1648686
+      ]
+    },
+    {
+      "site": "محطة تونس",
+      "region": "TN",
+      "uid": "TN/n14354185491",
+      "kind": "station",
+      "blocks": 115.21,
+      "source": [
+        10.180582,
+        36.7952453
+      ],
+      "plan": [
+        10.1781617,
+        36.8053071
+      ]
+    },
+    {
+      "site": "Megalegoda",
+      "region": "LK",
+      "uid": "LK/n5769697429",
+      "kind": "station",
+      "blocks": 109.01,
+      "source": [
+        80.0362369,
+        7.1338726
+      ],
+      "plan": [
+        80.0264456,
+        7.1339038
+      ]
+    },
+    {
+      "site": "Cité Erraoudha",
+      "region": "TN",
+      "uid": "TN/n8231372195",
+      "kind": "halt",
+      "blocks": 107.04,
+      "source": [
+        10.1392309,
+        36.8062583
+      ],
+      "plan": [
+        10.1353716,
+        36.7974521
+      ]
+    },
+    {
+      "site": "محطة تونس للشحن",
+      "region": "TN",
+      "uid": "TN/w107911528",
+      "kind": "yard",
+      "blocks": 106.76,
+      "source": [
+        10.1888847,
+        36.7929697
+      ],
+      "plan": [
+        10.1967398,
+        36.7984709
+      ]
+    },
+    {
+      "site": "محطة الملعب",
+      "region": "TN",
+      "uid": "TN/n5227817789",
+      "kind": "station",
+      "blocks": 105.68,
+      "source": [
+        10.3483416,
+        36.7236051
+      ],
+      "plan": [
+        10.353731,
+        36.7314195
+      ]
+    },
+    {
+      "site": "Mellassine",
+      "region": "TN",
+      "uid": "TN/w976768239",
+      "kind": "station",
+      "blocks": 104.76,
+      "source": [
+        10.1558897,
+        36.7965442
+      ],
+      "plan": [
+        10.164833,
+        36.7994689
+      ]
+    },
+    {
+      "site": "Wadurawa Railway Station",
+      "region": "LK",
+      "uid": "LK/n5260460514",
+      "kind": "station",
+      "blocks": 101.94,
+      "source": [
+        80.0660584,
+        7.167838
+      ],
+      "plan": [
+        80.0584741,
+        7.172969
+      ]
+    },
+    {
+      "site": "Montevideo Nueva Terminal",
+      "region": "UY",
+      "uid": "UY/w233026933",
+      "kind": "station",
+      "blocks": 100.7,
+      "source": [
+        -56.1949026,
+        -34.8939617
+      ],
+      "plan": [
+        -56.1950583,
+        -34.9030056
+      ]
+    },
+    {
+      "site": "Bulugahagoda",
+      "region": "LK",
+      "uid": "LK/n1139279942",
+      "kind": "station",
+      "blocks": 100.25,
+      "source": [
+        79.9454477,
+        7.0655794
+      ],
+      "plan": [
+        79.9460368,
+        7.0745654
+      ]
+    },
+    {
+      "site": "Wadurawa",
+      "region": "LK",
+      "uid": "LK/n4085812708",
+      "kind": "stop",
+      "blocks": 100.25,
+      "source": [
+        80.0661771,
+        7.1678095
+      ],
+      "plan": [
+        80.0750063,
+        7.1660413
+      ]
+    }
+  ]
+}

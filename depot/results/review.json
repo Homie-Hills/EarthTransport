@@ -1,0 +1,44 @@
+{
+  "dll": "d696fc4f390a125a61107cf53999d561ce09d19742adcdddc762926f34d34233",
+  "native": {
+    "journey": {
+      "passed": 288,
+      "total": 1032
+    },
+    "section": {
+      "passed": 1090,
+      "total": 2410
+    },
+    "leg": {
+      "passed": 180,
+      "total": 180
+    },
+    "both_directions": 545,
+    "reachable_with_changes": 225,
+    "most_changes": 13
+  },
+  "railNodesBefore": 29406,
+  "railNodesAfter": 29498,
+  "lostEdges": 0,
+  "lostRouteChecks": 0,
+  "checksCompared": 3622,
+  "clearanceToOtherTraces": {
+    "Saurie\u0161i": 603.5,
+    "Skulte": 417.7,
+    "Liep\u0101ja": 744.0,
+    "Al\u016bksne": 352.2
+  },
+  "unchangedOriginalGeometry": true,
+  "airports": 65,
+  "runwaySamples": 16008,
+  "save": {
+    "columns": 10993,
+    "checked": 29498,
+    "missing": 0,
+    "in_use": 29498,
+    "missing_in_use": 0,
+    "matching_coordinates": true
+  },
+  "facilities": 4,
+  "liveRuns": 4
+}

@@ -1,0 +1,207 @@
+﻿hub,station,reachable,direct,blocks,changes,itinerary
+Rīga Centrālā,524. kilometrs,True,False,61351,12,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Rēzekne 1 → LV · 450 → LV · 449 → Pūpoli → LV · 445 → LV · 444 → LV · 443 → LV · 442 → Zaļumi → 524. kilometrs
+Rīga Centrālā,Acone,True,True,2153,0,Rīga Centrālā → Acone
+Rīga Centrālā,Aglona,True,False,56351,11,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Rēzekne 1 → LV · 450 → LV · 449 → Pūpoli → LV · 445 → LV · 444 → LV · 443 → LV · 442 → Aglona
+Rīga Centrālā,Aizkraukle,True,False,38803,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Aizkraukle
+Rīga Centrālā,Alotene,True,False,35235,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Alotene
+Rīga Centrālā,Alūksne,True,False,56126,19,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Paparde → Alūksne
+Rīga Centrālā,Asari,False,False,,,
+Rīga Centrālā,Atašiene,True,False,36899,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Atašiene
+Rīga Centrālā,Babīte,False,False,,,
+Rīga Centrālā,Bieriņi/Bērnu slimnīca,True,False,810,1,Rīga Centrālā → Torņakalns → Bieriņi/Bērnu slimnīca
+Rīga Centrālā,Biksti,False,False,,,
+Rīga Centrālā,Birze,True,False,51823,18,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Birze
+Rīga Centrālā,"Biznesa augstskola ""Turība""",True,False,992,1,"Rīga Centrālā → Torņakalns → Biznesa augstskola ""Turība"""
+Rīga Centrālā,Bolderāja,True,True,2182,0,Rīga Centrālā → Bolderāja
+Rīga Centrālā,Bolderāja II,True,True,1857,0,Rīga Centrālā → Bolderāja II
+Rīga Centrālā,Kārsava,True,False,54016,4,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Burzava → Kārsava
+Rīga Centrālā,Brasa,False,False,,,
+Rīga Centrālā,Brenguļi,False,False,,,
+Rīga Centrālā,Briģi,True,False,56011,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Briģi
+Rīga Centrālā,Bulduri,False,False,,,
+Rīga Centrālā,Burzava,True,False,49096,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Burzava
+Rīga Centrālā,Bāle,False,False,,,
+Rīga Centrālā,Bēne,False,False,,,
+Rīga Centrālā,Carnikava,False,False,,,
+Rīga Centrālā,Cena,True,False,5026,2,Rīga Centrālā → Torņakalns → Medemciems → Cena
+Rīga Centrālā,Cesvaine,True,False,45000,14,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine
+Rīga Centrālā,Ciemupe,True,False,46068,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Ciemupe
+Rīga Centrālā,Cirma,True,False,49654,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Cirma
+Rīga Centrālā,Cukurfabrika,True,False,6067,2,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika
+Rīga Centrālā,Cēsis,False,False,,,
+Rīga Centrālā,Dalbe,True,False,4390,2,Rīga Centrālā → Torņakalns → Medemciems → Dalbe
+Rīga Centrālā,Dauderi,False,False,,,
+Rīga Centrālā,Daudzeva,True,False,23625,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Daudzeva
+Rīga Centrālā,Daugava,True,False,28967,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Daugava
+Rīga Centrālā,Daugavpils,True,False,42875,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Daugavpils
+Rīga Centrālā,Daugmale,True,True,1279,0,Rīga Centrālā → Daugmale
+Rīga Centrālā,Depo,False,False,,,
+Rīga Centrālā,Dobele,False,False,,,
+Rīga Centrālā,Dole,False,False,,,
+Rīga Centrālā,Dubulti,False,False,,,
+Rīga Centrālā,Dunduri,True,False,54117,18,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Dunduri
+Rīga Centrālā,Dzintari,False,False,,,
+Rīga Centrālā,Dārziņi,False,False,,,
+Rīga Centrālā,Džūkste,False,False,,,
+Rīga Centrālā,Egļupe,False,False,,,
+Rīga Centrālā,Elkšķene,False,False,,,
+Rīga Centrālā,Gaisma,False,False,,,
+Rīga Centrālā,Garciems,False,False,,,
+Rīga Centrālā,Garkalne,False,False,,,
+Rīga Centrālā,Garoza,True,False,8993,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Garoza
+Rīga Centrālā,Garupe,False,False,,,
+Rīga Centrālā,Gauja,False,False,,,
+Rīga Centrālā,Glūda,False,False,,,
+Rīga Centrālā,Gulbene,True,False,51345,18,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Gulbene
+Rīga Centrālā,Iecava,True,False,12190,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Iecava
+Rīga Centrālā,Ieriķi,False,False,,,
+Rīga Centrālā,Ikšķile,False,False,,,
+Rīga Centrālā,Ilzēni,True,False,50142,4,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Burzava → Ilzēni
+Rīga Centrālā,Imanta,False,False,,,
+Rīga Centrālā,Indra,True,False,72205,12,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Rēzekne 1 → LV · 450 → LV · 449 → Pūpoli → LV · 445 → LV · 444 → LV · 443 → LV · 442 → Zaļumi → Indra
+Rīga Centrālā,Inčukalns,False,False,,,
+Rīga Centrālā,Inčupe,False,False,,,
+Rīga Centrālā,Istalsna,True,False,53292,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Istalsna
+Rīga Centrālā,Iļģuciema Kravas stacija,True,True,1663,0,Rīga Centrālā → Iļģuciema Kravas stacija
+Rīga Centrālā,Iļģuciems,True,True,1270,0,Rīga Centrālā → Iļģuciems
+Rīga Centrālā,Jaundubulti,False,False,,,
+Rīga Centrālā,Jaungulbene,True,False,48430,15,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene
+Rīga Centrālā,Jaunkalsnava,True,False,37983,6,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava
+Rīga Centrālā,Jaunogre,False,False,,,
+Rīga Centrālā,Jaunolaine,True,False,2922,2,Rīga Centrālā → Torņakalns → Medemciems → Jaunolaine
+Rīga Centrālā,Jelgava,False,False,,,
+Rīga Centrālā,Jelgava-2,True,False,6747,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Jelgava-2
+Rīga Centrālā,Jersika,True,False,36644,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Jersika
+Rīga Centrālā,Jugla,False,False,,,
+Rīga Centrālā,Jumprava,True,False,42294,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Jumprava
+Rīga Centrālā,Jāņamuiža,False,False,,,
+Rīga Centrālā,Jāņavārti,True,True,857,0,Rīga Centrālā → Jāņavārti
+Rīga Centrālā,Kaibala,True,False,43222,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Kaibala
+Rīga Centrālā,Kalngale,False,False,,,
+Rīga Centrālā,Kalniena,True,False,53504,18,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Kalniena
+Rīga Centrālā,Kalsnava,True,False,39261,8,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava
+Rīga Centrālā,Kandava,False,False,,,
+Rīga Centrālā,Koknese,True,False,36870,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Koknese
+Rīga Centrālā,Krievupe,False,False,,,
+Rīga Centrālā,Krustpils,True,False,30815,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Krustpils
+Rīga Centrālā,Krāce,True,False,54200,11,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Rēzekne 1 → LV · 450 → LV · 449 → Pūpoli → LV · 445 → LV · 444 → LV · 443 → LV · 442 → Krāce
+Rīga Centrālā,Krāslava,True,False,67654,12,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Rēzekne 1 → LV · 450 → LV · 449 → Pūpoli → LV · 445 → LV · 444 → LV · 443 → LV · 442 → Zaļumi → Krāslava
+Rīga Centrālā,Kūdra,False,False,,,
+Rīga Centrālā,Kūkas,True,False,33003,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Kūkas
+Rīga Centrālā,Lielupe,False,False,,,
+Rīga Centrālā,Lielvārde,True,False,44144,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Lielvārde
+Rīga Centrālā,Liepāja,False,False,,,
+Rīga Centrālā,Lilaste,False,False,,,
+Rīga Centrālā,Lode,False,False,,,
+Rīga Centrālā,Ludza,True,False,51756,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Ludza
+Rīga Centrālā,Lugaži,False,False,,,
+Rīga Centrālā,Lāčplēsis,True,False,18532,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Lāčplēsis
+Rīga Centrālā,Lāčupe,True,True,1490,0,Rīga Centrālā → Lāčupe
+Rīga Centrālā,Līgatne,False,False,,,
+Rīga Centrālā,Līksna,True,False,41088,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Līksna
+Rīga Centrālā,Līvbērze,False,False,,,
+Rīga Centrālā,Līvāni,True,False,35374,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Līvāni
+Rīga Centrālā,Līči,False,False,,,
+Rīga Centrālā,Madona,True,False,42579,12,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona
+Rīga Centrālā,Majori,False,False,,,
+Rīga Centrālā,Mangaļi,False,False,,,
+Rīga Centrālā,Medemciems,True,False,1887,1,Rīga Centrālā → Torņakalns → Medemciems
+Rīga Centrālā,Meitene,False,False,,,
+Rīga Centrālā,Melluži,False,False,,,
+Rīga Centrālā,Melturi,False,False,,,
+Rīga Centrālā,Menta,True,False,21946,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Menta
+Rīga Centrālā,Mežvidi,True,False,51607,4,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Burzava → Mežvidi
+Rīga Centrālā,Mežāre,True,False,35146,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Mežāre
+Rīga Centrālā,Milzkalne,False,False,,,
+Rīga Centrālā,Misa,True,False,14028,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Misa
+Rīga Centrālā,Muldakmens,True,False,39558,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Muldakmens
+Rīga Centrālā,Mārciena,True,False,40289,9,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena
+Rīga Centrālā,Naujene,True,False,63245,12,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Rēzekne 1 → LV · 450 → LV · 449 → Pūpoli → LV · 445 → LV · 444 → LV · 443 → LV · 442 → Zaļumi → Naujene
+Rīga Centrālā,Nerza,True,False,54960,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Nerza
+Rīga Centrālā,Nīcgale,True,False,39012,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Nīcgale
+Rīga Centrālā,Ogre,False,False,,,
+Rīga Centrālā,Olaine,True,False,3413,2,Rīga Centrālā → Torņakalns → Medemciems → Olaine
+Rīga Centrālā,Ozolnieki,True,False,5436,2,Rīga Centrālā → Torņakalns → Medemciems → Ozolnieki
+Rīga Centrālā,Pabaži,False,False,,,
+Rīga Centrālā,Paparde,True,False,54456,18,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Paparde
+Rīga Centrālā,Priedaine,False,False,,,
+Rīga Centrālā,Pumpuri,False,False,,,
+Rīga Centrālā,Pureņi,True,False,52733,4,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Burzava → Pureņi
+Rīga Centrālā,Pārogre,True,False,46628,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pārogre
+Rīga Centrālā,Pļaviņas,True,False,33693,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas
+Rīga Centrālā,Pūpoli,True,False,50551,6,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Rēzekne 1 → LV · 450 → LV · 449 → Pūpoli
+Rīga Centrālā,Pūre,False,False,,,
+Rīga Centrālā,Pūriņi,True,False,52187,18,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Pūriņi
+Rīga Centrālā,Rumbula,False,False,,,
+Rīga Centrālā,Rēzekne 1,True,False,48493,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Rēzekne 1
+Rīga Centrālā,Rēzekne-2,True,False,47542,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Rēzekne-2
+Rīga Centrālā,Rīga Centrālā,True,True,0,0,Rīga Centrālā
+Rīga Centrālā,Rīga-Preču,True,True,1297,0,Rīga Centrālā → Rīga-Preču
+Rīga Centrālā,Sabile,False,False,,,
+Rīga Centrālā,Sakstagals,True,False,45331,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Sakstagals
+Rīga Centrālā,Salaspils,False,False,,,
+Rīga Centrālā,Saldus,False,False,,,
+Rīga Centrālā,Sarkandaugava,False,False,,,
+Rīga Centrālā,Saule,False,False,,,
+Rīga Centrālā,Saulkalne,False,False,,,
+Rīga Centrālā,Saulkrasti,False,False,,,
+Rīga Centrālā,Saurieši,True,True,2821,0,Rīga Centrālā → Saurieši
+Rīga Centrālā,Sece,True,False,25012,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Sece
+Rīga Centrālā,Sigulda,False,False,,,
+Rīga Centrālā,Skrunda,False,False,,,
+Rīga Centrālā,Skrīveri,True,False,40509,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Skrīveri
+Rīga Centrālā,Skulte,False,False,,,
+Rīga Centrālā,Slampe,False,False,,,
+Rīga Centrālā,Sloka,False,False,,,
+Rīga Centrālā,Smārde,False,False,,,
+Rīga Centrālā,Spāre,False,False,,,
+Rīga Centrālā,Stende,False,False,,,
+Rīga Centrālā,Stirniene,True,False,39539,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Stirniene
+Rīga Centrālā,Strenči,False,False,,,
+Rīga Centrālā,Stāmeriene,True,False,52829,18,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Stāmeriene
+Rīga Centrālā,Sēlpils,True,False,27806,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Sēlpils
+Rīga Centrālā,Taudejāņi,True,False,48760,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Taudejāņi
+Rīga Centrālā,Taurkalne,True,False,20151,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Taurkalne
+Rīga Centrālā,Torņakalns,True,True,400,0,Rīga Centrālā → Torņakalns
+Rīga Centrālā,Trepe,True,False,33633,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Trepe
+Rīga Centrālā,Tukums I,False,False,,,
+Rīga Centrālā,Tukums II,False,False,,,
+Rīga Centrālā,Tīraine,True,False,1235,1,Rīga Centrālā → Torņakalns → Tīraine
+Rīga Centrālā,Ugāle,False,False,,,
+Rīga Centrālā,Umernieki,True,False,55106,19,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Paparde → Umernieki
+Rīga Centrālā,Usma,False,False,,,
+Rīga Centrālā,Vabole,True,False,40605,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Vabole
+Rīga Centrālā,Vagonu parks,True,True,369,0,Rīga Centrālā → Vagonu parks
+Rīga Centrālā,Vaivari,False,False,,,
+Rīga Centrālā,Valmiera,False,False,,,
+Rīga Centrālā,Vangaži,False,False,,,
+Rīga Centrālā,Varakļāni,True,False,41001,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Varakļāni
+Rīga Centrālā,Vecdaugava,False,False,,,
+Rīga Centrālā,Vecumnieki,True,False,15628,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Vecumnieki
+Rīga Centrālā,Vecāķi,False,False,,,
+Rīga Centrālā,Ventspils II,False,False,,,
+Rīga Centrālā,Ventspils-1,False,False,,,
+Rīga Centrālā,Veseta,True,False,40452,6,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Veseta
+Rīga Centrālā,Viļāni,True,False,42908,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Viļāni
+Rīga Centrālā,Višķi,True,False,58463,11,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Rēzekne 1 → LV · 450 → LV · 449 → Pūpoli → LV · 445 → LV · 444 → LV · 443 → LV · 442 → Višķi
+Rīga Centrālā,Vējiņi,True,False,55430,19,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Pļaviņas → LV · 354 → LV · 357 → Jaunkalsnava → LV · 367 → Kalsnava → Mārciena → LV · 373 → LV · 374 → Madona → LV · 382 → Cesvaine → Jaungulbene → LV · 432 → LV · 431 → Paparde → Vējiņi
+Rīga Centrālā,Zasulauks,True,True,951,0,Rīga Centrālā → Zasulauks
+Rīga Centrālā,Zaļumi,True,False,60194,11,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Rēzekne 1 → LV · 450 → LV · 449 → Pūpoli → LV · 445 → LV · 444 → LV · 443 → LV · 442 → Zaļumi
+Rīga Centrālā,Zemitāni,True,False,868,1,Rīga Centrālā → Vagonu parks → Zemitāni
+Rīga Centrālā,Ziemeļblāzma,False,False,,,
+Rīga Centrālā,Zilupe,True,False,56819,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Zilupe
+Rīga Centrālā,Zolitūde,False,False,,,
+Rīga Centrālā,Zvejniekciems,False,False,,,
+Rīga Centrālā,Zvāre,False,False,,,
+Rīga Centrālā,Zālīte,True,False,10460,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Zālīte
+Rīga Centrālā,Āraiši,False,False,,,
+Rīga Centrālā,Čiekurkalns,False,False,,,
+Rīga Centrālā,Ķegums,True,False,45121,3,Rīga Centrālā → Torņakalns → Medemciems → Cukurfabrika → Ķegums
+Rīga Centrālā,Ķemeri,False,False,,,
+Rīga Centrālā,Ķīšupe,False,False,,,
+Rīga Centrālā,Šmerlis,False,False,,,
+Rīga Centrālā,Šķirotava,False,False,,,
+Muzejs,Kalns,False,False,,,
+Muzejs,Muzejs,True,True,0,0,Muzejs
+Muzejs,Pludmale,True,True,290,0,Muzejs → Pludmale
+Muzejs,Priedes,False,False,,,
