@@ -43,3 +43,6 @@ The build uses the [included catalogue](worldpilot/data) and writes `worldpilot/
 Earth by Andris, World Railways and Airfields by Chrissi / MoRe Innovations, and their dependencies are distributed separately.
 
 Railway and map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [Geofabrik](https://download.geofabrik.de/). The derived map databases are available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Airport and runway data also use [OurAirports](https://ourairports.com/data/). See [source notes](central/sources.md) and the [international manifest](worldpilot/results/panel.json).
+
+[Download on Vintage Story Mod DB](https://mods.vintagestory.at/earthtransport)
+
