@@ -1,0 +1,9 @@
+{
+  "type": "code",
+  "modid": "etshipprobe",
+  "name": "Earth Transport caravel diagnostics (private test worlds only)",
+  "version": "0.1.0",
+  "side": "Server",
+  "requiredOnClient": false,
+  "dependencies": { "game": "1.22.8", "ships": "0.1.7" }
+}

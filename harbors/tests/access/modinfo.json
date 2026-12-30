@@ -1,0 +1,1 @@
+{"type":"code","modid":"etharbortest","name":"Harbor road veto lab","side":"Server","version":"0.1.0","requiredOnClient":false,"dependencies":{"game":"1.22.8","earthtransport":"0.12.0"}}

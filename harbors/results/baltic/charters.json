@@ -1,0 +1,50 @@
+[
+  {
+    "id": "riga",
+    "status": "passed",
+    "input": "InWorldMouseButton.Right",
+    "holdMs": 2200,
+    "marker": true,
+    "consumed": true,
+    "emptyCursor": true,
+    "newServerShip": true,
+    "replicated": true,
+    "offset": 0.0
+  },
+  {
+    "id": "ventspils",
+    "status": "passed",
+    "input": "InWorldMouseButton.Right",
+    "holdMs": 2200,
+    "marker": true,
+    "consumed": true,
+    "emptyCursor": true,
+    "newServerShip": true,
+    "replicated": true,
+    "offset": 0.007
+  },
+  {
+    "id": "tallinn",
+    "status": "passed",
+    "input": "InWorldMouseButton.Right",
+    "holdMs": 2200,
+    "marker": true,
+    "consumed": true,
+    "emptyCursor": true,
+    "newServerShip": true,
+    "replicated": true,
+    "offset": 0.0035
+  },
+  {
+    "id": "klaipeda",
+    "status": "passed",
+    "input": "InWorldMouseButton.Right",
+    "holdMs": 2200,
+    "marker": true,
+    "consumed": true,
+    "emptyCursor": true,
+    "newServerShip": true,
+    "replicated": true,
+    "offset": 0.0035
+  }
+]

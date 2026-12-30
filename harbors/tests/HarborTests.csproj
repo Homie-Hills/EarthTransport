@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../src/MultiBerth.cs" Link="MultiBerth.cs" />
+    <Compile Include="../src/Industry.cs" Link="Industry.cs" />
+    <Compile Include="../src/Quay.cs" Link="Quay.cs" />
+    <Compile Remove="access/**/*.cs;client/**/*.cs" />
+    <Compile Include="../src/Berth.cs" Link="Berth.cs" />
+  </ItemGroup>
+</Project>

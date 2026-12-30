@@ -1,0 +1,66 @@
+{
+  "veto": 18,
+  "ports": 7,
+  "rejected": {
+    "riga": {
+      "Item1": 2168197,
+      "Item2": 366801
+    },
+    "riga-2": {
+      "Item1": 2168078,
+      "Item2": 366820
+    },
+    "liepaja": {
+      "Item1": 2134354,
+      "Item2": 372729
+    },
+    "liepaja-2": {
+      "Item1": 2134309,
+      "Item2": 372737
+    },
+    "liepaja-3": {
+      "Item1": 2134279,
+      "Item2": 372738
+    },
+    "ventspils": {
+      "Item1": 2140599,
+      "Item2": 362939
+    },
+    "ventspils-2": {
+      "Item1": 2140643,
+      "Item2": 362895
+    }
+  },
+  "result": "Ventspils \u00b7 commercial \u00b7 ventspils-2 \u00b7 66 block pier, berth to the east \u00b7 /earth tp 57.411721 21.555023",
+  "duplicate": "Ventspils \u00b7 commercial \u00b7 ventspils-2 \u00b7 66 block pier, berth to the east \u00b7 /earth tp 57.411721 21.555023",
+  "lookups": {
+    "riga": {
+      "Item1": "R\u012bga \u00b7 commercial \u00b7 44 block pier, berth to the south \u00b7 /earth tp 57.056189 24.032577",
+      "Item2": "R\u012bga \u00b7 commercial \u00b7 44 block pier, berth to the south \u00b7 /earth tp 57.056189 24.032577"
+    },
+    "riga-2": {
+      "Item1": "R\u012bga \u00b7 commercial \u00b7 riga-2 \u00b7 44 block pier, berth to the east \u00b7 /earth tp 57.057267 24.019374",
+      "Item2": "R\u012bga \u00b7 commercial \u00b7 riga-2 \u00b7 44 block pier, berth to the east \u00b7 /earth tp 57.057267 24.019374"
+    },
+    "liepaja": {
+      "Item1": "Liep\u0101ja \u00b7 commercial \u00b7 67 block pier, berth to the east \u00b7 /earth tp 56.528191 20.989415",
+      "Item2": "Liep\u0101ja \u00b7 commercial \u00b7 67 block pier, berth to the east \u00b7 /earth tp 56.528191 20.989415"
+    },
+    "liepaja-2": {
+      "Item1": "Liep\u0101ja \u00b7 commercial \u00b7 liepaja-2 \u00b7 65 block pier, berth to the east \u00b7 /earth tp 56.527473 20.986092",
+      "Item2": "Liep\u0101ja \u00b7 commercial \u00b7 liepaja-2 \u00b7 65 block pier, berth to the east \u00b7 /earth tp 56.527473 20.986092"
+    },
+    "liepaja-3": {
+      "Item1": "Liep\u0101ja \u00b7 commercial \u00b7 liepaja-3 \u00b7 65 block pier, berth to the east \u00b7 /earth tp 56.527383 20.982858",
+      "Item2": "Liep\u0101ja \u00b7 commercial \u00b7 liepaja-3 \u00b7 65 block pier, berth to the east \u00b7 /earth tp 56.527383 20.982858"
+    },
+    "ventspils": {
+      "Item1": "Ventspils \u00b7 commercial \u00b7 81 block pier, berth to the north \u00b7 /earth tp 57.403187 21.544783",
+      "Item2": "Ventspils \u00b7 commercial \u00b7 81 block pier, berth to the north \u00b7 /earth tp 57.403187 21.544783"
+    },
+    "ventspils-2": {
+      "Item1": "Ventspils \u00b7 commercial \u00b7 ventspils-2 \u00b7 66 block pier, berth to the east \u00b7 /earth tp 57.411721 21.555023",
+      "Item2": "Ventspils \u00b7 commercial \u00b7 ventspils-2 \u00b7 66 block pier, berth to the east \u00b7 /earth tp 57.411721 21.555023"
+    }
+  }
+}

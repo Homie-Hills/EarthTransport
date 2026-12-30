@@ -1,0 +1,20 @@
+{
+  "veto": 7,
+  "ports": 3,
+  "rejected": {
+    "riga": {
+      "Item1": 2168902,
+      "Item2": 367859
+    },
+    "liepaja": {
+      "Item1": 2134403,
+      "Item2": 372685
+    },
+    "ventspils": {
+      "Item1": 2140599,
+      "Item2": 362939
+    }
+  },
+  "result": "Ventspils \u00b7 commercial \u00b7 81 block pier, berth to the north \u00b7 /earth tp 57.403187 21.544783",
+  "duplicate": "Ventspils \u00b7 commercial \u00b7 81 block pier, berth to the north \u00b7 /earth tp 57.403187 21.544783"
+}

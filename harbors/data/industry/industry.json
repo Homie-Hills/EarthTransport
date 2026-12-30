@@ -1,0 +1,157 @@
+{
+  "ports": [
+    {
+      "id": "riga",
+      "berths": 2,
+      "warehouses": 1,
+      "cranes": 2,
+      "stacks": 3,
+      "cargo": "mixed",
+      "mappedBerths": 0,
+      "mappedWarehouses": 1,
+      "mappedCranes": 2,
+      "dx": 1,
+      "dz": 1,
+      "candidates": [
+        {
+          "ref": "n1295489842",
+          "dx": 1,
+          "dz": 1,
+          "score": 650
+        },
+        {
+          "ref": "w262118879",
+          "dx": 0,
+          "dz": 1,
+          "score": 0
+        },
+        {
+          "ref": "w631642766",
+          "dx": 1,
+          "dz": -1,
+          "score": 0
+        },
+        {
+          "ref": "w1347816309",
+          "dx": -1,
+          "dz": 1,
+          "score": 13660
+        },
+        {
+          "ref": "w1489501784",
+          "dx": 1,
+          "dz": 1,
+          "score": 12
+        },
+        {
+          "ref": "w256326121",
+          "dx": 1,
+          "dz": -1,
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "liepaja",
+      "berths": 3,
+      "warehouses": 2,
+      "cranes": 2,
+      "stacks": 5,
+      "cargo": "mixed",
+      "mappedBerths": 48,
+      "mappedWarehouses": 20,
+      "mappedCranes": 5,
+      "dx": 1,
+      "dz": 1,
+      "candidates": [
+        {
+          "ref": "n11901187354",
+          "dx": 1,
+          "dz": 1,
+          "score": 93467
+        },
+        {
+          "ref": "n11901187347",
+          "dx": 1,
+          "dz": 1,
+          "score": 46047
+        },
+        {
+          "ref": "w1423097535",
+          "dx": 1,
+          "dz": -1,
+          "score": 4518
+        },
+        {
+          "ref": "n11901187361",
+          "dx": -1,
+          "dz": 1,
+          "score": 36759
+        },
+        {
+          "ref": "n11901187350",
+          "dx": 1,
+          "dz": 1,
+          "score": 114976
+        },
+        {
+          "ref": "n11901187358",
+          "dx": 1,
+          "dz": 1,
+          "score": 65714
+        }
+      ]
+    },
+    {
+      "id": "ventspils",
+      "berths": 3,
+      "warehouses": 1,
+      "cranes": 1,
+      "stacks": 4,
+      "cargo": "liquid",
+      "mappedBerths": 55,
+      "mappedWarehouses": 4,
+      "mappedCranes": 2,
+      "dx": -1,
+      "dz": 1,
+      "candidates": [
+        {
+          "ref": "n4310530796",
+          "dx": -1,
+          "dz": 1,
+          "score": 70484
+        },
+        {
+          "ref": "n11891964090",
+          "dx": 1,
+          "dz": 1,
+          "score": 36272
+        },
+        {
+          "ref": "n4310530789",
+          "dx": -1,
+          "dz": -1,
+          "score": 22578
+        },
+        {
+          "ref": "n11891964099",
+          "dx": 0,
+          "dz": -1,
+          "score": 79705
+        },
+        {
+          "ref": "n4310530801",
+          "dx": 0,
+          "dz": 1,
+          "score": 34134
+        },
+        {
+          "ref": "n11891964073",
+          "dx": -1,
+          "dz": -1,
+          "score": 62398
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "serverLogs": {
+    "firstRun": {
+      "errors": 0,
+      "lostReservations": 0,
+      "slowTicks": 34,
+      "slowestMs": 5244.0,
+      "actorWarnings": 0
+    },
+    "restart": {
+      "errors": 0,
+      "lostReservations": 0,
+      "slowTicks": 2,
+      "slowestMs": 1067.0,
+      "actorWarnings": 0
+    }
+  },
+  "layout": {
+    "international": "6593CB129259664CEB17EE0A4AE4B6684E627907908DAB433DA601C217C4D7B8",
+    "europe": {
+      "stations": 23433,
+      "lines": 24194,
+      "fields": 1771,
+      "stationHash": "CE71BAD9088A8736947C854D1BB9B42CF6D24A34F62D41673D67F4F63D592EB1",
+      "lineHash": "51B720477187EC113D6C0B84D40838710E2303A49287D020A8821338B8FC7F85",
+      "airportHash": "6532930C3EAC953408E5CF787AE75EF556948E4BA4D29C4ACDC6244195B37CA0"
+    },
+    "seed": 715191,
+    "scale": 10,
+    "baseline": "0BD020DB7E60900B259C38E6723E7E52416529DDFDD111A39370A37F3793BA24",
+    "candidate": "FB14EBDCFD7CFC3A1FE36DE9F99CCF3279064FA73DE4D1AEEF74CB9D7690CA1B"
+  },
+  "firstRunLabBuild": "10AB98A1241D9ED492E9318D5072EE009E980ABC584F9C56C514253447BD79AB",
+  "restoredUsingPlayerBuild": "FB14EBDCFD7CFC3A1FE36DE9F99CCF3279064FA73DE4D1AEEF74CB9D7690CA1B",
+  "harborReplies": {
+    "tallinn": "Tallinn (EE) · commercial · 64 block pier, berth to the east · 2 berths · see /etharbor tallinn-2 · /earth tp 59.455624 24.774236",
+    "tallinn-2": "Tallinn (EE) · commercial · tallinn-2 · 65 block pier, berth to the east · /earth tp 59.455624 24.770643",
+    "muuga": "Muuga (EE) · commercial · 58 block pier, berth to the east · 2 berths · see /etharbor muuga-2 · /earth tp 59.496764 24.968251",
+    "muuga-2": "Muuga (EE) · commercial · muuga-2 · 55 block pier, berth to the east · /earth tp 59.496405 24.964478",
+    "paldiski": "Paldiski (EE) · commercial · 65 block pier, berth to the north · 2 berths · see /etharbor paldiski-2 · /earth tp 59.352773 24.036350",
+    "paldiski-2": "Paldiski (EE) · commercial · paldiski-2 · 64 block pier, berth to the west · /earth tp 59.347204 24.048117",
+    "parnu": "Pärnu (EE) · regional · 62 block pier, berth to the west · /earth tp 58.374477 24.475040",
+    "kuivastu": "Kuivastu (EE) · regional · 36 block pier, berth to the east · /earth tp 58.574160 23.391699",
+    "virtsu": "Virtsu (EE) · regional · 36 block pier, berth to the north · /earth tp 58.575418 23.505323",
+    "klaipeda": "Klaipėda (LT) · commercial · 109 block pier, berth to the west · /earth tp 55.672598 21.141663",
+    "sventoji": "Šventoji (LT) · regional · 64 block pier, berth to the north · /earth tp 56.024536 21.067919",
+    "nida": "Nida (LT) · marina · 66 block pier, berth to the west · /earth tp 55.295688 21.010074",
+    "riga": "Rīga (LV) · commercial · 44 block pier, berth to the south · 2 berths · see /etharbor riga-2 · /earth tp 57.056010 24.032488",
+    "riga-2": "Rīga (LV) · commercial · riga-2 · 44 block pier, berth to the east · /earth tp 57.057087 24.019014",
+    "liepaja": "Liepāja (LV) · commercial · 66 block pier, berth to the east · 3 berths · see /etharbor liepaja-2, liepaja-3 · /earth tp 56.528281 20.989864",
+    "liepaja-2": "Liepāja (LV) · commercial · liepaja-2 · 65 block pier, berth to the east · /earth tp 56.527473 20.986271",
+    "liepaja-3": "Liepāja (LV) · commercial · liepaja-3 · 65 block pier, berth to the east · /earth tp 56.527383 20.983307",
+    "ventspils": "Ventspils (LV) · commercial · 82 block pier, berth to the north · 2 berths · see /etharbor ventspils-2 · /earth tp 57.403098 21.544693",
+    "ventspils-2": "Ventspils (LV) · commercial · ventspils-2 · 66 block pier, berth to the east · /earth tp 57.411541 21.554574",
+    "jurmala": "Jūrmala (LV) · marina · 36 block pier, berth to the north · /earth tp 57.009749 23.933953",
+    "skulte": "Skulte (LV) · regional · 64 block pier, berth to the north · /earth tp 57.317673 24.399140",
+    "mersrags": "Mērsrags (LV) · regional · 64 block pier, berth to the south · /earth tp 57.341657 23.136695",
+    "salacgriva": "Salacgrīva (LV) · regional · 69 block pier, berth to the north · /earth tp 57.764827 24.344618",
+    "pavilosta": "Pāvilosta (LV) · marina · 73 block pier, berth to the east · /earth tp 56.896389 21.172741",
+    "roja": "Roja (LV) · regional · 63 block pier, berth to the east · /earth tp 57.514033 22.804264",
+    "engure": "Engure (LV) · marina · 64 block pier, berth to the south · /earth tp 57.162184 23.238373",
+    "kuivizi": "Kuiviži (LV) · marina · 65 block pier, berth to the north · /earth tp 57.791685 24.343810"
+  },
+  "controls": {
+    "beforeAndAfter": [
+      "/etroute Mettlach > Besseringen (Saar) | Mettlach → Besseringen (Saar) · direct · 241 blocks",
+      "/etroute Besseringen (Saar) > Mettlach | Besseringen (Saar) → Mettlach · direct · 241 blocks",
+      "/etfind EVRA | Riga International Airport EVRA (LV, large_airport, Placed) /earth tp 56.920731 23.970690"
+    ],
+    "initialNodes": 36,
+    "restoredNodes": 36,
+    "checkedAfterRestart": 36,
+    "missing": 9
+  },
+  "savedDocks": [
+    {
+      "id": "tallinn",
+      "x": 2176486,
+      "y": 110,
+      "z": 340075,
+      "length": 64,
+      "facilityChecks": 930,
+      "deckBlocks": 320,
+      "checks": 1773,
+      "mismatched": 0
+    },
+    {
+      "id": "tallinn-2",
+      "x": 2176446,
+      "y": 110,
+      "z": 340075,
+      "length": 65,
+      "facilityChecks": 57,
+      "deckBlocks": 325,
+      "checks": 913,
+      "mismatched": 0
+    },
+    {
+      "id": "muuga",
+      "x": 2178646,
+      "y": 110,
+      "z": 339617,
+      "length": 58,
+      "facilityChecks": 930,
+      "deckBlocks": 290,
+      "checks": 1694,
+      "mismatched": 0
+    },
+    {
+      "id": "muuga-2",
+      "x": 2178604,
+      "y": 110,
+      "z": 339621,
+      "length": 55,
+      "facilityChecks": 175,
+      "deckBlocks": 275,
+      "checks": 900,
+      "mismatched": 0
+    },
+    {
+      "id": "paldiski",
+      "x": 2168259,
+      "y": 110,
+      "z": 341232,
+      "length": 65,
+      "facilityChecks": 889,
+      "deckBlocks": 325,
+      "checks": 1745,
+      "mismatched": 0
+    },
+    {
+      "id": "paldiski-2",
+      "x": 2168402,
+      "y": 110,
+      "z": 341306,
+      "length": 64,
+      "facilityChecks": 175,
+      "deckBlocks": 320,
+      "checks": 1018,
+      "mismatched": 0
+    },
+    {
+      "id": "parnu",
+      "x": 2173155,
+      "y": 110,
+      "z": 352135,
+      "length": 62,
+      "facilityChecks": 0,
+      "deckBlocks": 310,
+      "checks": 817,
+      "mismatched": 0
+    },
+    {
+      "id": "kuivastu",
+      "x": 2161094,
+      "y": 110,
+      "z": 349888,
+      "length": 36,
+      "facilityChecks": 0,
+      "deckBlocks": 180,
+      "checks": 474,
+      "mismatched": 0
+    },
+    {
+      "id": "virtsu",
+      "x": 2162347,
+      "y": 110,
+      "z": 349886,
+      "length": 36,
+      "facilityChecks": 0,
+      "deckBlocks": 180,
+      "checks": 474,
+      "mismatched": 0
+    },
+    {
+      "id": "klaipeda",
+      "x": 2136044,
+      "y": 110,
+      "z": 382214,
+      "length": 109,
+      "facilityChecks": 930,
+      "deckBlocks": 545,
+      "checks": 2366,
+      "mismatched": 0
+    },
+    {
+      "id": "sventoji",
+      "x": 2135211,
+      "y": 110,
+      "z": 378284,
+      "length": 64,
+      "facilityChecks": 0,
+      "deckBlocks": 320,
+      "checks": 843,
+      "mismatched": 0
+    },
+    {
+      "id": "nida",
+      "x": 2134579,
+      "y": 110,
+      "z": 386410,
+      "length": 66,
+      "facilityChecks": 0,
+      "deckBlocks": 330,
+      "checks": 869,
+      "mismatched": 0
+    },
+    {
+      "id": "riga",
+      "x": 2168240,
+      "y": 110,
+      "z": 366801,
+      "length": 44,
+      "facilityChecks": 930,
+      "deckBlocks": 220,
+      "checks": 1510,
+      "mismatched": 0
+    },
+    {
+      "id": "riga-2",
+      "x": 2168078,
+      "y": 110,
+      "z": 366777,
+      "length": 44,
+      "facilityChecks": 175,
+      "deckBlocks": 220,
+      "checks": 755,
+      "mismatched": 0
+    },
+    {
+      "id": "liepaja",
+      "x": 2134354,
+      "y": 110,
+      "z": 372664,
+      "length": 66,
+      "facilityChecks": 930,
+      "deckBlocks": 330,
+      "checks": 1799,
+      "mismatched": 0
+    },
+    {
+      "id": "liepaja-2",
+      "x": 2134314,
+      "y": 110,
+      "z": 372673,
+      "length": 65,
+      "facilityChecks": 888,
+      "deckBlocks": 325,
+      "checks": 1744,
+      "mismatched": 0
+    },
+    {
+      "id": "liepaja-3",
+      "x": 2134281,
+      "y": 110,
+      "z": 372674,
+      "length": 65,
+      "facilityChecks": 0,
+      "deckBlocks": 325,
+      "checks": 856,
+      "mismatched": 0
+    },
+    {
+      "id": "ventspils",
+      "x": 2140519,
+      "y": 110,
+      "z": 362937,
+      "length": 82,
+      "facilityChecks": 941,
+      "deckBlocks": 410,
+      "checks": 2021,
+      "mismatched": 0
+    },
+    {
+      "id": "ventspils-2",
+      "x": 2140641,
+      "y": 110,
+      "z": 362831,
+      "length": 66,
+      "facilityChecks": 57,
+      "deckBlocks": 330,
+      "checks": 926,
+      "mismatched": 0
+    },
+    {
+      "id": "jurmala",
+      "x": 2167119,
+      "y": 110,
+      "z": 367316,
+      "length": 36,
+      "facilityChecks": 0,
+      "deckBlocks": 180,
+      "checks": 474,
+      "mismatched": 0
+    },
+    {
+      "id": "skulte",
+      "x": 2172298,
+      "y": 110,
+      "z": 363888,
+      "length": 64,
+      "facilityChecks": 0,
+      "deckBlocks": 320,
+      "checks": 843,
+      "mismatched": 0
+    },
+    {
+      "id": "mersrags",
+      "x": 2158267,
+      "y": 110,
+      "z": 363621,
+      "length": 64,
+      "facilityChecks": 0,
+      "deckBlocks": 320,
+      "checks": 843,
+      "mismatched": 0
+    },
+    {
+      "id": "salacgriva",
+      "x": 2171691,
+      "y": 110,
+      "z": 358910,
+      "length": 69,
+      "facilityChecks": 0,
+      "deckBlocks": 345,
+      "checks": 909,
+      "mismatched": 0
+    },
+    {
+      "id": "pavilosta",
+      "x": 2136390,
+      "y": 110,
+      "z": 368566,
+      "length": 73,
+      "facilityChecks": 0,
+      "deckBlocks": 365,
+      "checks": 962,
+      "mismatched": 0
+    },
+    {
+      "id": "roja",
+      "x": 2154554,
+      "y": 110,
+      "z": 361690,
+      "length": 63,
+      "facilityChecks": 0,
+      "deckBlocks": 315,
+      "checks": 830,
+      "mismatched": 0
+    },
+    {
+      "id": "engure",
+      "x": 2159399,
+      "y": 110,
+      "z": 365619,
+      "length": 64,
+      "facilityChecks": 0,
+      "deckBlocks": 320,
+      "checks": 843,
+      "mismatched": 0
+    },
+    {
+      "id": "kuivizi",
+      "x": 2171682,
+      "y": 110,
+      "z": 358611,
+      "length": 65,
+      "facilityChecks": 0,
+      "deckBlocks": 325,
+      "checks": 856,
+      "mismatched": 0
+    }
+  ],
+  "totalDeckBlocks": 8370.0,
+  "totalFacilityChecks": 8007.0,
+  "totalBlockChecks": 30057.0
+}

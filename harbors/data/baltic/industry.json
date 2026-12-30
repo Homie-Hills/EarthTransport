@@ -1,0 +1,202 @@
+{
+  "ports": [
+    {
+      "id": "tallinn",
+      "berths": 2,
+      "warehouses": 1,
+      "cranes": 1,
+      "stacks": 4,
+      "cargo": "mixed",
+      "mappedBerths": 0,
+      "mappedWarehouses": 4,
+      "mappedCranes": 1,
+      "dx": -1,
+      "dz": -1,
+      "candidates": [
+        {
+          "ref": "n421693998",
+          "dx": -1,
+          "dz": -1,
+          "score": 6874
+        },
+        {
+          "ref": "w117934390",
+          "dx": 1,
+          "dz": 1,
+          "score": 4550
+        },
+        {
+          "ref": "n615005121",
+          "dx": 1,
+          "dz": 1,
+          "score": 0
+        },
+        {
+          "ref": "w985566620",
+          "dx": 1,
+          "dz": -1,
+          "score": 1208
+        },
+        {
+          "ref": "w975170279",
+          "dx": -1,
+          "dz": 1,
+          "score": 9075
+        },
+        {
+          "ref": "n319666667",
+          "dx": 1,
+          "dz": 1,
+          "score": 4891
+        }
+      ]
+    },
+    {
+      "id": "muuga",
+      "berths": 2,
+      "warehouses": 1,
+      "cranes": 2,
+      "stacks": 3,
+      "cargo": "mixed",
+      "mappedBerths": 0,
+      "mappedWarehouses": 1,
+      "mappedCranes": 13,
+      "dx": -1,
+      "dz": -1,
+      "candidates": [
+        {
+          "ref": "n6647120547",
+          "dx": -1,
+          "dz": -1,
+          "score": 77828
+        },
+        {
+          "ref": "w135248784",
+          "dx": 1,
+          "dz": 1,
+          "score": 31005
+        },
+        {
+          "ref": "w135248790",
+          "dx": 1,
+          "dz": 1,
+          "score": 0
+        },
+        {
+          "ref": "w135248789",
+          "dx": 1,
+          "dz": 1,
+          "score": 0
+        },
+        {
+          "ref": "w135248791",
+          "dx": 1,
+          "dz": 1,
+          "score": 124
+        }
+      ]
+    },
+    {
+      "id": "paldiski",
+      "berths": 2,
+      "warehouses": 1,
+      "cranes": 2,
+      "stacks": 2,
+      "cargo": "mixed",
+      "mappedBerths": 0,
+      "mappedWarehouses": 0,
+      "mappedCranes": 9,
+      "dx": -1,
+      "dz": 1,
+      "candidates": [
+        {
+          "ref": "n3042008678",
+          "dx": -1,
+          "dz": 1,
+          "score": 31580
+        },
+        {
+          "ref": "n9272061050",
+          "dx": 1,
+          "dz": 1,
+          "score": 48450
+        },
+        {
+          "ref": "n9272061066",
+          "dx": -1,
+          "dz": -1,
+          "score": 23415
+        },
+        {
+          "ref": "n7351298366",
+          "dx": -1,
+          "dz": -1,
+          "score": 18710
+        },
+        {
+          "ref": "w1011400300",
+          "dx": 1,
+          "dz": -1,
+          "score": 26600
+        },
+        {
+          "ref": "w1011400302",
+          "dx": 1,
+          "dz": 1,
+          "score": 36575
+        }
+      ]
+    },
+    {
+      "id": "klaipeda",
+      "berths": 2,
+      "warehouses": 1,
+      "cranes": 1,
+      "stacks": 3,
+      "cargo": "mixed",
+      "mappedBerths": 3,
+      "mappedWarehouses": 2,
+      "mappedCranes": 0,
+      "dx": 1,
+      "dz": -1,
+      "candidates": [
+        {
+          "ref": "n412686570",
+          "dx": 1,
+          "dz": -1,
+          "score": 20772
+        },
+        {
+          "ref": "w251336467",
+          "dx": 1,
+          "dz": 1,
+          "score": 0
+        },
+        {
+          "ref": "n2419015046",
+          "dx": 1,
+          "dz": 1,
+          "score": 0
+        },
+        {
+          "ref": "w1532316671",
+          "dx": -1,
+          "dz": -1,
+          "score": 0
+        },
+        {
+          "ref": "w1532316676",
+          "dx": -1,
+          "dz": -1,
+          "score": 6064
+        },
+        {
+          "ref": "n718955957",
+          "dx": 1,
+          "dz": 1,
+          "score": 10315
+        }
+      ]
+    }
+  ]
+}

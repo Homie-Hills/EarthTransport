@@ -31,6 +31,11 @@ public sealed partial class LatviaSystem:ModSystem
     public override void StartServerSide(ICoreServerAPI server)
     {
         api=server;
+#if HARBORS
+        api.ChatCommands.Create("etharbor").WithDescription("List Baltic harbors, or look up a port by name")
+            .RequiresPrivilege(Privilege.chat).WithArgs(api.ChatCommands.Parsers.OptionalAll("port"))
+            .HandleWith(args=>TextCommandResult.Success(HarborInfo((string)args[0])));
+#endif
 #if ORIGIN
         Vegetation.Listen(server);
 #endif
@@ -171,6 +176,9 @@ public sealed partial class LatviaSystem:ModSystem
     void Start()
     {
         if(Plan==null || !rail.Active)return;
+#if HARBORS
+        StartHarbors();
+#endif
 #if REJOIN
         StartRejoin();
 #endif
@@ -233,6 +241,9 @@ public sealed partial class LatviaSystem:ModSystem
     }
     public override void Dispose()
     {
+#if HARBORS
+        if(harborListener!=0)api.Event.UnregisterGameTickListener(harborListener);
+#endif
 #if REJOIN
         if(rejoinListener!=0)api.Event.UnregisterGameTickListener(rejoinListener);
 #endif

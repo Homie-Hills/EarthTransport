@@ -65,6 +65,9 @@ public sealed partial class LatviaSystem
     internal string Demand(string target){
         if(neighbours==null)return "Generation is inactive. Select Earth Transport in a new Earth world.";
         string text=(target??"").Trim();
+#if HARBORS
+        if(text.StartsWith("harbor ",StringComparison.OrdinalIgnoreCase))return RequestHarbor(text.Substring(7));
+#endif
         if(text.Equals("status",StringComparison.OrdinalIgnoreCase))
             return $"{queue.Count} pending, {completed} placed, {failed} unsuccessful this session. "+string.Join(" / ",problems);
         if(text.Equals("cancel",StringComparison.OrdinalIgnoreCase)){

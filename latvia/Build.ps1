@@ -1,5 +1,7 @@
-param([switch]$Snapshot,[switch]$Adaptive,[switch]$West,[switch]$Central,[switch]$Trial,[switch]$Baseline,[switch]$Full,[switch]$Test,[string]$Game = "$env:APPDATA\Vintagestory", [string]$Mods = "$PSScriptRoot\..\.work\mods",
+param([switch]$Harbors,[switch]$HarborLab,[switch]$Snapshot,[switch]$Adaptive,[switch]$West,[switch]$Central,[switch]$Trial,[switch]$Baseline,[switch]$Full,[switch]$Test,[string]$Game = "$env:APPDATA\Vintagestory", [string]$Mods = "$PSScriptRoot\..\.work\mods",
       [switch]$Regional,[switch]$Baltic,[switch]$Precision,[switch]$Depot,[switch]$Europe,[switch]$Mapped,[ValidateSet('Fields','Motion','DepotCheck')][string]$ProbeName,[switch]$WorldPilot,[switch]$Terrain,[switch]$Automatic,[switch]$Highlands,[switch]$Clearance,[switch]$RetrySurvey,[switch]$Rejoin,[switch]$Survey,[switch]$Fit,[switch]$Critical,[switch]$Relief,[switch]$Capture,[switch]$Refinement,[switch]$Yards,[switch]$Spacing,[switch]$Origin,[switch]$ClearPath,[switch]$Approach,[switch]$Fallback,[switch]$MappedStops)
+if($HarborLab){$Harbors=$true}
+if($Harbors){$Snapshot=$true;$harborDir="$PSScriptRoot\..\harbors"}
 if($Snapshot){
     if($Capture -or $Survey -or $Trial -or $Baseline){throw 'Use the snapshot only with the published pilot build.'}
     $MappedStops=$true
@@ -40,6 +42,10 @@ if($WorldPilot){
         $pilot="$pilot\$variant"
         if($Snapshot){
             $pilot="$pilotRoot\.work\snapshot"
+            if($Harbors){
+                $pilot="$harborDir\.work"
+                if(!$HarborLab){$pilot+="\preview"}
+            }
             New-Item -ItemType Directory -Path $pilot -Force | Out-Null
             foreach($name in 'network.json','structures.json'){
                 Copy-Item -LiteralPath "$pilotRoot\data\$name" -Destination $pilot -Force
@@ -191,6 +197,12 @@ if($Regional){
         $refs+="/r:$work\rustandrailroads2.dll"
     } finally { $archive.Dispose() }
 }
+if($Harbors){
+    $refs+="/r:$Game\Mods\VSSurvivalMod.dll"
+    $files+=@('/define:HARBORS',"/resource:$harborDir\data\ports.json,ports.json","/resource:$harborDir\data\industry\industry.json,industry.json","/resource:$harborDir\data\baltic\ports.json,baltic-ports.json","/resource:$harborDir\data\baltic\industry.json,baltic-industry.json")
+    $files+=(Get-ChildItem "$harborDir\src" -Filter '*.cs').FullName
+    if($HarborLab){$files+='/define:HARBORLAB'}
+}
 dotnet $csc /nologo /nowarn:1701 /nostdlib /target:library /optimize+ /deterministic "/out:$out\EarthTransport.dll" "/resource:$payload,latvia.json" $refs $files
 if ($LASTEXITCODE) { throw 'Build failed' }
 Copy-Item "$src\*.json" $out -Force
@@ -214,6 +226,12 @@ if($WorldPilot){
             $info.description='International 1:10 test catalogue. Use a fresh world.'
             $info.version=if($Capture){'0.11.12-capture'}elseif($MappedStops){'0.11.20-stops'}elseif($Fallback){'0.11.19-fallback'}elseif($Approach){'0.11.18-approach'}elseif($ClearPath){'0.11.17-clearpath'}elseif($Origin){'0.11.16-origin'}elseif($Spacing){'0.11.15-spacing'}elseif($Yards){'0.11.14-yards'}elseif($Refinement){'0.11.13-pass'}elseif($Relief){'0.11.11-relief'}elseif($Critical){'0.11.10-crossings'}elseif($Fit){'0.11.9-fit'}elseif($Survey){'0.11.8-sampling'}elseif($Rejoin){'0.11.7-columns'}elseif($RetrySurvey){'0.11.5-survey'}elseif($Clearance){'0.11.4-clearance'}elseif($Highlands){'0.11.3-highlands'}else{'0.11.2-auto'}
         }
+    }
+    if($Harbors){
+        $info.version='0.12.3'
+        $info.name='Earth Transport · Baltic harbors'
+        $info.description='Experimental harbors for fresh Earth 1:10 worlds.'
+        if($HarborLab){$info.name+=' (lab only)'}
     }
     $info|ConvertTo-Json -Depth 8|Set-Content "$out/modinfo.json"
 }

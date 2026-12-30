@@ -1,0 +1,38 @@
+using System;
+using Vintagestory.API.Common;
+
+namespace VsLab;
+
+sealed partial class Probe
+{
+    // The regular raw hotkey handler reconstructs a mouse event at the OS
+    // pointer, so a foreground UI slot can intercept a lab click. Hold the
+    // game's post-GUI right button instead. The engine still performs normal
+    // targeting, item-use ticks, network send and server-side validation.
+    object UseCharter()
+    {
+        if (!c.IsSinglePlayer || !LocalClient(c) || !c.PlayerReadyFired || c.IsGamePaused)
+            throw new InvalidOperationException("Requires a ready single-player lab.");
+        var p=c.World.Player;
+        var inv=p.InventoryManager;
+        var stack=inv.ActiveHotbarSlot?.Itemstack;
+        if (p.WorldData.CurrentGameMode!=EnumGameMode.Survival || !p.Entity.Alive ||
+            stack?.Collectible.Code?.ToString()!="ships:shipdeed-caravel" ||
+            stack.StackSize!=1 || !inv.MouseItemSlot.Empty)
+            throw new InvalidOperationException("Need survival mode, one held caravel charter and an empty cursor.");
+        var input=c.Input;
+        var world=input.InWorldMouseButton;
+        var raw=input.MouseButton;
+        if (held.Count!=0 || p.Entity.Controls.HandUse!=EnumHandInteract.None ||
+            world.Left || world.Middle || world.Right || raw.Left || raw.Middle || raw.Right)
+            throw new InvalidOperationException("An interaction is already active.");
+        bool previous=input.MouseWorldInteractAnyway;
+        return Hold("charter",2200,()=>{
+            input.MouseWorldInteractAnyway=true;
+            world.Right=true;
+        },()=>{
+            world.Right=false;
+            input.MouseWorldInteractAnyway=previous;
+        });
+    }
+}
