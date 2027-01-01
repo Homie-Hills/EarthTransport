@@ -1,0 +1,90 @@
+[
+  {
+    "id": "wpi4800",
+    "width": 480,
+    "height": 288,
+    "required": 3,
+    "Approach": 3,
+    "Basin": 3
+  },
+  {
+    "id": "wpi53650",
+    "width": 288,
+    "height": 480,
+    "required": 3,
+    "Approach": 3,
+    "Basin": 3
+  },
+  {
+    "id": "wpi3000",
+    "width": 288,
+    "height": 480,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 4
+  },
+  {
+    "id": "wpi3000-2",
+    "width": 288,
+    "height": 480,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 4
+  },
+  {
+    "id": "wpi12560",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 10
+  },
+  {
+    "id": "wpi56280",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 4
+  },
+  {
+    "id": "wpi56280-2",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 4
+  },
+  {
+    "id": "wpi57840",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 5,
+    "Basin": 4
+  },
+  {
+    "id": "wpi57840-2",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 6,
+    "Basin": 4
+  },
+  {
+    "id": "riga",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 6,
+    "Basin": 4
+  },
+  {
+    "id": "riga-2",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 6
+  }
+]

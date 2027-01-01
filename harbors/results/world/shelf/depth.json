@@ -1,0 +1,26 @@
+[
+  {
+    "id": "wpi3000",
+    "width": 288,
+    "height": 480,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 4
+  },
+  {
+    "id": "wpi3000-2",
+    "width": 288,
+    "height": 480,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 4
+  },
+  {
+    "id": "wpi53650",
+    "width": 288,
+    "height": 480,
+    "required": 3,
+    "Approach": 3,
+    "Basin": 3
+  }
+]

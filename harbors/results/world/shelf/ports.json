@@ -1,0 +1,128 @@
+[
+  {
+    "id": "wpi3000",
+    "source": "wpi3000",
+    "bankLat": 43.61209698024624,
+    "bankLon": -79.38329554164538,
+    "length": 244,
+    "x": 1016884,
+    "y": 117,
+    "z": 516711,
+    "dx": 0,
+    "dz": 1,
+    "Yard": {
+      "Width": 25,
+      "Depth": 24,
+      "Side": -1,
+      "Front": -220,
+      "Style": 0,
+      "Stacks": 3,
+      "Warehouse": true,
+      "Crane": true
+    },
+    "RoadEnd": {
+      "Item1": 1016884,
+      "Item2": 516467
+    },
+    "Deck": {
+      "Item1": 1016882,
+      "Item2": 516468,
+      "Item3": 1016887,
+      "Item4": 516712
+    },
+    "Approach": {
+      "Item1": 1016871,
+      "Item2": 516681,
+      "Item3": 1016882,
+      "Item4": 516716
+    },
+    "Basin": {
+      "Item1": 1016861,
+      "Item2": 516716,
+      "Item3": 1016894,
+      "Item4": 516748
+    },
+    "BridgeFloorMinY": 147
+  },
+  {
+    "id": "wpi3000-2",
+    "source": "wpi3000",
+    "bankLat": 43.61209698024624,
+    "bankLon": -79.3869782351814,
+    "length": 246,
+    "x": 1016843,
+    "y": 117,
+    "z": 516713,
+    "dx": 0,
+    "dz": 1,
+    "RoadEnd": {
+      "Item1": 1016843,
+      "Item2": 516467
+    },
+    "Deck": {
+      "Item1": 1016841,
+      "Item2": 516468,
+      "Item3": 1016846,
+      "Item4": 516714
+    },
+    "Approach": {
+      "Item1": 1016830,
+      "Item2": 516683,
+      "Item3": 1016841,
+      "Item4": 516718
+    },
+    "Basin": {
+      "Item1": 1016820,
+      "Item2": 516718,
+      "Item3": 1016853,
+      "Item4": 516750
+    },
+    "BridgeFloorMinY": 147
+  },
+  {
+    "id": "wpi53650",
+    "source": "wpi53650",
+    "bankLat": -33.85599479407866,
+    "bankLon": 151.20703324603988,
+    "length": 48,
+    "x": 3584082,
+    "y": 110,
+    "z": 1378842,
+    "dx": 0,
+    "dz": -1,
+    "clearance": 3,
+    "Yard": {
+      "Width": 19,
+      "Depth": 24,
+      "Side": -1,
+      "Front": -24,
+      "Style": 0,
+      "Stacks": 1,
+      "Warehouse": true,
+      "Crane": true
+    },
+    "RoadEnd": {
+      "Item1": 3584082,
+      "Item2": 1378890
+    },
+    "Deck": {
+      "Item1": 3584080,
+      "Item2": 1378842,
+      "Item3": 3584085,
+      "Item4": 1378890
+    },
+    "Approach": {
+      "Item1": 3584085,
+      "Item2": 1378838,
+      "Item3": 3584096,
+      "Item4": 1378873
+    },
+    "Basin": {
+      "Item1": 3584073,
+      "Item2": 1378806,
+      "Item3": 3584106,
+      "Item4": 1378838
+    },
+    "BridgeFloorMinY": 140
+  }
+]

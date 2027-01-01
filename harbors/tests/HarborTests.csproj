@@ -8,6 +8,8 @@
     <Compile Include="../src/Industry.cs" Link="Industry.cs" />
     <Compile Include="../src/Quay.cs" Link="Quay.cs" />
     <Compile Remove="access/**/*.cs;client/**/*.cs" />
+    <Compile Include="../src/Waterfront.cs" Link="Waterfront.cs" />
+    <Compile Include="../src/PortIndex.cs" Link="PortIndex.cs" />
     <Compile Include="../src/Berth.cs" Link="Berth.cs" />
   </ItemGroup>
 </Project>

@@ -33,7 +33,8 @@ public sealed partial class LatviaSystem
     Dictionary<string,Terminal> industry;
     void ReadIndustry(){
         industry=ReadHarborData<Terminals>("industry.json").ports
-            .Concat(ReadHarborData<Terminals>("baltic-industry.json").ports).ToDictionary(t=>t.id);
+            .Concat(ReadHarborData<Terminals>("baltic-industry.json").ports)
+            .Concat(ReadHarborData<Terminals>("world-industry.json").ports).ToDictionary(t=>t.id);
     }
 
     string Exclusion((int x0,int z0,int x1,int z1) bounds){
@@ -47,7 +48,7 @@ public sealed partial class LatviaSystem
 
     // Every footprint is surveyed in the same loaded window as the pier.
     // A failed fit only discards the pending edit list, never clears land.
-    IEnumerable<Quay> Aprons(Dock d,Terminal profile,List<Dock> accepted,int left,int top){
+    IEnumerable<Quay> Aprons(Dock d,Terminal profile,List<Dock> accepted,int left,int top,int width,int height){
         if(profile==null)yield break;
         var yards=accepted.Where(b=>b.Yard!=null).Select(b=>b.Yard).ToList();
         int stacks=profile.stacks-yards.Sum(q=>q.Stacks);
@@ -59,7 +60,7 @@ public sealed partial class LatviaSystem
         int side=profile.Side(d);
         foreach(var yard in Quay.Options(d,side,style,shed,crane,stacks)){
             var b=yard.Bounds(d);
-            if(b.x0<left || b.z0<top || b.x1>left+Span || b.z1>top+Span)continue;
+            if(b.x0<left || b.z0<top || b.x1>left+width || b.z1>top+height)continue;
             if(Exclusion(b)!=null)continue;
             // Keep dry access to other road endpoints as well as berths.
             if(built.Values.Any(other=>other.RoadEnd.x>=b.x0-2 && other.RoadEnd.x<b.x1+2 &&

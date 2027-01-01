@@ -127,6 +127,12 @@ def verify(p, s, refs):
 
     # Do not publish diagnostics, environment paths, player data or entity IDs.
     dock = {k: p[k] for k in ("id", "source", "bankLat", "bankLon", "length", *POSE)}
+    clearance = p.get("clearance", 4)
+    check(type(clearance) is int and clearance in (3, 4), "Invalid channel depth")
+    check(p["length"] <= 320, "Pier exceeds combined survey limit")
+    if clearance == 3:
+        check(pid.startswith("wpi"), "Changed Baltic depth requirement")
+        dock["clearance"] = 3
     # Validate the reported road endpoint and half-open rectangles separately
     # from the implementation in Berth.cs. Export only their numeric bounds.
     length = p["length"]
@@ -159,6 +165,8 @@ def main():
     baltic = any(row["id"].split("-")[0] in {p["id"] for p in extra} for row in rows)
     if baltic or args.baltic or args.ports:
         definitions += extra
+    if args.ports and any(k.startswith("wpi") for k in args.ports.split(",")):
+        definitions += read(CATALOGUE.parent / "world/ports.json")["ports"]
     if len({p["id"] for p in definitions}) != len(definitions):
         raise ValueError("Duplicate catalogue ID")
     catalogue = {p["id"]: {a["ref"] for a in p["candidates"]} for p in definitions}

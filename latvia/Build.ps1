@@ -199,7 +199,7 @@ if($Regional){
 }
 if($Harbors){
     $refs+="/r:$Game\Mods\VSSurvivalMod.dll"
-    $files+=@('/define:HARBORS',"/resource:$harborDir\data\ports.json,ports.json","/resource:$harborDir\data\industry\industry.json,industry.json","/resource:$harborDir\data\baltic\ports.json,baltic-ports.json","/resource:$harborDir\data\baltic\industry.json,baltic-industry.json")
+    $files+=@('/define:HARBORS',"/resource:$harborDir\data\ports.json,ports.json","/resource:$harborDir\data\industry\industry.json,industry.json","/resource:$harborDir\data\baltic\ports.json,baltic-ports.json","/resource:$harborDir\data\baltic\industry.json,baltic-industry.json","/resource:$harborDir\data\world\ports.json,world-ports.json","/resource:$harborDir\data\world\industry.json,world-industry.json")
     $files+=(Get-ChildItem "$harborDir\src" -Filter '*.cs').FullName
     if($HarborLab){$files+='/define:HARBORLAB'}
 }
@@ -228,8 +228,8 @@ if($WorldPilot){
         }
     }
     if($Harbors){
-        $info.version='0.12.3'
-        $info.name='Earth Transport · Baltic harbors'
+        $info.version='0.13.0'
+        $info.name='Earth Transport · World harbors'
         $info.description='Experimental harbors for fresh Earth 1:10 worlds.'
         if($HarborLab){$info.name+=' (lab only)'}
     }

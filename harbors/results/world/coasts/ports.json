@@ -1,0 +1,479 @@
+[
+  {
+    "id": "wpi4800",
+    "source": "wpi4800",
+    "bankLat": 41.893993229108446,
+    "bankLon": -87.6024387614972,
+    "length": 284,
+    "x": 925663,
+    "y": 127,
+    "z": 535594,
+    "dx": 1,
+    "dz": 0,
+    "clearance": 3,
+    "Yard": {
+      "Width": 25,
+      "Depth": 24,
+      "Side": 1,
+      "Front": -258,
+      "Style": 0,
+      "Stacks": 3,
+      "Warehouse": true,
+      "Crane": true
+    },
+    "RoadEnd": {
+      "Item1": 925379,
+      "Item2": 535594
+    },
+    "Deck": {
+      "Item1": 925380,
+      "Item2": 535592,
+      "Item3": 925664,
+      "Item4": 535597
+    },
+    "Approach": {
+      "Item1": 925633,
+      "Item2": 535597,
+      "Item3": 925668,
+      "Item4": 535608
+    },
+    "Basin": {
+      "Item1": 925668,
+      "Item2": 535585,
+      "Item3": 925700,
+      "Item4": 535618
+    },
+    "BridgeFloorMinY": 157
+  },
+  {
+    "id": "wpi53650",
+    "source": "wpi53650",
+    "bankLat": -33.86533670813306,
+    "bankLon": 151.19787142309661,
+    "length": 44,
+    "x": 3583980,
+    "y": 110,
+    "z": 1378950,
+    "dx": 0,
+    "dz": -1,
+    "clearance": 3,
+    "Yard": {
+      "Width": 25,
+      "Depth": 24,
+      "Side": -1,
+      "Front": -14,
+      "Style": 0,
+      "Stacks": 3,
+      "Warehouse": true,
+      "Crane": true
+    },
+    "RoadEnd": {
+      "Item1": 3583980,
+      "Item2": 1378994
+    },
+    "Deck": {
+      "Item1": 3583978,
+      "Item2": 1378950,
+      "Item3": 3583983,
+      "Item4": 1378994
+    },
+    "Approach": {
+      "Item1": 3583983,
+      "Item2": 1378946,
+      "Item3": 3583994,
+      "Item4": 1378981
+    },
+    "Basin": {
+      "Item1": 3583971,
+      "Item2": 1378914,
+      "Item3": 3584004,
+      "Item4": 1378946
+    },
+    "BridgeFloorMinY": 140
+  },
+  {
+    "id": "wpi3000",
+    "source": "wpi3000",
+    "bankLat": 43.612276632439595,
+    "bankLon": -79.38239732370975,
+    "length": 239,
+    "x": 1016894,
+    "y": 117,
+    "z": 516704,
+    "dx": 0,
+    "dz": 1,
+    "Yard": {
+      "Width": 25,
+      "Depth": 24,
+      "Side": -1,
+      "Front": -215,
+      "Style": 0,
+      "Stacks": 3,
+      "Warehouse": true,
+      "Crane": true
+    },
+    "RoadEnd": {
+      "Item1": 1016894,
+      "Item2": 516465
+    },
+    "Deck": {
+      "Item1": 1016892,
+      "Item2": 516466,
+      "Item3": 1016897,
+      "Item4": 516705
+    },
+    "Approach": {
+      "Item1": 1016881,
+      "Item2": 516674,
+      "Item3": 1016892,
+      "Item4": 516709
+    },
+    "Basin": {
+      "Item1": 1016871,
+      "Item2": 516709,
+      "Item3": 1016904,
+      "Item4": 516741
+    },
+    "BridgeFloorMinY": 147
+  },
+  {
+    "id": "wpi3000-2",
+    "source": "wpi3000",
+    "bankLat": 43.61209698024624,
+    "bankLon": -79.38616983903934,
+    "length": 246,
+    "x": 1016852,
+    "y": 117,
+    "z": 516713,
+    "dx": 0,
+    "dz": 1,
+    "RoadEnd": {
+      "Item1": 1016852,
+      "Item2": 516467
+    },
+    "Deck": {
+      "Item1": 1016850,
+      "Item2": 516468,
+      "Item3": 1016855,
+      "Item4": 516714
+    },
+    "Approach": {
+      "Item1": 1016839,
+      "Item2": 516683,
+      "Item3": 1016850,
+      "Item4": 516718
+    },
+    "Basin": {
+      "Item1": 1016829,
+      "Item2": 516718,
+      "Item3": 1016862,
+      "Item4": 516750
+    },
+    "BridgeFloorMinY": 147
+  },
+  {
+    "id": "wpi12560",
+    "source": "wpi12560",
+    "bankLat": -3.1400508615320737,
+    "bankLon": -60.022926513796634,
+    "length": 44,
+    "x": 1232426,
+    "y": 111,
+    "z": 1036985,
+    "dx": 0,
+    "dz": 1,
+    "Yard": {
+      "Width": 25,
+      "Depth": 24,
+      "Side": -1,
+      "Front": -10,
+      "Style": 0,
+      "Stacks": 2,
+      "Warehouse": true,
+      "Crane": true
+    },
+    "RoadEnd": {
+      "Item1": 1232426,
+      "Item2": 1036941
+    },
+    "Deck": {
+      "Item1": 1232424,
+      "Item2": 1036942,
+      "Item3": 1232429,
+      "Item4": 1036986
+    },
+    "Approach": {
+      "Item1": 1232413,
+      "Item2": 1036955,
+      "Item3": 1232424,
+      "Item4": 1036990
+    },
+    "Basin": {
+      "Item1": 1232403,
+      "Item2": 1036990,
+      "Item3": 1232436,
+      "Item4": 1037022
+    },
+    "BridgeFloorMinY": 141
+  },
+  {
+    "id": "wpi56280",
+    "source": "wpi56280/shore391264/0",
+    "bankLat": 21.298665783044026,
+    "bankLon": -157.87083626085845,
+    "length": 51,
+    "x": 143019,
+    "y": 110,
+    "z": 764874,
+    "dx": -1,
+    "dz": 0,
+    "Yard": {
+      "Width": 25,
+      "Depth": 24,
+      "Side": -1,
+      "Front": -27,
+      "Style": 0,
+      "Stacks": 3,
+      "Warehouse": true,
+      "Crane": true
+    },
+    "RoadEnd": {
+      "Item1": 143070,
+      "Item2": 764874
+    },
+    "Deck": {
+      "Item1": 143019,
+      "Item2": 764872,
+      "Item3": 143070,
+      "Item4": 764877
+    },
+    "Approach": {
+      "Item1": 143015,
+      "Item2": 764861,
+      "Item3": 143050,
+      "Item4": 764872
+    },
+    "Basin": {
+      "Item1": 142983,
+      "Item2": 764851,
+      "Item3": 143015,
+      "Item4": 764884
+    },
+    "BridgeFloorMinY": 140
+  },
+  {
+    "id": "wpi56280-2",
+    "source": "wpi56280/shore391264/0",
+    "bankLat": 21.29570152185369,
+    "bankLon": -157.86760267629023,
+    "length": 79,
+    "x": 143106,
+    "y": 110,
+    "z": 764828,
+    "dx": 0,
+    "dz": -1,
+    "RoadEnd": {
+      "Item1": 143106,
+      "Item2": 764907
+    },
+    "Deck": {
+      "Item1": 143104,
+      "Item2": 764828,
+      "Item3": 143109,
+      "Item4": 764907
+    },
+    "Approach": {
+      "Item1": 143109,
+      "Item2": 764824,
+      "Item3": 143120,
+      "Item4": 764859
+    },
+    "Basin": {
+      "Item1": 143097,
+      "Item2": 764792,
+      "Item3": 143130,
+      "Item4": 764824
+    },
+    "BridgeFloorMinY": 140
+  },
+  {
+    "id": "wpi57840",
+    "source": "wpi57840/shore719761/2",
+    "bankLat": 22.24462440714776,
+    "bankLon": 114.18159172202354,
+    "length": 44,
+    "x": 3171872,
+    "y": 110,
+    "z": 754387,
+    "dx": 0,
+    "dz": 1,
+    "Yard": {
+      "Width": 25,
+      "Depth": 24,
+      "Side": -1,
+      "Front": -20,
+      "Style": 0,
+      "Stacks": 3,
+      "Warehouse": true,
+      "Crane": true
+    },
+    "RoadEnd": {
+      "Item1": 3171872,
+      "Item2": 754343
+    },
+    "Deck": {
+      "Item1": 3171870,
+      "Item2": 754344,
+      "Item3": 3171875,
+      "Item4": 754388
+    },
+    "Approach": {
+      "Item1": 3171859,
+      "Item2": 754357,
+      "Item3": 3171870,
+      "Item4": 754392
+    },
+    "Basin": {
+      "Item1": 3171849,
+      "Item2": 754392,
+      "Item3": 3171882,
+      "Item4": 754424
+    },
+    "BridgeFloorMinY": 140
+  },
+  {
+    "id": "wpi57840-2",
+    "source": "wpi57840/shore719761/2",
+    "bankLat": 22.240582232797305,
+    "bankLon": 114.17754974131321,
+    "length": 65,
+    "x": 3171827,
+    "y": 110,
+    "z": 754453,
+    "dx": 0,
+    "dz": 1,
+    "Yard": {
+      "Width": 19,
+      "Depth": 24,
+      "Side": -1,
+      "Front": -41,
+      "Style": 1,
+      "Stacks": 1,
+      "Warehouse": true,
+      "Crane": true
+    },
+    "RoadEnd": {
+      "Item1": 3171827,
+      "Item2": 754388
+    },
+    "Deck": {
+      "Item1": 3171825,
+      "Item2": 754389,
+      "Item3": 3171830,
+      "Item4": 754454
+    },
+    "Approach": {
+      "Item1": 3171814,
+      "Item2": 754423,
+      "Item3": 3171825,
+      "Item4": 754458
+    },
+    "Basin": {
+      "Item1": 3171804,
+      "Item2": 754458,
+      "Item3": 3171837,
+      "Item4": 754490
+    },
+    "BridgeFloorMinY": 140
+  },
+  {
+    "id": "riga",
+    "source": "w1347816309",
+    "bankLat": 57.056009565481226,
+    "bankLon": 24.029613247317315,
+    "length": 44,
+    "x": 2168240,
+    "y": 110,
+    "z": 366801,
+    "dx": 1,
+    "dz": 0,
+    "Yard": {
+      "Width": 25,
+      "Depth": 24,
+      "Side": -1,
+      "Front": -20,
+      "Style": 0,
+      "Stacks": 3,
+      "Warehouse": true,
+      "Crane": true
+    },
+    "RoadEnd": {
+      "Item1": 2168196,
+      "Item2": 366801
+    },
+    "Deck": {
+      "Item1": 2168197,
+      "Item2": 366799,
+      "Item3": 2168241,
+      "Item4": 366804
+    },
+    "Approach": {
+      "Item1": 2168210,
+      "Item2": 366804,
+      "Item3": 2168245,
+      "Item4": 366815
+    },
+    "Basin": {
+      "Item1": 2168245,
+      "Item2": 366792,
+      "Item3": 2168277,
+      "Item4": 366825
+    },
+    "BridgeFloorMinY": 140
+  },
+  {
+    "id": "riga-2",
+    "source": "w1347816309",
+    "bankLat": 57.05421304354769,
+    "bankLon": 24.01901427567705,
+    "length": 44,
+    "x": 2168078,
+    "y": 110,
+    "z": 366777,
+    "dx": 0,
+    "dz": -1,
+    "Yard": {
+      "Width": 25,
+      "Depth": 14,
+      "Side": -1,
+      "Front": -30,
+      "Style": 1,
+      "Stacks": 0,
+      "Warehouse": false,
+      "Crane": true
+    },
+    "RoadEnd": {
+      "Item1": 2168078,
+      "Item2": 366821
+    },
+    "Deck": {
+      "Item1": 2168076,
+      "Item2": 366777,
+      "Item3": 2168081,
+      "Item4": 366821
+    },
+    "Approach": {
+      "Item1": 2168081,
+      "Item2": 366773,
+      "Item3": 2168092,
+      "Item4": 366808
+    },
+    "Basin": {
+      "Item1": 2168069,
+      "Item2": 366741,
+      "Item3": 2168102,
+      "Item4": 366773
+    },
+    "BridgeFloorMinY": 140
+  }
+]

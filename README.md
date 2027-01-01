@@ -1,5 +1,7 @@
 # Earth Transport
 
+**[Download the 0.13.0 development preview](https://github.com/Homie-Hills/EarthTransport/raw/refs/heads/main/harbors/dist/earthtransport_0.13.0.zip)** for a fresh 1:10 Earth world. It surveys 3,696 mapped port sites as you explore. In [five server trials](harbors/World.md), 24 of 25 tested sites generated and all 51 caravel runs passed. Construction can still cause brief pauses.
+
 Build railways, stations, airfields and harbors as you explore a Vintage Story Earth world. Earth Transport projects real routes onto the terrain and passes them to the existing railway and airfield generators for construction.
 
 The [Baltic harbors](harbors/README.md) add 20 mapped ports in Latvia, Estonia and Lithuania. Try `/etharbor Tallinn` to find a pier. See the [boarding diagram](harbors/berth.svg), [placement measurements](harbors/BalticAccuracy.md) and [in-game tests](harbors/Baltic.md). Cargo handling is manual.
@@ -39,7 +41,7 @@ Use PowerShell 7 on Windows, the .NET 10 SDK and the tested game and dependency 
 ./latvia/Build.ps1 -Harbors -Game "$env:APPDATA/Vintagestory" -Mods "$env:APPDATA/VintagestoryData/Mods"
 ```
 
-The build uses the [included catalogue](worldpilot/data) and writes `harbors/.work/preview/dist/earthtransport_0.12.3.zip`. Only install the mod ZIP. The separate diagnostic probes are for development.
+The build uses the [included catalogue](worldpilot/data) and writes `harbors/.work/preview/dist/earthtransport_0.13.0.zip`. Only install the mod ZIP. The separate diagnostic probes are for development.
 
 [Development history](HISTORY.md) includes the older regional trials. Historical launchers, data preparation scripts and server tests refer to local lab folders, earlier builds, external data extracts and prepared saves that are outside this repository.
 

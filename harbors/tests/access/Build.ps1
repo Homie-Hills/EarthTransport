@@ -3,7 +3,7 @@ param([string]$Game="$env:APPDATA\Vintagestory")
 $ErrorActionPreference="Stop"
 $folder="$PSScriptRoot\.work"
 $out=[IO.Directory]::CreateDirectory("$folder\probe").FullName
-$zip=[IO.Compression.ZipFile]::OpenRead((Resolve-Path "$PSScriptRoot\..\..\.work\preview\dist\earthtransport_0.12.3.zip"))
+$zip=[IO.Compression.ZipFile]::OpenRead((Resolve-Path "$PSScriptRoot\..\..\.work\preview\dist\earthtransport_0.13.0.zip"))
 try{[IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry("EarthTransport.dll"),"$folder\EarthTransport.dll",$true)}
 finally{$zip.Dispose()}
 $csc=dotnet --list-sdks|ForEach-Object {

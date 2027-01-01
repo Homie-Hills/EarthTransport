@@ -32,7 +32,7 @@ public sealed partial class LatviaSystem:ModSystem
     {
         api=server;
 #if HARBORS
-        api.ChatCommands.Create("etharbor").WithDescription("List Baltic harbors, or look up a port by name")
+        api.ChatCommands.Create("etharbor").WithDescription("Browse world harbors, or look up a port by name")
             .RequiresPrivilege(Privilege.chat).WithArgs(api.ChatCommands.Parsers.OptionalAll("port"))
             .HandleWith(args=>TextCommandResult.Success(HarborInfo((string)args[0])));
 #endif

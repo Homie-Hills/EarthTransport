@@ -6,6 +6,42 @@ static void Check(bool ok,string reason){
     if(!ok)throw new Exception(reason);
 }
 MultiBerthTests.Run();
+WorldIndexTests.Run();
+var edgeTest=new int[288,288];
+Check(!Waterfront.Next(edgeTest).Any(),"dry fallback");
+for(int i=0;i<288;i++)for(int j=0;j<288;j++)
+    edgeTest[i,j]=i>245?5:j<28?2:0;
+Check(Waterfront.Next(edgeTest).SequenceEqual(new[]{(192,0),(0,-192)}),"follow deeper water first");
+// A shallow shelf splits the landfall and the first navigable basin
+// across two overlapping surveys. Only a combined rectangle may span it.
+foreach(var (dx,dz) in new[]{(1,0),(-1,0),(0,1),(0,-1)}){
+    int w=dx==0?288:480,h=dz==0?288:480;
+    int x=dx==0?144:dx>0?110:369,z=dz==0?144:dz>0?110:369;
+    var shelf=new int[w,h];
+    for(int i=0;i<w;i++)for(int j=0;j<h;j++){
+        int u=(i-x)*dx+(j-z)*dz;
+        shelf[i,j]=u<=0?0:u<160?1:u<209?3:5;
+    }
+    Check(!Berth.Find(shelf,0,0,117,x,z,44).Any(),"ordinary limit crossed");
+    var pier=Berth.Survey(shelf,0,0,117,x,z,44,true).First();
+    Check(pier.clearance==4 && pier.length==239 && pier.RoadEnd==(x,z),"shelf landfall");
+    Check(pier.dx==dx && pier.dz==dz,"shelf direction");
+    for(int i=0;i<w;i++)for(int j=0;j<h;j++){
+        int u=(i-x)*dx+(j-z)*dz;
+        if(u==170)shelf[i,j]=-1;
+    }
+    Check(!Berth.Survey(shelf,0,0,117,x,z,44,true).Any(),"crossed obstruction");
+    for(int i=0;i<w;i++)for(int j=0;j<h;j++){
+        int u=(i-x)*dx+(j-z)*dz;
+        shelf[i,j]=u<=0?0:u<160?1:3;
+    }
+    Check(!Berth.Survey(shelf,0,0,117,x,z,44,false).Any(),"standard depth changed");
+    var shallow=Berth.Survey(shelf,0,0,117,x,z,44,true).First();
+    Check(shallow.clearance==3 && shallow.length==190,"missed moderate shelf");
+    for(int i=0;i<w;i++)for(int j=0;j<h;j++)shelf[i,j]=Math.Min(shelf[i,j],2);
+    Check(!Berth.Survey(shelf,0,0,117,x,z,44,true).Any(),"unsafe draft");
+}
+Console.WriteLine("Combined shoreline surveys passed in all four directions.");
 const int n=200;
 foreach(var (dx,dz) in new[]{(1,0),(-1,0),(0,1),(0,-1)}){
     var depths=new int[n,n];

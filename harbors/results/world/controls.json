@@ -1,0 +1,353 @@
+{
+  "serverLogs": {
+    "restart": {
+      "errors": 0,
+      "lostReservations": 0,
+      "slowTicks": 2,
+      "slowestMs": 858.0,
+      "actorWarnings": 0
+    },
+    "firstRun": {
+      "errors": 0,
+      "lostReservations": 0,
+      "slowTicks": 23,
+      "slowestMs": 3727.0,
+      "actorWarnings": 0
+    }
+  },
+  "layout": {
+    "candidate": "32B06D035FCAF5F271BF502714137A302C5ED492B1CB27C07AEE975B5150218D",
+    "baseline": "0BD020DB7E60900B259C38E6723E7E52416529DDFDD111A39370A37F3793BA24",
+    "europe": {
+      "stations": 23433,
+      "lines": 24194,
+      "fields": 1771,
+      "stationHash": "CE71BAD9088A8736947C854D1BB9B42CF6D24A34F62D41673D67F4F63D592EB1",
+      "lineHash": "51B720477187EC113D6C0B84D40838710E2303A49287D020A8821338B8FC7F85",
+      "airportHash": "6532930C3EAC953408E5CF787AE75EF556948E4BA4D29C4ACDC6244195B37CA0"
+    },
+    "international": "6593CB129259664CEB17EE0A4AE4B6684E627907908DAB433DA601C217C4D7B8",
+    "scale": 10,
+    "seed": 715191
+  },
+  "firstRunLabBuild": "E83178AE9184167A2E77FD1924862F9D4DFB5E839A74FB3FE6A1055535B6FAB0",
+  "restoredUsingPlayerBuild": "32B06D035FCAF5F271BF502714137A302C5ED492B1CB27C07AEE975B5150218D",
+  "harborReplies": {
+    "wpi16300": "San Francisco (US) · wpi16300 · commercial · 63 block pier, berth to the east · 3 berths · see /etharbor wpi16300-2, wpi16300-3 · /earth tp 37.811936 -122.418713",
+    "wpi16300-2": "San Francisco (US) · wpi16300 · commercial · wpi16300-2 · 100 block pier, berth to the east · /earth tp 37.815439 -122.415210",
+    "wpi16300-3": "San Francisco (US) · wpi16300 · commercial · wpi16300-3 · 113 block pier, berth to the east · /earth tp 37.814900 -122.421857",
+    "wpi46770": "Cape Town (ZA) · wpi46770 · commercial · 87 block pier, berth to the east · 3 berths · see /etharbor wpi46770-2, wpi46770-3 · /earth tp -33.896776 18.431200",
+    "wpi46770-2": "Cape Town (ZA) · wpi46770 · commercial · wpi46770-2 · 66 block pier, berth to the east · /earth tp -33.900908 18.439105",
+    "wpi46770-3": "Cape Town (ZA) · wpi46770 · commercial · wpi46770-3 · 95 block pier, berth to the south · /earth tp -33.909890 18.434434",
+    "wpi61560": "Kobe (JP) · wpi61560 · commercial · 67 block pier, berth to the west · 3 berths · see /etharbor wpi61560-2, wpi61560-3 · /earth tp 34.643859 135.184352",
+    "wpi61560-2": "Kobe (JP) · wpi61560 · commercial · wpi61560-2 · 65 block pier, berth to the west · /earth tp 34.643051 135.180759",
+    "wpi61560-3": "Kobe (JP) · wpi61560 · commercial · wpi61560-3 · 64 block pier, berth to the west · /earth tp 34.643051 135.177616",
+    "wpi55060": "Auckland (NZ) · wpi55060 · commercial · 69 block pier, berth to the east · 3 berths · see /etharbor wpi55060-2, wpi55060-3 · /earth tp -36.835437 174.762170",
+    "wpi55060-2": "Auckland (NZ) · wpi55060 · commercial · wpi55060-2 · 90 block pier, berth to the east · /earth tp -36.834359 174.765853",
+    "wpi55060-3": "Auckland (NZ) · wpi55060 · commercial · wpi55060-3 · 71 block pier, berth to the east · /earth tp -36.831754 174.757679",
+    "wpi12970": "Santos (BR) · wpi12970 · commercial · 44 block pier, berth to the west · 3 berths · see /etharbor wpi12970-2, wpi12970-3 · /earth tp -23.978448 -46.318546",
+    "wpi12970-2": "Santos (BR) · wpi12970 · commercial · wpi12970-2 · 44 block pier, berth to the west · /earth tp -23.976202 -46.322139",
+    "wpi12970-3": "Santos (BR) · wpi12970 · commercial · wpi12970-3 · 44 block pier, berth to the west · /earth tp -23.981502 -46.313696",
+    "wpi100": "Reykjavik (IS) · wpi100 · commercial · 64 block pier, berth to the east · 2 berths · see /etharbor wpi100-2 · /earth tp 64.157840 -21.933276",
+    "wpi100-2": "Reykjavik (IS) · wpi100 · commercial · wpi100-2 · 68 block pier, berth to the east · /earth tp 64.156583 -21.929773",
+    "wpi31140": "Rotterdam (NL) · wpi31140 · commercial · 67 block pier, berth to the east · 3 berths · see /etharbor wpi31140-2, wpi31140-3 · /earth tp 51.900710 4.484301",
+    "wpi31140-2": "Rotterdam (NL) · wpi31140 · commercial · wpi31140-2 · 68 block pier, berth to the east · /earth tp 51.901519 4.487894",
+    "wpi31140-3": "Rotterdam (NL) · wpi31140 · commercial · wpi31140-3 · 67 block pier, berth to the east · /earth tp 51.899992 4.480798",
+    "riga": "Rīga (LV) · riga · commercial · 44 block pier, berth to the south · 2 berths · see /etharbor riga-2 · /earth tp 57.056010 24.032488",
+    "riga-2": "Rīga (LV) · riga · commercial · riga-2 · 44 block pier, berth to the east · /earth tp 57.057087 24.019014",
+    "tallinn": "Tallinn (EE) · tallinn · commercial · 64 block pier, berth to the east · 2 berths · see /etharbor tallinn-2 · /earth tp 59.455624 24.774236",
+    "tallinn-2": "Tallinn (EE) · tallinn · commercial · tallinn-2 · 65 block pier, berth to the east · /earth tp 59.455624 24.770643",
+    "klaipeda": "Klaipėda (LT) · klaipeda · commercial · 109 block pier, berth to the west · /earth tp 55.672598 21.141663"
+  },
+  "controls": {
+    "beforeAndAfter": [
+      "/etroute Mettlach > Besseringen (Saar) | Mettlach → Besseringen (Saar) · direct · 241 blocks",
+      "/etroute Besseringen (Saar) > Mettlach | Besseringen (Saar) → Mettlach · direct · 241 blocks",
+      "/etfind EVRA | Riga International Airport EVRA (LV, large_airport, Placed) /earth tp 56.920731 23.970690"
+    ],
+    "initialNodes": 36,
+    "restoredNodes": 36,
+    "checkedAfterRestart": 36,
+    "missing": 0
+  },
+  "savedDocks": [
+    {
+      "id": "wpi16300",
+      "x": 537764,
+      "y": 110,
+      "z": 581026,
+      "length": 63,
+      "facilityChecks": 930,
+      "deckBlocks": 315,
+      "checks": 1760,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi16300-2",
+      "x": 537803,
+      "y": 110,
+      "z": 580987,
+      "length": 100,
+      "facilityChecks": 847,
+      "deckBlocks": 500,
+      "checks": 2164,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi16300-3",
+      "x": 537729,
+      "y": 110,
+      "z": 580993,
+      "length": 113,
+      "facilityChecks": 0,
+      "deckBlocks": 565,
+      "checks": 1488,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi46770",
+      "x": 2105868,
+      "y": 110,
+      "z": 1379332,
+      "length": 87,
+      "facilityChecks": 930,
+      "deckBlocks": 435,
+      "checks": 2076,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi46770-2",
+      "x": 2105956,
+      "y": 110,
+      "z": 1379378,
+      "length": 66,
+      "facilityChecks": 847,
+      "deckBlocks": 330,
+      "checks": 1716,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi46770-3",
+      "x": 2105916,
+      "y": 110,
+      "z": 1379490,
+      "length": 95,
+      "facilityChecks": 0,
+      "deckBlocks": 475,
+      "checks": 1251,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi61560",
+      "x": 3405699,
+      "y": 110,
+      "z": 616319,
+      "length": 67,
+      "facilityChecks": 930,
+      "deckBlocks": 335,
+      "checks": 1813,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi61560-2",
+      "x": 3405659,
+      "y": 110,
+      "z": 616328,
+      "length": 65,
+      "facilityChecks": 847,
+      "deckBlocks": 325,
+      "checks": 1703,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi61560-3",
+      "x": 3405624,
+      "y": 110,
+      "z": 616328,
+      "length": 64,
+      "facilityChecks": 0,
+      "deckBlocks": 320,
+      "checks": 843,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi55060",
+      "x": 3846325,
+      "y": 110,
+      "z": 1412047,
+      "length": 69,
+      "facilityChecks": 930,
+      "deckBlocks": 345,
+      "checks": 1839,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi55060-2",
+      "x": 3846366,
+      "y": 110,
+      "z": 1412035,
+      "length": 90,
+      "facilityChecks": 847,
+      "deckBlocks": 450,
+      "checks": 2032,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi55060-3",
+      "x": 3846275,
+      "y": 110,
+      "z": 1412006,
+      "length": 71,
+      "facilityChecks": 0,
+      "deckBlocks": 355,
+      "checks": 935,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi12970",
+      "x": 1384999,
+      "y": 110,
+      "z": 1268939,
+      "length": 44,
+      "facilityChecks": 930,
+      "deckBlocks": 220,
+      "checks": 1510,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi12970-2",
+      "x": 1384959,
+      "y": 110,
+      "z": 1268914,
+      "length": 44,
+      "facilityChecks": 847,
+      "deckBlocks": 220,
+      "checks": 1427,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi12970-3",
+      "x": 1385053,
+      "y": 110,
+      "z": 1268973,
+      "length": 44,
+      "facilityChecks": 0,
+      "deckBlocks": 220,
+      "checks": 580,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi100",
+      "x": 1656484,
+      "y": 110,
+      "z": 287727,
+      "length": 64,
+      "facilityChecks": 930,
+      "deckBlocks": 320,
+      "checks": 1773,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi100-2",
+      "x": 1656523,
+      "y": 110,
+      "z": 287741,
+      "length": 68,
+      "facilityChecks": 0,
+      "deckBlocks": 340,
+      "checks": 896,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi31140",
+      "x": 1950595,
+      "y": 110,
+      "z": 424181,
+      "length": 67,
+      "facilityChecks": 930,
+      "deckBlocks": 335,
+      "checks": 1813,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi31140-2",
+      "x": 1950635,
+      "y": 110,
+      "z": 424172,
+      "length": 68,
+      "facilityChecks": 847,
+      "deckBlocks": 340,
+      "checks": 1743,
+      "mismatched": 0
+    },
+    {
+      "id": "wpi31140-3",
+      "x": 1950556,
+      "y": 110,
+      "z": 424189,
+      "length": 67,
+      "facilityChecks": 0,
+      "deckBlocks": 335,
+      "checks": 883,
+      "mismatched": 0
+    },
+    {
+      "id": "riga",
+      "x": 2168240,
+      "y": 110,
+      "z": 366801,
+      "length": 44,
+      "facilityChecks": 930,
+      "deckBlocks": 220,
+      "checks": 1510,
+      "mismatched": 0
+    },
+    {
+      "id": "riga-2",
+      "x": 2168078,
+      "y": 110,
+      "z": 366777,
+      "length": 44,
+      "facilityChecks": 175,
+      "deckBlocks": 220,
+      "checks": 755,
+      "mismatched": 0
+    },
+    {
+      "id": "tallinn",
+      "x": 2176486,
+      "y": 110,
+      "z": 340075,
+      "length": 64,
+      "facilityChecks": 930,
+      "deckBlocks": 320,
+      "checks": 1773,
+      "mismatched": 0
+    },
+    {
+      "id": "tallinn-2",
+      "x": 2176446,
+      "y": 110,
+      "z": 340075,
+      "length": 65,
+      "facilityChecks": 57,
+      "deckBlocks": 325,
+      "checks": 913,
+      "mismatched": 0
+    },
+    {
+      "id": "klaipeda",
+      "x": 2136044,
+      "y": 110,
+      "z": 382214,
+      "length": 109,
+      "facilityChecks": 930,
+      "deckBlocks": 545,
+      "checks": 2366,
+      "mismatched": 0
+    }
+  ],
+  "totalDeckBlocks": 8710.0,
+  "totalFacilityChecks": 14614.0,
+  "totalBlockChecks": 37562.0
+}

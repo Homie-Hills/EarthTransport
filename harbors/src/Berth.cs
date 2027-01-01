@@ -18,6 +18,7 @@ public sealed record Dock
     public int dx {get;init;}
     public int dz {get;init;}
     public int length {get;init;}
+    public int clearance {get;init;}=Berth.Depth;
     public Quay Yard {get;init;}
     public IEnumerable<(int x0,int z0,int x1,int z1)> Footprints(){
         yield return Deck; yield return Approach; yield return Basin;
@@ -42,13 +43,21 @@ public sealed record Dock
 internal static class Berth
 {
     public const int Back=30, Ahead=36, Width=13, Depth=4, Headroom=29;
+    // Keep ordinary and Baltic surveys unchanged. A combined survey
+    // may reach across a shallow shelf. Only consider the caravel's
+    // three-block minimum when no four-block approach fits anywhere.
+    public static Dock[] Survey(int[,] depths,int x0,int z0,int y,int tx,int tz,int preferred,bool extended){
+        var plans=Find(depths,x0,z0,y,tx,tz,preferred,extended?320:140).ToArray();
+        return extended && plans.Length==0
+            ?Find(depths,x0,z0,y,tx,tz,preferred,320,3).ToArray():plans;
+    }
     // Positive cells give water depth, zero is an accessible bank, -1
     // means unsuitable. Never accept a plan extending beyond surveyed cells.
-    public static IEnumerable<Dock> Find(int[,] depths,int x0,int z0,int y,int tx,int tz,int preferred)
+    public static IEnumerable<Dock> Find(int[,] depths,int x0,int z0,int y,int tx,int tz,int preferred,int limit=140,int required=Depth)
     {
         int n=depths.GetLength(0),m=depths.GetLength(1);
         int D(int i,int j)=>i<0||j<0||i>=n||j>=m?-1:depths[i,j];
-        var open=Approaches(depths);
+        var open=Approaches(depths,required);
         var found=new List<(int score,Dock d)>();
         for(int i=0;i<n;i++)
         for(int j=0;j<m;j++){
@@ -58,10 +67,10 @@ internal static class Berth
                 if(At(1,0)<1 || At(-1,0)!=0 || At(0,-1)!=0 || At(0,1)!=0)continue;
                 int score=(i+x0-tx)*(i+x0-tx)+(j+z0-tz)*(j+z0-tz);
                 int lastBad=0;
-                for(int k=1;k<=140+Ahead;k++){
-                    if(k<=140 && At(k,0)<1 && k<preferred)break;
+                for(int k=1;k<=limit+Ahead;k++){
+                    if(k<=limit && At(k,0)<1 && k<preferred)break;
                     for(int v=3;v<=Width;v++)
-                        if(At(k,v)<Depth){lastBad=k;break;}
+                        if(At(k,v)<required){lastBad=k;break;}
                     int len=k-Ahead;
                     if(len<preferred || lastBad>=len-Back)continue;
                     if(!open[i+(len+20)*dx-7*dz,j+(len+20)*dz+7*dx])continue;
@@ -69,7 +78,7 @@ internal static class Berth
                     // for the caravel to turn about its middle.
                     bool clear=true;
                     for(int u=len+5;u<=len+Ahead && clear;u++)
-                    for(int v=-9;v<=23;v++)if(At(u,v)<Depth){clear=false;break;}
+                    for(int v=-9;v<=23;v++)if(At(u,v)<required){clear=false;break;}
                     if(!clear)continue;
                     for(int u=1;u<=len && clear;u++)
                     for(int v=-2;v<=2;v++){
@@ -78,7 +87,7 @@ internal static class Berth
                     }
                     if(!clear)break;
                     found.Add((score+len*len/2,new Dock{x=x0+i+dx*len,z=z0+j+dz*len,y=y,
-                        dx=dx,dz=dz,length=len}));
+                        dx=dx,dz=dz,length=len,clearance=required}));
                     break;
                 }
             }
@@ -88,13 +97,13 @@ internal static class Berth
     // Flood from the survey boundary with a nine-block-wide swept square.
     // This rejects enclosed ponds and channels narrower than the hull. It
     // does not assert that the entire voyage to sea has been surveyed.
-    static bool[,] Approaches(int[,] grid){
+    static bool[,] Approaches(int[,] grid,int required){
         const int r=4;
         int n=grid.GetLength(0),m=grid.GetLength(1);
         var sums=new int[n+1,m+1];
         var result=new bool[n,m];
         for(int i=0;i<n;i++)
-        for(int j=0;j<m;j++)sums[i+1,j+1]=sums[i+1,j]+sums[i,j+1]-sums[i,j]+(grid[i,j]<Depth?1:0);
+        for(int j=0;j<m;j++)sums[i+1,j+1]=sums[i+1,j]+sums[i,j+1]-sums[i,j]+(grid[i,j]<required?1:0);
         var queue=new Queue<(int,int)>();
         void Visit(int i,int j){
             if(i<r||j<r||i>=n-r||j>=m-r||result[i,j])return;

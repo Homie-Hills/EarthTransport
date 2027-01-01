@@ -1,0 +1,50 @@
+[
+  {
+    "id": "wpi47100",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 6
+  },
+  {
+    "id": "wpi47100-2",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 6
+  },
+  {
+    "id": "wpi44340",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 6
+  },
+  {
+    "id": "wpi48142",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 6
+  },
+  {
+    "id": "wpi48349",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 4,
+    "Basin": 6
+  },
+  {
+    "id": "wpi53282",
+    "width": 288,
+    "height": 288,
+    "required": 4,
+    "Approach": 5,
+    "Basin": 9
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "wpi4800",
+    "checks": 4670,
+    "mismatched": 0,
+    "clearance": 3
+  },
+  {
+    "id": "wpi53650",
+    "checks": 1510,
+    "mismatched": 0,
+    "clearance": 3
+  },
+  {
+    "id": "wpi3000",
+    "checks": 4077,
+    "mismatched": 0,
+    "clearance": 4
+  },
+  {
+    "id": "wpi3000-2",
+    "checks": 3239,
+    "mismatched": 0,
+    "clearance": 4
+  },
+  {
+    "id": "wpi12560",
+    "checks": 1469,
+    "mismatched": 0,
+    "clearance": 4
+  },
+  {
+    "id": "wpi56280",
+    "checks": 1602,
+    "mismatched": 0,
+    "clearance": 4
+  },
+  {
+    "id": "wpi56280-2",
+    "checks": 1041,
+    "mismatched": 0,
+    "clearance": 4
+  },
+  {
+    "id": "wpi57840",
+    "checks": 1510,
+    "mismatched": 0,
+    "clearance": 4
+  },
+  {
+    "id": "wpi57840-2",
+    "checks": 1703,
+    "mismatched": 0,
+    "clearance": 4
+  },
+  {
+    "id": "riga",
+    "checks": 1510,
+    "mismatched": 0,
+    "clearance": 4
+  },
+  {
+    "id": "riga-2",
+    "checks": 755,
+    "mismatched": 0,
+    "clearance": 4
+  }
+]

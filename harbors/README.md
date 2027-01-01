@@ -1,5 +1,7 @@
 # Earth Transport · Baltic harbors
 
+See the [0.13.0 world preview](World.md) for worldwide coverage, country pages and in-game test results. The instructions below describe the published Baltic release.
+
 The experimental 0.12.3 release covers 20 mapped ports on the Earth 1:10 map. Use `/etharbor EE`, `/etharbor LV` or `/etharbor LT` to list local names. Use `/etharbor Tallinn` or `/etharbor Klaipeda` to find a particular berth.
 
 | Country | Commercial | Other ports |
@@ -58,6 +60,6 @@ From the repository root on Windows with the [build prerequisites](../README.md#
 dotnet run --project harbors/tests/HarborTests.csproj
 ```
 
-The playable build is `harbors/.work/preview/dist/earthtransport_0.12.3.zip`. The ordinary `-Snapshot` build still selects the original 0.11.20 patch.
+The development build is `harbors/.work/preview/dist/earthtransport_0.13.0.zip`. The ordinary `-Snapshot` build still selects the original 0.11.20 patch.
 
 For disposable servers only, build with `-HarborLab` instead. See the [lab guide](lab/README.md) and [caravel probe](ships/README.md). The lab variant pins test chunks and exports berth positions. The player build contains neither the export nor the automated vessel driver. See the [Baltic trials](Baltic.md) and [previous terminal tests](Commercial.md). The [original pilot results](Results.md) cover 0.12.0.

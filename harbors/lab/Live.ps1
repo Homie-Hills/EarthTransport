@@ -5,7 +5,7 @@ param(
     [ValidateSet('start','stop','status','ready','call')][string]$Action='start',
     [string]$Ports,
     [string]$Seed='715191',
-    [string]$Patch="$PSScriptRoot\..\.work\dist\earthtransport_0.12.3.zip",
+    [string]$Patch="$PSScriptRoot\..\.work\dist\earthtransport_0.13.0.zip",
     [switch]$ShipProbe,
     [string]$ExtraProbe,
     [switch]$Controls,
